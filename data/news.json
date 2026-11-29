@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-11-29-black-porter-game-time-decisions-at-detr",
+   "d": "2026-11-29",
+   "cat": "Injury",
+   "headline": "Black, Porter game-time decisions at Detroit; Banchero out",
+   "summary": "Anthony Black (back) and Kevin Porter Jr. (conditioning) are day-to-day for Sunday's game at Detroit. Paolo Banchero, Jonathan Isaac, Noah Penda and Izaiyah Nelson are out. Detroit is without Cade Cunningham, Jalen Duren, Taurean Prince and Ebuka Okorie.",
+   "source": "iHeart (95.7 WDAE)",
+   "url": "https://957wdae.iheart.com/content/2026-11-29-magic-vs-pistons-injury-report-nov-29/",
+   "flag": null,
+   "addedAt": "2026-11-29T11:17:37Z"
+  },
+  {
+   "id": "2026-11-28-wizards-fire-brian-keefe-hours-after-los",
+   "d": "2026-11-28",
+   "cat": "Game",
+   "headline": "Wizards fire Brian Keefe hours after loss to Magic",
+   "summary": "Washington fired coach Brian Keefe on Saturday night, a few hours after the 116-91 loss to Orlando dropped the Wizards to 7-13. Adam Caporn is interim coach for the rest of the season.",
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/nba/news/wizards-fire-coach-brian-keefe-after-7-13-start-name-adam-caporn-interim-coach",
+   "flag": null,
+   "addedAt": "2026-11-29T11:17:37Z"
+  },
+  {
+   "id": "2026-11-28-black-sits-with-back-soreness-works-out",
+   "d": "2026-11-28",
+   "cat": "Injury",
+   "headline": "Black sits with back soreness, works out before game",
+   "summary": "Anthony Black missed Saturday's game at Washington with back soreness but did some on-court work before tipoff, per Jason Beede of the Orlando Sentinel. Black will be a restricted free agent next summer.",
+   "source": "Hoops Rumors",
+   "url": "https://hoopsrumors.com/2026/11/injury-notes-harper-fox-fears-black-davis-adams.html",
+   "flag": null,
+   "addedAt": "2026-11-29T11:17:37Z"
+  },
+  {
+   "id": "2026-11-28-magic-rout-wizards-116-91-to-end-two-gam",
+   "d": "2026-11-28",
+   "cat": "Game",
+   "headline": "Magic rout Wizards 116-91 to end two-game skid",
+   "summary": "Orlando led by 30 at halftime and by as many as 37. Franz Wagner scored 23, Tristan da Silva had 22 off the bench and Jevon Carter scored a season-high 17, all in the first half. Goga Bitadze made his first start of the season.",
+   "source": "Orlando Sentinel",
+   "url": "https://sports.yahoo.com/nba/articles/magic-correct-course-road-win-005500113.html",
+   "flag": null,
+   "addedAt": "2026-11-29T11:17:37Z"
+  },
+  {
    "id": "2026-11-27-magic-miss-cup-knockouts-as-pistons-win",
    "d": "2026-11-27",
    "cat": "Schedule",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "away": "6-4",
+  "away": "7-4",
   "coach": "Sean Sweeney",
   "home": "1-6",
   "keyDates": [
@@ -25,15 +25,15 @@
     "label": "Regular season ends"
    }
   ],
-  "l10": "5-5",
+  "l10": "6-4",
   "lastGame": {
-   "d": "2026-11-24",
-   "opp": "DET",
-   "ha": "H",
-   "us": 86,
-   "them": 104,
-   "wl": "L",
-   "label": "vs Pistons"
+   "d": "2026-11-28",
+   "opp": "WAS",
+   "ha": "A",
+   "us": 116,
+   "them": 91,
+   "wl": "W",
+   "label": "at Wizards"
   },
   "lastSeason": {
    "l": 37,
@@ -41,9 +41,9 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 7-10, eighth in the East, out of the NBA Cup. At Washington today at 5:00 PM, then at Detroit Sunday and Dallas Wednesday.",
+  "phaseDetail": "Magic 8-10, eighth in the East. At Detroit tonight at 6:00 PM, then at Dallas Wednesday and at Cleveland Sunday, Dec 6.",
   "record": {
-   "w": 7,
+   "w": 8,
    "l": 10
   },
   "season": "2026-27",
@@ -51,47 +51,51 @@
    "conf": 8,
    "div": 3
   },
-  "streak": "L2",
-  "updatedAt": "2026-11-29T03:05:47Z"
+  "streak": "W1",
+  "updatedAt": "2026-11-29T11:17:37Z"
  },
  "brief": {
-  "d": "2026-11-28",
-  "createdAt": "2026-11-28T11:18:43Z",
-  "headline": "Magic out of the Cup; Black questionable for 5 PM game at Washington",
-  "summary": "Detroit beat Milwaukee 113-98 Friday to win East Group A, so Orlando (3-1, -1 point differential) is out of the NBA Cup and Boston took the East wild card. The NBA filled the open dates with a Dec 6 game at Cleveland and a Dec 10 home game against Chicago. Orlando plays at Washington at 5:00 PM with Anthony Black questionable (back) and Kevin Porter Jr. out while he reconditions.",
+  "d": "2026-11-29",
+  "createdAt": "2026-11-29T11:17:37Z",
+  "headline": "Magic rout Wizards 116-91; at Detroit tonight with Black day-to-day",
+  "summary": "Orlando ended a two-game skid Saturday, leading by 30 at halftime and by as many as 37 in a 116-91 win at Washington. Tristan da Silva scored 22 off the bench and Jevon Carter had a season-high 17, all in the first half. The Magic (8-10) finish a back-to-back at Detroit tonight at 6:00 PM with Anthony Black (back) and Kevin Porter Jr. game-time decisions and Paolo Banchero still out.",
   "bullets": [
    {
-    "tag": "Standings",
-    "text": "Cup: Detroit, Toronto and Orlando all finished 3-1; Detroit won the group on point differential and Orlando finished third. Boston (3-1, +67) got the East wild card. Quarterfinals are Philadelphia at Atlanta Dec 4 and Boston at Detroit Dec 5 (AP)."
+    "tag": "Game",
+    "text": "Wagner 23 pts, 6 ast; Wendell Carter Jr. 17 on 7-of-9; Vucevic 15 pts, 9 reb; Suggs 11 pts and a season-high 11 ast. Orlando shot 18 of 38 from three and held Washington to 35.4% shooting (AP, ESPN box score)."
    },
    {
-    "tag": "Next game",
-    "text": "New games in the Cup window: Sunday, Dec 6 at Cleveland, 6:00 PM, and Thursday, Dec 10 vs Chicago, 7:00 PM (ESPN). TV not announced yet."
-   },
-   {
-    "tag": "Health",
-    "text": "Black was added to the injury report as questionable with back soreness; Tristan da Silva would likely start if he sits (RotoWire). Porter is out for return-to-competition reconditioning after his first practice Friday; Sunday at Detroit is his next chance to debut. Two-way center Colin Castleton is out (calf, ESPN)."
+    "tag": "Lineup",
+    "text": "Goga Bitadze made his first start of the season in place of Black and had 11 rebounds in 33 minutes. Bane went 2 of 9 for 7 points."
    },
    {
     "tag": "Health",
-    "text": "Still out: Banchero (right high ankle sprain, his 16th straight game), Isaac (left knee), Penda (right hamstring) and Nelson (ankle), per the Orlando Sentinel."
+    "text": "Black missed Saturday with back soreness that Sweeney said started in Tuesday's loss to Detroit; he worked out on the court before tipoff (Orlando Sentinel). He and Porter (reconditioning) are day-to-day for tonight. Banchero (ankle), Isaac (knee), Penda (hamstring) and Nelson (ankle) are out."
    },
    {
     "tag": "Standings",
-    "text": "East: Orlando holds eighth at 7-10, 7.5 games behind Philadelphia (16-4) and 3.5 behind Miami for sixth. Toronto (7-11) moved to ninth after beating Brooklyn; Washington (7-12) is tenth."
+    "text": "Orlando stays eighth in the East, half a game behind Cleveland (9-10) for seventh and a game ahead of Toronto (7-11). Chicago (7-12) moved past Washington (7-13) into 10th."
    },
    {
     "tag": "Odds",
-    "text": "ORL -3.5, total 217.5, ORL -180 at FanDuel (Friday night). ESPN Analytics gives Orlando a 51.4% chance to win."
+    "text": "DET -4.5, total 208.5, ORL +168 at FanDuel. Detroit is 3-0 without Cade Cunningham (knee), who is out again with Jalen Duren (hamstring); Duncan Robinson (quad) is day-to-day."
+   },
+   {
+    "tag": "Game",
+    "text": "Washington fired coach Brian Keefe a few hours after the loss and named Adam Caporn interim coach for the rest of the season (NBC Sports)."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Saturday at Wizards, 5:00 PM, TV27",
-   "text": "Washington (7-12, 3-6 at home) won both earlier meetings, 103-94 on Nov 2 and 116-96 on Nov 22. Reece Beekman (shoulder), Tristan Vukcevic (hip), Justin Champagnie and Jamir Watkins are out for Washington, and rookie Felix Okpara is out after an ejection in a G League fight (Roundtable Sports). First game of a back-to-back for Orlando, with no shootaround.",
-   "line": "ORL -3.5, total 217.5, ORL -180 (FanDuel)"
+  "recap": {
+   "title": "Magic 116, Wizards 91",
+   "text": "Orlando trailed 17-14 after one quarter, then went on a 61-21 run that carried into the third and led 68-38 at halftime, its first 30-point halftime lead since March 2025. Jevon Carter went 6 for 6 with five threes in the first half. Washington, without Anthony Davis (illness), matched a season low with 28 field goals.",
+   "leaders": "Wagner 23 pts, 6 ast; da Silva 22 pts (6 threes); J. Carter 17 pts; W. Carter Jr. 17 pts, 7 reb; Suggs 11 pts, 11 ast"
   },
-  "watch": "Today at Washington, 5:00 PM, TV27. Sunday at Detroit, 6:00 PM, TV27, Porter's next chance to debut. Wednesday at Dallas, 8:00 PM."
+  "preview": {
+   "title": "Sunday at Pistons, 6:00 PM, TV27",
+   "text": "Detroit (12-6, 4-3 at home) beat Orlando 104-86 on Nov 24 and is 3-0 without Cunningham, who is out with a sore knee along with Duren, Taurean Prince and Ebuka Okorie; Robinson is day-to-day. Second night of a back-to-back for Orlando. Black and Porter are game-time decisions; Porter would be making his Magic debut.",
+   "line": "DET -4.5, total 208.5, ORL +168 (FanDuel)"
+  },
+  "watch": "Tonight at Detroit, 6:00 PM, TV27. Wednesday at Dallas, 8:00 PM. Sunday, Dec 6 at Cleveland, 6:00 PM."
  },
  "schedule": {
   "cup": {
@@ -487,9 +491,15 @@
     "d": "2026-11-28",
     "ha": "A",
     "id": "r20261128",
-    "note": "Washington won both earlier meetings (103-94 Nov 2, 116-96 Nov 22). Black questionable (back); Porter (reconditioning) and Castleton (calf) out. Beekman, Vukcevic, Champagnie, Watkins and Okpara out for WAS. First night of a back-to-back, no shootaround. ORL -3.5 (FanDuel).",
+    "note": "Washington had won both earlier meetings. Black out (back); Porter (reconditioning) and Castleton (calf) out. First night of a back-to-back.",
     "opp": "WAS",
-    "res": null,
+    "res": {
+     "us": 116,
+     "them": 91,
+     "wl": "W",
+     "ot": "",
+     "note": "Wagner 23 pts, 6 ast; da Silva 22 (6 threes) off the bench; Jevon Carter season-high 17, all in the first half; Wendell Carter Jr. 17 on 7-of-9; Suggs 11 pts, 11 ast; Bitadze 11 reb in his first start; led 68-38 at halftime; Davis out for WAS (illness). Washington fired coach Brian Keefe after the game."
+    },
     "t": "5:00 PM",
     "tag": "",
     "tv": "TV27, DAZN",
@@ -499,7 +509,7 @@
     "d": "2026-11-29",
     "ha": "A",
     "id": "r20261129",
-    "note": "Second night of a back-to-back; no shootaround. Detroit beat Orlando 104-86 on Nov 24 and won East Group A Friday without Cade Cunningham (Detroit Free Press). Porter's next chance to debut.",
+    "note": "Second night of a back-to-back. Black (back) and Porter (reconditioning) are game-time decisions; Banchero, Isaac, Penda and Nelson out. Cunningham, Duren, Prince and Okorie out for DET; Robinson day-to-day. Detroit won 104-86 on Nov 24. DET -4.5, total 208.5 (FanDuel).",
     "opp": "DET",
     "res": null,
     "t": "6:00 PM",
@@ -1266,7 +1276,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-11-28T11:18:43Z"
+  "updatedAt": "2026-11-29T11:17:37Z"
  },
  "standings": {
   "division": {
@@ -1361,23 +1371,23 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-11-28",
+   "asOf": "2026-11-29",
    "rows": [
     {
      "abbr": "PHI",
      "w": 16,
-     "l": 4,
+     "l": 5,
      "gb": 0.0,
      "home": "8-3",
-     "away": "8-1",
-     "l10": "8-2",
-     "strk": "W2"
+     "away": "8-2",
+     "l10": "7-3",
+     "strk": "L1"
     },
     {
      "abbr": "ATL",
      "w": 12,
      "l": 6,
-     "gb": 3.0,
+     "gb": 2.5,
      "home": "5-3",
      "away": "7-3",
      "l10": "8-2",
@@ -1387,7 +1397,7 @@
      "abbr": "DET",
      "w": 12,
      "l": 6,
-     "gb": 3.0,
+     "gb": 2.5,
      "home": "4-3",
      "away": "8-3",
      "l10": "6-4",
@@ -1397,7 +1407,7 @@
      "abbr": "BOS",
      "w": 12,
      "l": 7,
-     "gb": 3.5,
+     "gb": 3.0,
      "home": "6-2",
      "away": "6-5",
      "l10": "5-5",
@@ -1407,7 +1417,7 @@
      "abbr": "NYK",
      "w": 12,
      "l": 7,
-     "gb": 3.5,
+     "gb": 3.0,
      "home": "7-4",
      "away": "5-3",
      "l10": "7-3",
@@ -1417,7 +1427,7 @@
      "abbr": "MIA",
      "w": 11,
      "l": 7,
-     "gb": 4.0,
+     "gb": 3.5,
      "home": "6-3",
      "away": "5-4",
      "l10": "8-2",
@@ -1427,7 +1437,7 @@
      "abbr": "CLE",
      "w": 9,
      "l": 10,
-     "gb": 6.5,
+     "gb": 6.0,
      "home": "7-3",
      "away": "2-7",
      "l10": "4-6",
@@ -1435,83 +1445,83 @@
     },
     {
      "abbr": "ORL",
-     "w": 7,
+     "w": 8,
      "l": 10,
-     "gb": 7.5,
+     "gb": 6.5,
      "home": "1-6",
-     "away": "6-4",
-     "l10": "5-5",
-     "strk": "L2"
+     "away": "7-4",
+     "l10": "6-4",
+     "strk": "W1"
     },
     {
      "abbr": "TOR",
      "w": 7,
      "l": 11,
-     "gb": 8.0,
+     "gb": 7.5,
      "home": "3-7",
      "away": "4-4",
      "l10": "3-7",
      "strk": "W1"
     },
     {
-     "abbr": "WAS",
+     "abbr": "CHI",
      "w": 7,
      "l": 12,
-     "gb": 8.5,
+     "gb": 8.0,
      "home": "3-6",
      "away": "4-6",
-     "l10": "3-7",
-     "strk": "L1"
+     "l10": "6-4",
+     "strk": "W3"
     },
     {
-     "abbr": "CHI",
-     "w": 6,
-     "l": 12,
-     "gb": 9.0,
-     "home": "2-6",
+     "abbr": "WAS",
+     "w": 7,
+     "l": 13,
+     "gb": 8.5,
+     "home": "3-7",
      "away": "4-6",
-     "l10": "5-5",
-     "strk": "W2"
+     "l10": "3-7",
+     "strk": "L2"
     },
     {
      "abbr": "IND",
      "w": 6,
-     "l": 13,
+     "l": 14,
      "gb": 9.5,
      "home": "3-6",
-     "away": "3-6",
+     "away": "3-7",
      "l10": "3-7",
-     "strk": "L1"
+     "strk": "L2"
+    },
+    {
+     "abbr": "BKN",
+     "w": 5,
+     "l": 14,
+     "gb": 10.0,
+     "home": "1-6",
+     "away": "4-8",
+     "l10": "3-7",
+     "strk": "W1"
     },
     {
      "abbr": "CHA",
      "w": 4,
-     "l": 13,
+     "l": 14,
      "gb": 10.5,
-     "home": "3-6",
+     "home": "3-7",
      "away": "1-7",
      "l10": "1-9",
-     "strk": "L6"
-    },
-    {
-     "abbr": "BKN",
-     "w": 4,
-     "l": 14,
-     "gb": 11.0,
-     "home": "1-6",
-     "away": "3-8",
-     "l10": "2-8",
-     "strk": "L1"
+     "strk": "L7"
     },
     {
      "abbr": "MIL",
-     "w": 2,
+     "w": 3,
      "l": 18,
-     "gb": 14.0,
-     "home": "1-9",
+     "gb": 13.0,
+     "home": "2-9",
      "away": "1-9",
-     "l10": "1-9",
-     "strk": "L2"
+     "l10": "2-8",
+     "strk": "W1"
     }
    ]
   },
@@ -1612,7 +1622,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-11-28T11:18:43Z"
+  "updatedAt": "2026-11-29T11:17:37Z"
  },
  "roster": {
   "players": [
@@ -1642,17 +1652,17 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Ruled out for Saturday at Washington, which would be his 16th straight missed game (Orlando Sentinel). CBS Sports estimates he is out until at least Nov 29. Said Nov 19 he does not know when he will return but hopes it is \"within the next couple of weeks\"; he has done some on-court work, mostly shooting, and wants the ankle fully healed before coming back (Orlando Sentinel). Sweeney said Nov 18 there is no timeline."
+    "statusNote": "Out Sunday at Detroit (Nov 29 injury report), which would be his 17th straight missed game. CBS Sports lists him out until at least Nov 29. Said Nov 19 he does not know when he will return but hopes it is \"within the next couple of weeks\"; he has done some on-court work, mostly shooting, and wants the ankle fully healed before coming back (Orlando Sentinel). Sweeney said Nov 18 there is no timeline."
    },
    {
     "age": 25,
     "contract": "$41.8M. Signed through 2029-30",
     "cur": {
-     "gp": 17,
-     "pts": 24.2,
-     "reb": 7.0,
-     "ast": 8.1,
-     "fg": 0.468
+     "gp": 18,
+     "pts": 24.1,
+     "reb": 6.8,
+     "ast": 8.0,
+     "fg": 0.472
     },
     "exp": "5",
     "ht": "6-10",
@@ -1676,11 +1686,11 @@
     "age": 28,
     "contract": "$39.4M. Signed through 2028-29",
     "cur": {
-     "gp": 16,
-     "pts": 18.7,
+     "gp": 17,
+     "pts": 18.0,
      "reb": 3.8,
-     "ast": 3.0,
-     "fg": 0.441
+     "ast": 3.1,
+     "fg": 0.432
     },
     "exp": "6",
     "ht": "6-6",
@@ -1704,11 +1714,11 @@
     "age": 25,
     "contract": "$32.4M. Signed through 2029-30",
     "cur": {
-     "gp": 9,
-     "pts": 8.7,
-     "reb": 4.9,
-     "ast": 4.1,
-     "fg": 0.337
+     "gp": 10,
+     "pts": 8.9,
+     "reb": 5.2,
+     "ast": 4.8,
+     "fg": 0.344
     },
     "exp": "5",
     "ht": "6-5",
@@ -1722,7 +1732,7 @@
      "reb": 3.9
     },
     "name": "Jalen Suggs",
-    "note": "Led the team in assists and steals last season. Missed eight games with a right knee bone bruise (Oct 25), returned off the bench Nov 13 and was back in the starting lineup Nov 16 at Boston. Minutes are being managed.",
+    "note": "Led the team in assists and steals last season. Missed eight games with a right knee bone bruise (Oct 25), returned off the bench Nov 13 and was back in the starting lineup Nov 16 at Boston. Minutes are being managed. Season-high 11 assists, with 11 points and 8 rebounds, Nov 28 at Washington.",
     "num": "4",
     "pos": "G",
     "status": "Healthy",
@@ -1754,17 +1764,17 @@
     "num": "0",
     "pos": "G",
     "status": "Questionable",
-    "statusNote": "Added to the injury report Friday as questionable for Saturday at Washington, the first game of a back-to-back. Tristan da Silva would likely start if he sits (RotoWire)."
+    "statusNote": "Missed Saturday at Washington. Sweeney said he hurt his back in Tuesday's loss to Detroit; he worked out on the court before tipoff and the team will get him back as soon as possible (Orlando Sentinel). Listed day-to-day and a game-time decision for Sunday at Detroit (ESPN); Orlando Magic Daily called him unlikely to play."
    },
    {
     "age": 27,
     "contract": "$18.1M. Through 2028-29 (team option in 2028-29)",
     "cur": {
-     "gp": 17,
-     "pts": 12.5,
-     "reb": 8.8,
-     "ast": 1.4,
-     "fg": 0.547
+     "gp": 18,
+     "pts": 12.8,
+     "reb": 8.7,
+     "ast": 1.5,
+     "fg": 0.558
     },
     "exp": "8",
     "ht": "6-10",
@@ -1788,11 +1798,11 @@
     "age": 35,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 14,
-     "pts": 3.7,
-     "reb": 3.2,
-     "ast": 1.2,
-     "fg": 0.426
+     "gp": 15,
+     "pts": 4.5,
+     "reb": 3.6,
+     "ast": 1.3,
+     "fg": 0.431
     },
     "exp": "15",
     "ht": "6-9",
@@ -1816,11 +1826,11 @@
     "age": 25,
     "contract": "$4.0M. 2027-28 team option ($6.1M) exercised Oct 21; signed through 2027-28",
     "cur": {
-     "gp": 15,
-     "pts": 14.2,
+     "gp": 16,
+     "pts": 14.7,
      "reb": 3.6,
      "ast": 1.5,
-     "fg": 0.473
+     "fg": 0.48
     },
     "exp": "2",
     "ht": "6-8",
@@ -1834,7 +1844,7 @@
      "reb": 3.7
     },
     "name": "Tristan da Silva",
-    "note": "Played World Cup qualifiers for Germany in August. Moved to the bench Nov 16 when Suggs rejoined the starting lineup. Scored a team-high 18 off the bench (4 threes) Nov 22 at Washington.",
+    "note": "Played World Cup qualifiers for Germany in August. Moved to the bench Nov 16 when Suggs rejoined the starting lineup. Scored a team-high 18 off the bench (4 threes) Nov 22 at Washington. Scored 22 off the bench with six threes Nov 28 at Washington.",
     "num": "23",
     "pos": "F",
     "status": "Healthy",
@@ -1844,11 +1854,11 @@
     "age": 27,
     "contract": "$7.6M. Final year, UFA 2027",
     "cur": {
-     "gp": 15,
+     "gp": 16,
      "pts": 4.6,
-     "reb": 4.1,
+     "reb": 4.5,
      "ast": 0.7,
-     "fg": 0.692
+     "fg": 0.659
     },
     "exp": "7",
     "ht": "6-11",
@@ -1862,7 +1872,7 @@
      "reb": 5
     },
     "name": "Goga Bitadze",
-    "note": "Scored 23 for Georgia in an Aug 28 World Cup qualifier. Projects as the third center.",
+    "note": "Scored 23 for Georgia in an Aug 28 World Cup qualifier. Projects as the third center. Made his first start of the season Nov 28 at Washington in place of Black: 4 pts, 11 reb in 33 minutes.",
     "num": "35",
     "pos": "C-F",
     "status": "Healthy",
@@ -1888,17 +1898,17 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Ruled out for Saturday at Washington. CBS Sports moved his estimate to out until at least Nov 29 (was Nov 28). Assigned to Osceola and recalled Nov 1, presumably for practice. Told the Orlando Sentinel (Oct 28) he expects to play this season. Has not played since March 12."
+    "statusNote": "Out Sunday at Detroit (Nov 29 injury report). CBS Sports lists him out until at least Nov 29. Assigned to Osceola and recalled Nov 1, presumably for practice. Told the Orlando Sentinel (Oct 28) he expects to play this season. Has not played since March 12."
    },
    {
     "age": 31,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 13,
-     "pts": 4.6,
-     "reb": 1.1,
-     "ast": 1.5,
-     "fg": 0.35
+     "gp": 14,
+     "pts": 5.5,
+     "reb": 1.4,
+     "ast": 1.6,
+     "fg": 0.397
     },
     "exp": "8",
     "ht": "6-0",
@@ -1912,7 +1922,7 @@
      "reb": 2.1
     },
     "name": "Jevon Carter",
-    "note": "Re-signed July 1. Stats shown are his 30 games with Orlando.",
+    "note": "Re-signed July 1. Stats shown are his 30 games with Orlando. Season-high 17 points Nov 28 at Washington, all in the first half on 6-of-6 shooting (5-of-5 from three).",
     "num": "2",
     "pos": "G",
     "status": "Healthy",
@@ -1927,9 +1937,9 @@
     "exp": "6",
     "kind": "Standard",
     "contract": "Two-year minimum: about $2.4M prorated in 2026-27, $3.45M in 2027-28 (second year is a team option, per the Orlando Sentinel)",
-    "status": "Out",
+    "status": "Questionable",
     "injury": "Return-to-competition reconditioning",
-    "statusNote": "Ruled out for Saturday at Washington after his first practice with Orlando on Friday. Sweeney: \"We want to make sure that he's healthy, which he is,\" and said the staff will \"ramp up\" from there (Orlando Sentinel). Sunday at Detroit is his next chance to debut.",
+    "statusNote": "Sat out Saturday at Washington while reconditioning after his first practice Friday. Listed day-to-day (conditioning) and a game-time decision for Sunday at Detroit, which would be his Magic debut (ESPN, iHeart injury report).",
     "last": {
      "gp": 38,
      "pts": 17.4,
@@ -1944,11 +1954,11 @@
     "age": 27,
     "contract": "$2.6M. Not fully guaranteed until Jan 10",
     "cur": {
-     "gp": 15,
-     "pts": 4.9,
-     "reb": 2.8,
+     "gp": 16,
+     "pts": 4.6,
+     "reb": 2.7,
      "ast": 0.3,
-     "fg": 0.403
+     "fg": 0.397
     },
     "exp": "4",
     "ht": "6-7",
@@ -1972,10 +1982,10 @@
     "age": 20,
     "contract": "$3.1M rookie scale. 2027-28 team option ($3.3M) exercised Oct 21",
     "cur": {
-     "gp": 13,
-     "pts": 5.2,
-     "reb": 1.7,
-     "ast": 2.2,
+     "gp": 14,
+     "pts": 4.8,
+     "reb": 1.6,
+     "ast": 2.0,
      "fg": 0.321
     },
     "exp": "1",
@@ -2016,7 +2026,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Ruled out for Saturday at Washington. CBS Sports estimates he is out until at least Nov 29. Said Nov 14 he is running but not yet doing full-speed sprints; Sweeney said he is \"progressing well and ramping up\" and is evaluated weekly. No timetable."
+    "statusNote": "Out Sunday at Detroit (Nov 29 injury report). Said Nov 14 he is running but not yet doing full-speed sprints; Sweeney said he is \"progressing well and ramping up\" and is evaluated weekly. No timetable."
    },
    {
     "age": 26,
@@ -2043,17 +2053,17 @@
     "note": "Averaged 18.5 and 10.5 for Osceola.",
     "num": "14",
     "pos": "C",
-    "status": "Out",
-    "statusNote": "Listed day-to-day with a calf issue Nov 26, then out for Saturday at Washington (ESPN injury feed). The team has not described the injury."
+    "status": "Day-to-day",
+    "statusNote": "Out Saturday at Washington (ESPN injury feed). Not listed on the Nov 29 injury reports from ESPN, CBS Sports or iHeart for Sunday at Detroit; the team has not described the injury."
    },
    {
     "age": 28,
     "contract": "Two-way, year 2",
     "cur": {
-     "gp": 10,
-     "pts": 1.7,
-     "reb": 2.0,
-     "ast": 0.7,
+     "gp": 11,
+     "pts": 1.5,
+     "reb": 1.8,
+     "ast": 0.6,
      "fg": 0.389
     },
     "exp": "1",
@@ -2094,11 +2104,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Ruled out for Saturday at Washington. CBS Sports estimates he is out until at least Nov 29. Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
+    "statusNote": "Out Sunday at Detroit (Nov 29 injury report). Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
    }
   ],
-  "statsLabel": "2026-27 per game (through Nov 24)",
-  "updatedAt": "2026-11-28T11:18:43Z"
+  "statsLabel": "2026-27 per game (through Nov 28)",
+  "updatedAt": "2026-11-29T11:17:37Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",

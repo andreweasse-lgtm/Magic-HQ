@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "d": "2026-11-28",
+   "createdAt": "2026-11-28T11:18:43Z",
+   "headline": "Magic out of the Cup; Black questionable for 5 PM game at Washington",
+   "summary": "Detroit beat Milwaukee 113-98 Friday to win East Group A, so Orlando (3-1, -1 point differential) is out of the NBA Cup and Boston took the East wild card. The NBA filled the open dates with a Dec 6 game at Cleveland and a Dec 10 home game against Chicago. Orlando plays at Washington at 5:00 PM with Anthony Black questionable (back) and Kevin Porter Jr. out while he reconditions.",
+   "bullets": [
+    {
+     "tag": "Standings",
+     "text": "Cup: Detroit, Toronto and Orlando all finished 3-1; Detroit won the group on point differential and Orlando finished third. Boston (3-1, +67) got the East wild card. Quarterfinals are Philadelphia at Atlanta Dec 4 and Boston at Detroit Dec 5 (AP)."
+    },
+    {
+     "tag": "Next game",
+     "text": "New games in the Cup window: Sunday, Dec 6 at Cleveland, 6:00 PM, and Thursday, Dec 10 vs Chicago, 7:00 PM (ESPN). TV not announced yet."
+    },
+    {
+     "tag": "Health",
+     "text": "Black was added to the injury report as questionable with back soreness; Tristan da Silva would likely start if he sits (RotoWire). Porter is out for return-to-competition reconditioning after his first practice Friday; Sunday at Detroit is his next chance to debut. Two-way center Colin Castleton is out (calf, ESPN)."
+    },
+    {
+     "tag": "Health",
+     "text": "Still out: Banchero (right high ankle sprain, his 16th straight game), Isaac (left knee), Penda (right hamstring) and Nelson (ankle), per the Orlando Sentinel."
+    },
+    {
+     "tag": "Standings",
+     "text": "East: Orlando holds eighth at 7-10, 7.5 games behind Philadelphia (16-4) and 3.5 behind Miami for sixth. Toronto (7-11) moved to ninth after beating Brooklyn; Washington (7-12) is tenth."
+    },
+    {
+     "tag": "Odds",
+     "text": "ORL -3.5, total 217.5, ORL -180 at FanDuel (Friday night). ESPN Analytics gives Orlando a 51.4% chance to win."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Saturday at Wizards, 5:00 PM, TV27",
+    "text": "Washington (7-12, 3-6 at home) won both earlier meetings, 103-94 on Nov 2 and 116-96 on Nov 22. Reece Beekman (shoulder), Tristan Vukcevic (hip), Justin Champagnie and Jamir Watkins are out for Washington, and rookie Felix Okpara is out after an ejection in a G League fight (Roundtable Sports). First game of a back-to-back for Orlando, with no shootaround.",
+    "line": "ORL -3.5, total 217.5, ORL -180 (FanDuel)"
+   },
+   "watch": "Today at Washington, 5:00 PM, TV27. Sunday at Detroit, 6:00 PM, TV27, Porter's next chance to debut. Wednesday at Dallas, 8:00 PM."
+  },
+  {
    "d": "2026-11-27",
    "createdAt": "2026-11-27T11:15:53Z",
    "headline": "Weltman explains Porter signing; Magic leave for Washington today",
@@ -2071,37 +2110,6 @@
     {
      "tag": "Next game",
      "text": "Preseason opens Oct 7 at Memphis, 8:00 PM ET."
-    }
-   ],
-   "recap": null,
-   "preview": null,
-   "watch": "Next up: more camp practices, then preseason at Memphis Oct 7."
-  },
-  {
-   "d": "2026-09-29",
-   "createdAt": "2026-09-29T10:09:53Z",
-   "headline": "Camp opens with an intense, detail-heavy first practice",
-   "summary": "Sean Sweeney's first Magic practices ran Tuesday, with defensive installation in the morning and offensive sets in a non-contact evening session. Franz Wagner called it very organized and very intense. No new transactions or injury designations have been reported.",
-   "bullets": [
-    {
-     "tag": "Coaching",
-     "text": "Wagner: \"Every drill is scheduled to the second pretty much. It's very intentional and very intense.\" Paolo Banchero said the new terminology takes adjustment but should turn the defense up."
-    },
-    {
-     "tag": "Next game",
-     "text": "Camp runs through Oct 6 (off Oct 3). Preseason opens Oct 7 at Memphis."
-    },
-    {
-     "tag": "Health",
-     "text": "Nelson is still recovering from July ankle surgery; team president Jeff Weltman has said he is about a month from live play. Isaac said he will not be fully unrestricted at the start of camp."
-    },
-    {
-     "tag": "Roster",
-     "text": "Camp roster stays at 20, including Exhibit 10 players Malaki Branham, J.D. Davison and Kevin Knox II."
-    },
-    {
-     "tag": "Contract",
-     "text": "No Anthony Black extension yet; the rookie-scale deadline is Oct 19."
     }
    ],
    "recap": null,
