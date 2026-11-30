@@ -1,6 +1,6 @@
 {
  "meta": {
-  "away": "7-4",
+  "away": "8-4",
   "coach": "Sean Sweeney",
   "home": "1-6",
   "keyDates": [
@@ -25,15 +25,15 @@
     "label": "Regular season ends"
    }
   ],
-  "l10": "6-4",
+  "l10": "7-3",
   "lastGame": {
-   "d": "2026-11-28",
-   "opp": "WAS",
+   "d": "2026-11-29",
+   "opp": "DET",
    "ha": "A",
-   "us": 116,
-   "them": 91,
+   "us": 108,
+   "them": 101,
    "wl": "W",
-   "label": "at Wizards"
+   "label": "at Pistons"
   },
   "lastSeason": {
    "l": 37,
@@ -41,9 +41,9 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 8-10, eighth in the East. At Detroit tonight at 6:00 PM, then at Dallas Wednesday and at Cleveland Sunday, Dec 6.",
+  "phaseDetail": "Magic 9-10, tied with Cleveland (9-10) around seventh and eighth in the East. At Dallas Wednesday, then at Cleveland Sunday, Dec 6.",
   "record": {
-   "w": 8,
+   "w": 9,
    "l": 10
   },
   "season": "2026-27",
@@ -51,51 +51,47 @@
    "conf": 8,
    "div": 3
   },
-  "streak": "W1",
-  "updatedAt": "2026-11-29T19:23:31Z"
+  "streak": "W2",
+  "updatedAt": "2026-11-30T03:30:51Z"
  },
  "brief": {
   "d": "2026-11-29",
   "createdAt": "2026-11-29T11:17:37Z",
-  "headline": "Magic rout Wizards 116-91; at Detroit tonight with Black day-to-day",
-  "summary": "Orlando ended a two-game skid Saturday, leading by 30 at halftime and by as many as 37 in a 116-91 win at Washington. Tristan da Silva scored 22 off the bench and Jevon Carter had a season-high 17, all in the first half. The Magic (8-10) finish a back-to-back at Detroit tonight at 6:00 PM with Anthony Black (back) and Kevin Porter Jr. game-time decisions and Paolo Banchero still out.",
+  "headline": "Magic beat Pistons 108-101 behind Wagner 31, Bane 27",
+  "summary": "Orlando won its second straight, 108-101 at Detroit, to move to 9-10. Franz Wagner scored 31 with 7 rebounds and 7 assists, Desmond Bane added 27, and the Magic outrebounded the Pistons 51-31. Orlando avenged the 104-86 loss from Nov 24. Next up is Wednesday at Dallas.",
   "bullets": [
    {
     "tag": "Game",
-    "text": "Wagner 23 pts, 6 ast; Wendell Carter Jr. 17 on 7-of-9; Vucevic 15 pts, 9 reb; Suggs 11 pts and a season-high 11 ast. Orlando shot 18 of 38 from three and held Washington to 35.4% shooting (AP, ESPN box score)."
-   },
-   {
-    "tag": "Lineup",
-    "text": "Goga Bitadze made his first start of the season in place of Black and had 11 rebounds in 33 minutes. Bane went 2 of 9 for 7 points."
-   },
-   {
-    "tag": "Health",
-    "text": "Black missed Saturday with back soreness that Sweeney said started in Tuesday's loss to Detroit; he worked out on the court before tipoff (Orlando Sentinel). He and Porter (reconditioning) are day-to-day for tonight. Banchero (ankle), Isaac (knee), Penda (hamstring) and Nelson (ankle) are out."
-   },
-   {
-    "tag": "Standings",
-    "text": "Orlando stays eighth in the East, half a game behind Cleveland (9-10) for seventh and a game ahead of Toronto (7-11). Chicago (7-12) moved past Washington (7-13) into 10th."
-   },
-   {
-    "tag": "Odds",
-    "text": "DET -4.5, total 208.5, ORL +168 at FanDuel. Detroit is 3-0 without Cade Cunningham (knee), who is out again with Jalen Duren (hamstring); Duncan Robinson (quad) is day-to-day."
+    "text": "Wagner 31 pts (12 of 14 at the line), 7 reb, 7 ast; Bane 27. Orlando shot 47% and made 13 of 32 threes, with 20 offensive rebounds (Yahoo Sports, TheScore)."
    },
    {
     "tag": "Game",
-    "text": "Washington fired coach Brian Keefe a few hours after the loss and named Adam Caporn interim coach for the rest of the season (NBC Sports)."
+    "text": "Detroit led by as little as 2 late; Joe hit a three to make it 101-98 with 2:21 left, then Bane and Wagner closed it at the line. Isaiah Joe led Detroit with 23."
+   },
+   {
+    "tag": "Lineup",
+    "text": "Wendell Carter Jr. led Orlando with 9 rebounds, 5 offensive. Suggs and Detroit's Paul Reed drew technical fouls."
+   },
+   {
+    "tag": "Health",
+    "text": "Banchero, Isaac, Penda and Nelson were listed out. The recaps I found do not say whether Black (back) or Porter (conditioning) played, so their status is unchanged until confirmed."
+   },
+   {
+    "tag": "Standings",
+    "text": "Orlando is 9-10 and level with Cleveland (9-10) in the race for seventh and eighth. Detroit fell to 12-7."
+   },
+   {
+    "tag": "Next game",
+    "text": "Wednesday at Dallas, 8:00 PM, TV27 and DAZN."
    }
   ],
   "recap": {
-   "title": "Magic 116, Wizards 91",
-   "text": "Orlando trailed 17-14 after one quarter, then went on a 61-21 run that carried into the third and led 68-38 at halftime, its first 30-point halftime lead since March 2025. Jevon Carter went 6 for 6 with five threes in the first half. Washington, without Anthony Davis (illness), matched a season low with 28 field goals.",
-   "leaders": "Wagner 23 pts, 6 ast; da Silva 22 pts (6 threes); J. Carter 17 pts; W. Carter Jr. 17 pts, 7 reb; Suggs 11 pts, 11 ast"
+   "title": "Magic 108, Pistons 101",
+   "text": "Orlando led 81-75 after three quarters and held off Detroit late. Joe cut it to 101-98 with 2:21 left, but Bane and Wagner made free throws to close. Cade Cunningham was out for Detroit.",
+   "leaders": "Wagner 31 pts, 7 reb, 7 ast; Bane 27 pts; W. Carter Jr. 9 reb"
   },
-  "preview": {
-   "title": "Sunday at Pistons, 6:00 PM, TV27",
-   "text": "Detroit (12-6, 4-3 at home) beat Orlando 104-86 on Nov 24 and is 3-0 without Cunningham, who is out with a sore knee along with Duren, Taurean Prince and Ebuka Okorie; Robinson is day-to-day. Second night of a back-to-back for Orlando. Black and Porter are game-time decisions; Porter would be making his Magic debut.",
-   "line": "DET -4.5, total 208.5, ORL +168 (FanDuel)"
-  },
-  "watch": "Tonight at Detroit, 6:00 PM, TV27. Wednesday at Dallas, 8:00 PM. Sunday, Dec 6 at Cleveland, 6:00 PM."
+  "preview": null,
+  "watch": "Wednesday at Dallas, 8:00 PM, TV27. Sunday, Dec 6 at Cleveland, 6:00 PM."
  },
  "schedule": {
   "cup": {
@@ -509,9 +505,15 @@
     "d": "2026-11-29",
     "ha": "A",
     "id": "r20261129",
-    "note": "Second night of a back-to-back. Black (back) and Porter (reconditioning) are game-time decisions; Banchero, Isaac, Penda and Nelson out. Cunningham, Duren, Prince and Okorie out for DET; Robinson day-to-day. Detroit won 104-86 on Nov 24. DET -4.5, total 208.5 (FanDuel).",
+    "note": "",
     "opp": "DET",
-    "res": null,
+    "res": {
+     "us": 108,
+     "them": 101,
+     "wl": "W",
+     "ot": "",
+     "note": "Wagner 31 pts, 7 reb, 7 ast (12-14 FT); Bane 27; Orlando won the boards 51-31 with 20 offensive rebounds; Joe 23 for DET; Cunningham out; led 81-75 after three"
+    },
     "t": "6:00 PM",
     "tag": "",
     "tv": "TV27, DAZN",
@@ -1396,12 +1398,12 @@
     {
      "abbr": "DET",
      "w": 12,
-     "l": 6,
+     "l": 7,
      "gb": 2.5,
-     "home": "4-3",
+     "home": "4-4",
      "away": "8-3",
-     "l10": "6-4",
-     "strk": "W2"
+     "l10": "5-5",
+     "strk": "L1"
     },
     {
      "abbr": "BOS",
@@ -1445,13 +1447,13 @@
     },
     {
      "abbr": "ORL",
-     "w": 8,
+     "w": 9,
      "l": 10,
-     "gb": 6.5,
+     "gb": 5.5,
      "home": "1-6",
-     "away": "7-4",
-     "l10": "6-4",
-     "strk": "W1"
+     "away": "8-4",
+     "l10": "7-3",
+     "strk": "W2"
     },
     {
      "abbr": "TOR",
