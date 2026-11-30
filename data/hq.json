@@ -41,57 +41,61 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 9-10, tied with Cleveland (9-10) around seventh and eighth in the East. At Dallas Wednesday, then at Cleveland Sunday, Dec 6.",
+  "phaseDetail": "Magic 9-10, seventh in the East and a half game ahead of Cleveland (9-11). At Dallas Wednesday, then at Cleveland Sunday, Dec 6.",
   "record": {
    "w": 9,
    "l": 10
   },
   "season": "2026-27",
   "standing": {
-   "conf": 8,
+   "conf": 7,
    "div": 3
   },
   "streak": "W2",
-  "updatedAt": "2026-11-30T03:30:51Z"
+  "updatedAt": "2026-11-30T11:22:45Z"
  },
  "brief": {
-  "d": "2026-11-29",
-  "createdAt": "2026-11-29T11:17:37Z",
-  "headline": "Magic beat Pistons 108-101 behind Wagner 31, Bane 27",
-  "summary": "Orlando won its second straight, 108-101 at Detroit, to move to 9-10. Franz Wagner scored 31 with 7 rebounds and 7 assists, Desmond Bane added 27, and the Magic outrebounded the Pistons 51-31. Orlando avenged the 104-86 loss from Nov 24. Next up is Wednesday at Dallas.",
+  "d": "2026-11-30",
+  "createdAt": "2026-11-30T11:22:45Z",
+  "headline": "Banchero 'right on schedule'; Magic alone in seventh before Dallas trip",
+  "summary": "Orlando (9-10) is seventh in the East by itself after Miami won 124-119 at Cleveland on Sunday, leaving the Cavaliers a half game back at 9-11. Paolo Banchero, out since Oct 23 with a high ankle sprain, told the Orlando Sentinel he is \"right on schedule\" and is on the court moving and shooting, but there is still no return date. Next up is Wednesday at Dallas (12-7), which has won five straight.",
   "bullets": [
    {
-    "tag": "Game",
-    "text": "Wagner 31 pts (12 of 14 at the line), 7 reb, 7 ast; Bane 27. Orlando shot 47% and made 13 of 32 threes, with 20 offensive rebounds (Yahoo Sports, TheScore)."
-   },
-   {
-    "tag": "Game",
-    "text": "Detroit led by as little as 2 late; Joe hit a three to make it 101-98 with 2:21 left, then Bane and Wagner closed it at the line. Isaiah Joe led Detroit with 23."
+    "tag": "Health",
+    "text": "Banchero missed his 17th straight game Sunday. \"I am right on schedule, right where I should be, so I'm just itching to get back out there,\" he said; the next step is getting his explosiveness and sprinting back (Orlando Sentinel)."
    },
    {
     "tag": "Lineup",
-    "text": "Wendell Carter Jr. led Orlando with 9 rebounds, 5 offensive. Suggs and Detroit's Paul Reed drew technical fouls."
+    "text": "Anthony Black returned from back soreness Sunday and came off the bench for the first time since Oct 25: 7 pts, 5 ast in 19 minutes. Goga Bitadze kept his starting spot next to Wendell Carter Jr. (CBS Sports box score, RotoWire)."
    },
    {
-    "tag": "Health",
-    "text": "Banchero, Isaac, Penda and Nelson were listed out. The recaps I found do not say whether Black (back) or Porter (conditioning) played, so their status is unchanged until confirmed."
+    "tag": "Roster",
+    "text": "Kevin Porter Jr. sat both weekend games while reconditioning and has not debuted. RotoWire says Wednesday at Dallas is his next chance. Isaac, Penda and Nelson remain out with no timetable."
    },
    {
     "tag": "Standings",
-    "text": "Orlando is 9-10 and level with Cleveland (9-10) in the race for seventh and eighth. Detroit fell to 12-7."
+    "text": "Orlando is 9-10, a half game ahead of Cleveland (9-11) and 2.5 games behind Boston and New York (12-8) for sixth. Atlanta won at New York for its sixth straight win and is second at 13-6."
+   },
+   {
+    "tag": "Odds",
+    "text": "FanDuel moved Orlando's win total up to 41.5 (Over -130) from 40.5 on Nov 23. Make the playoffs is now -155, from -120."
+   },
+   {
+    "tag": "Rumor",
+    "text": "On a podcast, Marc Stein floated a \"theoretical\" Wendell Carter Jr. for Kristaps Porzingis idea with Golden State and said he was not reporting it (Hoops Rumors)."
    },
    {
     "tag": "Next game",
-    "text": "Wednesday at Dallas, 8:00 PM, TV27 and DAZN."
+    "text": "Wednesday at Dallas, 8:00 PM, TV27 and DAZN. No line posted yet."
    }
   ],
-  "recap": {
-   "title": "Magic 108, Pistons 101",
-   "text": "Orlando led 81-75 after three quarters and held off Detroit late. Joe cut it to 101-98 with 2:21 left, but Bane and Wagner made free throws to close. Cade Cunningham was out for Detroit.",
-   "leaders": "Wagner 31 pts, 7 reb, 7 ast; Bane 27 pts; W. Carter Jr. 9 reb"
+  "recap": null,
+  "preview": {
+   "title": "Wednesday at Mavericks, 8:00 PM, TV27",
+   "text": "Dallas (12-7) has won five straight and is 7-2 at home; it hosts Boston Monday night before Orlando arrives. Cooper Flagg leads the Mavericks at 24.8 points per game (ESPN). Kyrie Irving was taken off the injury report for Monday after missing Friday with a knee issue (NBC Sports). ESPN lists Dereck Lively II (foot) out and Daniel Gafford (shoulder) and Caleb Martin (ankle) as game-time decisions. Orlando is 8-4 on the road.",
+   "line": "Not posted yet (FanDuel, Nov 30). ESPN Analytics: DAL 54.9%"
   },
-  "preview": null,
-  "watch": "Wednesday at Dallas, 8:00 PM, TV27. Sunday, Dec 6 at Cleveland, 6:00 PM."
+  "watch": "Wednesday at Dallas, 8:00 PM, TV27, with a possible Porter debut. Sunday, Dec 6 at Cleveland, 6:00 PM."
  },
  "schedule": {
   "cup": {
@@ -512,7 +516,7 @@
      "them": 101,
      "wl": "W",
      "ot": "",
-     "note": "Wagner 31 pts, 7 reb, 7 ast (12-14 FT); Bane 27; Orlando won the boards 51-31 with 20 offensive rebounds; Joe 23 for DET; Cunningham out; led 81-75 after three"
+     "note": "Wagner 31 pts, 7 reb, 7 ast (12-14 FT); Bane 27; W. Carter Jr. 11 pts, 10 reb; Black 7 pts, 5 ast off the bench in his return; Bitadze started again; Orlando won the boards 51-31 with 20 offensive rebounds; Joe 23 for DET; Cunningham out; led 81-75 after three"
     },
     "t": "6:00 PM",
     "tag": "",
@@ -523,7 +527,7 @@
     "d": "2026-12-02",
     "ha": "A",
     "id": "r20261202",
-    "note": "",
+    "note": "Dallas has won five straight and is 7-2 at home; hosts Boston Monday. Possible Porter debut.",
     "opp": "DAL",
     "res": null,
     "t": "8:00 PM",
@@ -1278,7 +1282,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-11-29T11:17:37Z"
+  "updatedAt": "2026-11-30T11:22:45Z"
  },
  "standings": {
   "division": {
@@ -1373,7 +1377,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-11-29",
+   "asOf": "2026-11-30",
    "rows": [
     {
      "abbr": "PHI",
@@ -1387,83 +1391,83 @@
     },
     {
      "abbr": "ATL",
-     "w": 12,
+     "w": 13,
      "l": 6,
-     "gb": 2.5,
+     "gb": 2.0,
      "home": "5-3",
-     "away": "7-3",
+     "away": "8-3",
      "l10": "8-2",
-     "strk": "W5"
+     "strk": "W6"
     },
     {
      "abbr": "DET",
      "w": 12,
      "l": 7,
-     "gb": 2.5,
+     "gb": 3.0,
      "home": "4-4",
      "away": "8-3",
-     "l10": "5-5",
-     "strk": "L1"
-    },
-    {
-     "abbr": "BOS",
-     "w": 12,
-     "l": 7,
-     "gb": 3.0,
-     "home": "6-2",
-     "away": "6-5",
-     "l10": "5-5",
-     "strk": "L1"
-    },
-    {
-     "abbr": "NYK",
-     "w": 12,
-     "l": 7,
-     "gb": 3.0,
-     "home": "7-4",
-     "away": "5-3",
-     "l10": "7-3",
+     "l10": "6-4",
      "strk": "L1"
     },
     {
      "abbr": "MIA",
-     "w": 11,
+     "w": 12,
      "l": 7,
-     "gb": 3.5,
+     "gb": 3.0,
      "home": "6-3",
-     "away": "5-4",
-     "l10": "8-2",
-     "strk": "W1"
+     "away": "6-4",
+     "l10": "9-1",
+     "strk": "W2"
     },
     {
-     "abbr": "CLE",
-     "w": 9,
-     "l": 10,
-     "gb": 6.0,
-     "home": "7-3",
-     "away": "2-7",
+     "abbr": "BOS",
+     "w": 12,
+     "l": 8,
+     "gb": 3.5,
+     "home": "6-2",
+     "away": "6-6",
      "l10": "4-6",
+     "strk": "L2"
+    },
+    {
+     "abbr": "NYK",
+     "w": 12,
+     "l": 8,
+     "gb": 3.5,
+     "home": "7-5",
+     "away": "5-3",
+     "l10": "6-4",
      "strk": "L2"
     },
     {
      "abbr": "ORL",
      "w": 9,
      "l": 10,
-     "gb": 5.5,
+     "gb": 6.0,
      "home": "1-6",
      "away": "8-4",
      "l10": "7-3",
      "strk": "W2"
     },
     {
-     "abbr": "TOR",
-     "w": 7,
+     "abbr": "CLE",
+     "w": 9,
      "l": 11,
-     "gb": 7.5,
-     "home": "3-7",
+     "gb": 6.5,
+     "home": "7-4",
+     "away": "2-7",
+     "l10": "4-6",
+     "strk": "L3"
+    },
+    {
+     "abbr": "TOR",
+     "w": 8,
+     "l": 11,
+     "gb": 7.0,
+     "home": "4-7",
      "away": "4-4",
      "l10": "3-7",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "abbr": "CHI",
@@ -1624,7 +1628,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-11-29T11:17:37Z"
+  "updatedAt": "2026-11-30T11:22:45Z"
  },
  "roster": {
   "players": [
@@ -1654,17 +1658,17 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Sunday at Detroit (Nov 29 injury report), which would be his 17th straight missed game. CBS Sports lists him out until at least Nov 29. Said Nov 19 he does not know when he will return but hopes it is \"within the next couple of weeks\"; he has done some on-court work, mostly shooting, and wants the ankle fully healed before coming back (Orlando Sentinel). Sweeney said Nov 18 there is no timeline."
+    "statusNote": "Missed his 17th straight game Nov 29 at Detroit. Told the Orlando Sentinel Nov 29 he is \"right on schedule\" and the ankle is \"healing really fast and really well\"; he is on the court moving and shooting and now needs to regain his explosiveness and sprinting. The team has not given a timeline."
    },
    {
     "age": 25,
     "contract": "$41.8M. Signed through 2029-30",
     "cur": {
-     "gp": 18,
-     "pts": 24.1,
+     "gp": 19,
+     "pts": 24.5,
      "reb": 6.8,
-     "ast": 8.0,
-     "fg": 0.472
+     "ast": 7.9,
+     "fg": 0.47
     },
     "exp": "5",
     "ht": "6-10",
@@ -1678,7 +1682,7 @@
      "reb": 5.2
     },
     "name": "Franz Wagner",
-    "note": "Missed 48 games last season with a high ankle sprain, then strained his right calf in the playoffs. Left the preseason finale with right shoulder soreness but practiced fully Oct 20 and is off the injury report. Career-high 15 assists Nov 5 at Phoenix, with 6 turnovers. Tied his career high with 38 points Nov 11 at Utah, his third straight 30-point game. Scored 27 with 11 assists Nov 18 vs Philadelphia, his sixth straight 20-point game. Scored 35 with the game-winning jumper with 2.4 seconds left Nov 20 at Brooklyn, his fifth 30-point game this season. His streak of 20-point games ended at seven Nov 22 at Washington (16 pts on 7-of-18).",
+    "note": "Missed 48 games last season with a high ankle sprain, then strained his right calf in the playoffs. Left the preseason finale with right shoulder soreness but practiced fully Oct 20 and is off the injury report. Career-high 15 assists Nov 5 at Phoenix, with 6 turnovers. Tied his career high with 38 points Nov 11 at Utah, his third straight 30-point game. Scored 27 with 11 assists Nov 18 vs Philadelphia, his sixth straight 20-point game. Scored 35 with the game-winning jumper with 2.4 seconds left Nov 20 at Brooklyn, his fifth 30-point game this season. His streak of 20-point games ended at seven Nov 22 at Washington (16 pts on 7-of-18). Scored 31 with 7 rebounds and 7 assists Nov 29 at Detroit.",
     "num": "22",
     "pos": "F",
     "status": "Healthy",
@@ -1688,11 +1692,11 @@
     "age": 28,
     "contract": "$39.4M. Signed through 2028-29",
     "cur": {
-     "gp": 17,
-     "pts": 18.0,
+     "gp": 18,
+     "pts": 18.5,
      "reb": 3.8,
      "ast": 3.1,
-     "fg": 0.432
+     "fg": 0.436
     },
     "exp": "6",
     "ht": "6-6",
@@ -1716,11 +1720,11 @@
     "age": 25,
     "contract": "$32.4M. Signed through 2029-30",
     "cur": {
-     "gp": 10,
-     "pts": 8.9,
-     "reb": 5.2,
-     "ast": 4.8,
-     "fg": 0.344
+     "gp": 11,
+     "pts": 9.1,
+     "reb": 5.5,
+     "ast": 4.9,
+     "fg": 0.35
     },
     "exp": "5",
     "ht": "6-5",
@@ -1744,15 +1748,15 @@
     "age": 22,
     "contract": "$10.1M. Final rookie-scale year. No extension; restricted free agent in 2027",
     "cur": {
-     "gp": 14,
-     "pts": 15.3,
-     "reb": 5.0,
+     "gp": 15,
+     "pts": 14.7,
+     "reb": 4.8,
      "ast": 5.1,
-     "fg": 0.431
+     "fg": 0.439
     },
     "exp": "3",
     "ht": "6-7",
-    "injury": "Back soreness",
+    "injury": "",
     "kind": "Standard",
     "last": {
      "ast": 3.7,
@@ -1762,21 +1766,21 @@
      "reb": 3.8
     },
     "name": "Anthony Black",
-    "note": "No rookie-scale extension by the Oct 19 deadline; restricted free agent in 2027. Sat out Nov 2 vs Washington to manage a right ankle sprain and returned Nov 5 at Phoenix. Left Nov 7 at Golden State with a cramp with 2:47 left in overtime and did not return, per Sweeney.",
+    "note": "No rookie-scale extension by the Oct 19 deadline; restricted free agent in 2027. Sat out Nov 2 vs Washington to manage a right ankle sprain and returned Nov 5 at Phoenix. Left Nov 7 at Golden State with a cramp with 2:47 left in overtime and did not return, per Sweeney. Missed Nov 28 at Washington with back soreness, then returned Nov 29 at Detroit off the bench for the first time since Oct 25 (7 pts, 5 ast in 19 min).",
     "num": "0",
     "pos": "G",
-    "status": "Questionable",
-    "statusNote": "Missed Saturday at Washington. Sweeney said he hurt his back in Tuesday's loss to Detroit; he worked out on the court before tipoff and the team will get him back as soon as possible (Orlando Sentinel). Listed day-to-day and a game-time decision for Sunday at Detroit (ESPN); Orlando Magic Daily called him unlikely to play."
+    "status": "Healthy",
+    "statusNote": ""
    },
    {
     "age": 27,
     "contract": "$18.1M. Through 2028-29 (team option in 2028-29)",
     "cur": {
-     "gp": 18,
-     "pts": 12.8,
-     "reb": 8.7,
-     "ast": 1.5,
-     "fg": 0.558
+     "gp": 19,
+     "pts": 12.7,
+     "reb": 8.8,
+     "ast": 1.6,
+     "fg": 0.566
     },
     "exp": "8",
     "ht": "6-10",
@@ -1790,7 +1794,7 @@
      "reb": 7.4
     },
     "name": "Wendell Carter Jr.",
-    "note": "Competing with Vucevic for the starting center spot. Had 27 points and 13 rebounds on 10-of-12 shooting Nov 5 at Phoenix.",
+    "note": "Competing with Vucevic for the starting center spot. Had 27 points and 13 rebounds on 10-of-12 shooting Nov 5 at Phoenix. Had 11 points and 10 rebounds Nov 29 at Detroit.",
     "num": "34",
     "pos": "C-F",
     "status": "Healthy",
@@ -1800,11 +1804,11 @@
     "age": 35,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 15,
-     "pts": 4.5,
-     "reb": 3.6,
+     "gp": 16,
+     "pts": 4.4,
+     "reb": 3.7,
      "ast": 1.3,
-     "fg": 0.431
+     "fg": 0.426
     },
     "exp": "15",
     "ht": "6-9",
@@ -1828,11 +1832,11 @@
     "age": 25,
     "contract": "$4.0M. 2027-28 team option ($6.1M) exercised Oct 21; signed through 2027-28",
     "cur": {
-     "gp": 16,
-     "pts": 14.7,
+     "gp": 17,
+     "pts": 14.4,
      "reb": 3.6,
-     "ast": 1.5,
-     "fg": 0.48
+     "ast": 1.6,
+     "fg": 0.473
     },
     "exp": "2",
     "ht": "6-8",
@@ -1856,11 +1860,11 @@
     "age": 27,
     "contract": "$7.6M. Final year, UFA 2027",
     "cur": {
-     "gp": 16,
-     "pts": 4.6,
-     "reb": 4.5,
-     "ast": 0.7,
-     "fg": 0.659
+     "gp": 17,
+     "pts": 4.5,
+     "reb": 4.8,
+     "ast": 0.8,
+     "fg": 0.66
     },
     "exp": "7",
     "ht": "6-11",
@@ -1874,7 +1878,7 @@
      "reb": 5
     },
     "name": "Goga Bitadze",
-    "note": "Scored 23 for Georgia in an Aug 28 World Cup qualifier. Projects as the third center. Made his first start of the season Nov 28 at Washington in place of Black: 4 pts, 11 reb in 33 minutes.",
+    "note": "Scored 23 for Georgia in an Aug 28 World Cup qualifier. Projects as the third center. Made his first start of the season Nov 28 at Washington in place of Black: 4 pts, 11 reb in 33 minutes. Started again Nov 29 at Detroit (4 pts, 8 reb).",
     "num": "35",
     "pos": "C-F",
     "status": "Healthy",
@@ -1900,17 +1904,17 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Sunday at Detroit (Nov 29 injury report). CBS Sports lists him out until at least Nov 29. Assigned to Osceola and recalled Nov 1, presumably for practice. Told the Orlando Sentinel (Oct 28) he expects to play this season. Has not played since March 12."
+    "statusNote": "Out Nov 29 at Detroit; no timetable. Assigned to Osceola and recalled Nov 1, presumably for practice. Told the Orlando Sentinel (Oct 28) he expects to play this season. Has not played since March 12."
    },
    {
     "age": 31,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 14,
+     "gp": 15,
      "pts": 5.5,
-     "reb": 1.4,
-     "ast": 1.6,
-     "fg": 0.397
+     "reb": 1.3,
+     "ast": 1.7,
+     "fg": 0.408
     },
     "exp": "8",
     "ht": "6-0",
@@ -1939,9 +1943,9 @@
     "exp": "6",
     "kind": "Standard",
     "contract": "Two-year minimum: about $2.4M prorated in 2026-27, $3.45M in 2027-28 (second year is a team option, per the Orlando Sentinel)",
-    "status": "Questionable",
+    "status": "Day-to-day",
     "injury": "Return-to-competition reconditioning",
-    "statusNote": "Sat out Saturday at Washington while reconditioning after his first practice Friday. Listed day-to-day (conditioning) and a game-time decision for Sunday at Detroit, which would be his Magic debut (ESPN, iHeart injury report).",
+    "statusNote": "Has not made his Magic debut. Sat Nov 28 at Washington and Nov 29 at Detroit while reconditioning (Orlando Sentinel). RotoWire says Wednesday at Dallas is his next chance to debut; no official status for that game yet.",
     "last": {
      "gp": 38,
      "pts": 17.4,
@@ -1950,7 +1954,7 @@
      "fg": 0.465
     },
     "cur": null,
-    "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily)."
+    "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily). Grew up in Seattle with Banchero, who said Nov 29 that teammates have embraced him and \"he loves to play defense\" (Orlando Sentinel)."
    },
    {
     "age": 27,
@@ -1960,7 +1964,7 @@
      "pts": 4.6,
      "reb": 2.7,
      "ast": 0.3,
-     "fg": 0.397
+     "fg": 0.391
     },
     "exp": "4",
     "ht": "6-7",
@@ -2028,7 +2032,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Out Sunday at Detroit (Nov 29 injury report). Said Nov 14 he is running but not yet doing full-speed sprints; Sweeney said he is \"progressing well and ramping up\" and is evaluated weekly. No timetable."
+    "statusNote": "Out Nov 29 at Detroit. Said Nov 14 he is running but not yet doing full-speed sprints; Sweeney said he is \"progressing well and ramping up\" and is evaluated weekly. No timetable."
    },
    {
     "age": 26,
@@ -2042,7 +2046,7 @@
     },
     "exp": "3",
     "ht": "6-10",
-    "injury": "Calf",
+    "injury": "",
     "kind": "Two-way",
     "last": {
      "ast": 0.3,
@@ -2055,8 +2059,8 @@
     "note": "Averaged 18.5 and 10.5 for Osceola.",
     "num": "14",
     "pos": "C",
-    "status": "Day-to-day",
-    "statusNote": "Out Saturday at Washington (ESPN injury feed). Not listed on the Nov 29 injury reports from ESPN, CBS Sports or iHeart for Sunday at Detroit; the team has not described the injury."
+    "status": "Healthy",
+    "statusNote": ""
    },
    {
     "age": 28,
@@ -2106,11 +2110,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Sunday at Detroit (Nov 29 injury report). Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
+    "statusNote": "Out Nov 29 at Detroit. Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
    }
   ],
-  "statsLabel": "2026-27 per game (through Nov 28)",
-  "updatedAt": "2026-11-29T11:17:37Z"
+  "statsLabel": "2026-27 per game (through Nov 29)",
+  "updatedAt": "2026-11-30T11:22:45Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
@@ -2236,38 +2240,38 @@
    }
   ],
   "futures": {
-   "asOf": "2026-11-23",
+   "asOf": "2026-11-30",
    "book": "FanDuel Sportsbook",
    "rows": [
     {
      "market": "Win total",
-     "price": "40.5",
-     "detail": "Over -115, Under -110. Was Over -110, Under -115 on Nov 16."
+     "price": "41.5",
+     "detail": "Over -130, Under +100. Was 40.5 (Over -115, Under -110) on Nov 23."
     },
     {
      "market": "Make playoffs",
-     "price": "-120",
-     "detail": "Miss -110. Unchanged from Nov 16. Make the Play-In -155 (was -135)."
+     "price": "-155",
+     "detail": "Miss +120. Was -120 on Nov 23. Make the Play-In -190 (was -155)."
     },
     {
      "market": "Southeast Division",
-     "price": "+430",
-     "detail": "Was +280 on Nov 16."
+     "price": "+460",
+     "detail": "Was +430 on Nov 23."
     },
     {
      "market": "Eastern Conference",
-     "price": "+2500",
-     "detail": "Was +2700 on Nov 16."
+     "price": "+2700",
+     "detail": "Was +2500 on Nov 23."
     },
     {
      "market": "NBA title",
      "price": "+8000",
-     "detail": "Unchanged from Nov 16."
+     "detail": "Unchanged from Nov 23."
     }
    ],
    "extra": [
-    "FanDuel seed prices (Nov 23): 6th +850, 7th +600, 8th +550; top-six finish +260.",
-    "FanDuel NBA Cup (Nov 23): winner +2000, East Group A winner -125, reach quarterfinals -175.",
+    "FanDuel seed prices (Nov 30): 6th +800, 7th +550, 8th +500; top-six finish +210; seed over 7.5 -150.",
+    "FanDuel playoff advancement (Nov 30): reach East semifinals +380, East finals +1100.",
     "Sweeney Coach of the Year +1000, Black Sixth Man +2000 (BetRivers, late September)."
    ]
   },
@@ -2357,6 +2361,21 @@
    "total": "$220.3M"
   },
   "predictions": [
+   {
+    "outlet": "OKC Thunder Wire (via Yahoo Sports)",
+    "d": "2026-11-30",
+    "text": "18th, unchanged. Calls Orlando \"such a weird group\" with \"no real consensus on its ceiling or floor\" and expects a roller-coaster season while injuries keep the team from being fully evaluated."
+   },
+   {
+    "outlet": "Bleacher Report (Andy Bailey)",
+    "d": "2026-11-27",
+    "text": "20th, down from 18th (net rating -4.2). Says \"Franz Wagner can and should take on even more playmaking responsibility\" and calls Banchero's return \"an opportunity to get Wagner another receiver.\""
+   },
+   {
+    "outlet": "ESPN (panel)",
+    "d": "2026-11-25",
+    "text": "19th, unchanged. Names Wagner as the player Orlando is most thankful for, saying he is \"putting up All-NBA numbers\" and the Magic are \"18 points per 100 possessions better when Wagner is on the court.\""
+   },
    {
     "outlet": "ESPN (panel)",
     "d": "2026-11-18",

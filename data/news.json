@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-11-30-magic-hold-at-18th-in-okc-thunder-wire-p",
+   "d": "2026-11-30",
+   "cat": "Team/Business",
+   "headline": "Magic hold at 18th in OKC Thunder Wire power rankings",
+   "summary": "Clemente Almanza kept Orlando 18th, calling the Magic \"such a weird group\" with \"no real consensus on its ceiling or floor.\" Earlier in the week Bleacher Report had them 20th (Nov 27) and ESPN 19th (Nov 25).",
+   "source": "OKC Thunder Wire (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-nba-cup-110636170.html",
+   "flag": null,
+   "addedAt": "2026-11-30T11:22:45Z"
+  },
+  {
+   "id": "2026-11-29-stein-floats-theoretical-carter-jr-for-p",
+   "d": "2026-11-29",
+   "cat": "Trade/Rumor",
+   "headline": "Stein floats theoretical Carter Jr.-for-Porzingis idea",
+   "summary": "On the All NBA podcast, Marc Stein said the Magic need to shed salary and discussed a \"theoretical\" deal sending Wendell Carter Jr. to Golden State for Kristaps Porzingis, who could then be bought out. Stein said he was not reporting it and called it \"easier said than done.\"",
+   "source": "Hoops Rumors (via The Stein Line)",
+   "url": "https://www.hoopsrumors.com/2026/11/pacific-notes-porzingis-santos-suns-booker-ingram.html",
+   "flag": "rumor",
+   "addedAt": "2026-11-30T11:22:45Z"
+  },
+  {
+   "id": "2026-11-29-banchero-says-ankle-recovery-is-right-on",
+   "d": "2026-11-29",
+   "cat": "Injury",
+   "headline": "Banchero says ankle recovery is 'right on schedule'",
+   "summary": "Paolo Banchero said he is on the court moving and shooting and now needs to get his explosiveness and sprinting back after missing 16 straight games with a high ankle sprain. Kevin Porter Jr., his Seattle friend, was unavailable again Sunday while reconditioning.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-star-paolo-banchero-schedule-182500068.html",
+   "flag": null,
+   "addedAt": "2026-11-30T11:22:45Z"
+  },
+  {
+   "id": "2026-11-29-black-returns-off-the-bench-bitadze-star",
+   "d": "2026-11-29",
+   "cat": "Player",
+   "headline": "Black returns off the bench; Bitadze starts again",
+   "summary": "Anthony Black came back from a one-game absence with back soreness and came off the bench for the first time since Oct 25, scoring 7 points with 5 assists in 19 minutes at Detroit. Goga Bitadze made his second straight start alongside Wendell Carter Jr.",
+   "source": "CBS Sports (RotoWire)",
+   "url": "https://cbssports.com/fantasy/basketball/news/magics-anthony-black-not-starting-sunday-541544",
+   "flag": null,
+   "addedAt": "2026-11-30T11:22:45Z"
+  },
+  {
    "id": "2026-11-29-magic-beat-pistons-108-101",
    "d": "2026-11-29",
    "cat": "Game",
