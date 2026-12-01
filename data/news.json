@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-01-porter-listed-as-game-time-decision-for",
+   "d": "2026-12-01",
+   "cat": "Injury",
+   "headline": "Porter listed as game-time decision for Dallas",
+   "summary": "ESPN lists Kevin Porter Jr. as a game-time decision for Wednesday at Dallas for a non-injury reason as he finishes return-to-competition reconditioning. Paolo Banchero, Jonathan Isaac, Noah Penda and Izaiyah Nelson are listed out.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/game/_/gameId/401910079",
+   "flag": null,
+   "addedAt": "2026-12-01T11:16:04Z"
+  },
+  {
+   "id": "2026-11-30-celtics-end-mavericks-win-streak-before",
+   "d": "2026-11-30",
+   "cat": "Game",
+   "headline": "Celtics end Mavericks' win streak before Magic visit",
+   "summary": "Boston won 125-101 in Dallas on Monday, ending the Mavericks' five-game win streak two nights before they host Orlando. Cooper Flagg, Santi Aldama and Max Christie each scored 17 for Dallas; Jayson Tatum had 22 points and 10 assists.",
+   "source": "Associated Press (via West Hawaii Today)",
+   "url": "https://www.westhawaiitoday.com/2026/12/01/sports/nba-roundup-celtics-roll-over-mavericks-to-end-dallas-five-game-winning-streak/",
+   "flag": null,
+   "addedAt": "2026-12-01T11:16:04Z"
+  },
+  {
+   "id": "2026-11-30-magic-thrive-on-the-road-but-struggle-to",
+   "d": "2026-11-30",
+   "cat": "Game",
+   "headline": "Magic thrive on the road but struggle to score at home",
+   "summary": "Orlando averages 111.0 points and shoots 38.1% from three on the road, second best in the league, against 102.6 points (lowest in the NBA) and 32.9% at home. Five of the next eight games are on the road, starting Wednesday at Dallas.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-sustain-energy-latest-road-185400514.html",
+   "flag": null,
+   "addedAt": "2026-12-01T11:16:04Z"
+  },
+  {
+   "id": "2026-11-30-wagner-among-east-player-of-the-week-nom",
+   "d": "2026-11-30",
+   "cat": "Player",
+   "headline": "Wagner among East Player of the Week nominees",
+   "summary": "Franz Wagner was one of five Eastern Conference nominees for Player of the Week for Nov 23-29. Miami's Giannis Antetokounmpo won the award.",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/11/antetokounmpo-wemabanyama-named-players-of-the-week.html",
+   "flag": null,
+   "addedAt": "2026-12-01T11:16:04Z"
+  },
+  {
    "id": "2026-11-30-magic-hold-at-18th-in-okc-thunder-wire-p",
    "d": "2026-11-30",
    "cat": "Team/Business",
@@ -2177,17 +2221,6 @@
    "flag": null,
    "addedAt": "2026-09-23T00:47:00Z",
    "id": "2026-09-02-gray-media-deal-adds-free-games-in-north"
-  },
-  {
-   "d": "2026-09-01",
-   "cat": "Team/Business",
-   "headline": "WMOR 32 will carry every non-national game in Tampa",
-   "summary": "Up from 10 games last season. Broadcast crew: Dante Marchitelli, Jeff Turner and Kendra Douglas.",
-   "source": "The Desk",
-   "url": "https://thedesk.net/2026/09/orlando-magic-expand-tv-reach-via-hearst-owned-wmor/",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-01-wmor-32-will-carry-every-non-national-ga"
   }
  ]
 }

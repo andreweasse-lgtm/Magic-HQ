@@ -41,7 +41,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 9-10, seventh in the East and a half game ahead of Cleveland (9-11). At Dallas Wednesday, then at Cleveland Sunday, Dec 6.",
+  "phaseDetail": "Magic 9-10, seventh in the East, 2.5 games behind New York for sixth and a half game ahead of Cleveland. At Dallas Wednesday, then at Cleveland Sunday, Dec 6.",
   "record": {
    "w": 9,
    "l": 10
@@ -52,50 +52,42 @@
    "div": 3
   },
   "streak": "W2",
-  "updatedAt": "2026-12-01T00:08:18Z"
+  "updatedAt": "2026-12-01T11:16:04Z"
  },
  "brief": {
-  "d": "2026-11-30",
-  "createdAt": "2026-11-30T11:22:45Z",
-  "headline": "Banchero 'right on schedule'; Magic alone in seventh before Dallas trip",
-  "summary": "Orlando (9-10) is seventh in the East by itself after Miami won 124-119 at Cleveland on Sunday, leaving the Cavaliers a half game back at 9-11. Paolo Banchero, out since Oct 23 with a high ankle sprain, told the Orlando Sentinel he is \"right on schedule\" and is on the court moving and shooting, but there is still no return date. Next up is Wednesday at Dallas (12-7), which has won five straight.",
+  "d": "2026-12-01",
+  "createdAt": "2026-12-01T11:16:04Z",
+  "headline": "Off day before Dallas; Porter Jr. a game-time call for Wednesday",
+  "summary": "No Magic game Monday or Tuesday. Orlando (9-10) stays seventh in the East and starts a stretch of five road games in eight Wednesday at Dallas, which lost 125-101 to Boston on Monday to end a five-game win streak. ESPN lists Kevin Porter Jr. as a game-time decision for his Magic debut, and Paolo Banchero is still out with no return date.",
   "bullets": [
    {
     "tag": "Health",
-    "text": "Banchero missed his 17th straight game Sunday. \"I am right on schedule, right where I should be, so I'm just itching to get back out there,\" he said; the next step is getting his explosiveness and sprinting back (Orlando Sentinel)."
-   },
-   {
-    "tag": "Lineup",
-    "text": "Anthony Black returned from back soreness Sunday and came off the bench for the first time since Oct 25: 7 pts, 5 ast in 19 minutes. Goga Bitadze kept his starting spot next to Wendell Carter Jr. (CBS Sports box score, RotoWire)."
-   },
-   {
-    "tag": "Roster",
-    "text": "Kevin Porter Jr. sat both weekend games while reconditioning and has not debuted. RotoWire says Wednesday at Dallas is his next chance. Isaac, Penda and Nelson remain out with no timetable."
-   },
-   {
-    "tag": "Standings",
-    "text": "Orlando is 9-10, a half game ahead of Cleveland (9-11) and 2.5 games behind Boston and New York (12-8) for sixth. Atlanta won at New York for its sixth straight win and is second at 13-6."
-   },
-   {
-    "tag": "Odds",
-    "text": "FanDuel moved Orlando's win total up to 41.5 (Over -130) from 40.5 on Nov 23. Make the playoffs is now -155, from -120."
-   },
-   {
-    "tag": "Rumor",
-    "text": "On a podcast, Marc Stein floated a \"theoretical\" Wendell Carter Jr. for Kristaps Porzingis idea with Golden State and said he was not reporting it (Hoops Rumors)."
+    "text": "ESPN lists Kevin Porter Jr. as a game-time decision for Wednesday (not injury related) as he finishes reconditioning. Banchero, Isaac, Penda and Nelson are listed out. The official NBA injury report for the game is not out yet."
    },
    {
     "tag": "Next game",
-    "text": "Wednesday at Dallas, 8:00 PM, TV27 and DAZN. No line posted yet."
+    "text": "Wednesday at Dallas, 8:00 PM, TV27 and DAZN. The Mavericks (12-8) lost 125-101 at home to Boston Monday; Cooper Flagg, Santi Aldama and Max Christie scored 17 each (AP). No line posted yet."
+   },
+   {
+    "tag": "Standings",
+    "text": "Orlando is 9-10, 2.5 games behind New York (12-8) for sixth and a half game ahead of Cleveland (9-11), which hosts Indiana tonight. Boston (13-8) and Detroit (13-7) both won Monday."
+   },
+   {
+    "tag": "Game",
+    "text": "The Magic average 111.0 points and shoot 38.1% from three on the road, second best in the league, against 102.6 points (lowest in the NBA) and 32.9% at home (Orlando Sentinel)."
+   },
+   {
+    "tag": "Game",
+    "text": "Franz Wagner was one of five East nominees for Player of the Week for Nov 23-29. Miami's Giannis Antetokounmpo won (Hoops Rumors)."
    }
   ],
   "recap": null,
   "preview": {
    "title": "Wednesday at Mavericks, 8:00 PM, TV27",
-   "text": "Dallas (12-7) has won five straight and is 7-2 at home; it hosts Boston Monday night before Orlando arrives. Cooper Flagg leads the Mavericks at 24.8 points per game (ESPN). Kyrie Irving was taken off the injury report for Monday after missing Friday with a knee issue (NBC Sports). ESPN lists Dereck Lively II (foot) out and Daniel Gafford (shoulder) and Caleb Martin (ankle) as game-time decisions. Orlando is 8-4 on the road.",
-   "line": "Not posted yet (FanDuel, Nov 30). ESPN Analytics: DAL 54.9%"
+   "text": "Dallas (12-8, 7-3 at home) lost 125-101 to Boston Monday, ending a five-game win streak; Flagg, Aldama and Christie each scored 17 and Christie made 5 of 7 threes (AP). Flagg leads the Mavericks at 24.8 points per game (ESPN). Caleb Martin (ankle) is day-to-day and Dereck Lively II (foot) is out, per Hoops Nightly. Orlando is 8-4 on the road.",
+   "line": "Not posted yet (Dec 1). ESPN Analytics: DAL 53.2%"
   },
-  "watch": "Wednesday at Dallas, 8:00 PM, TV27, with a possible Porter debut. Sunday, Dec 6 at Cleveland, 6:00 PM."
+  "watch": "Wednesday at Dallas, 8:00 PM, TV27, with Porter a game-time decision. Then Sunday, Dec 6 at Cleveland, 6:00 PM."
  },
  "schedule": {
   "cup": {
@@ -527,7 +519,7 @@
     "d": "2026-12-02",
     "ha": "A",
     "id": "r20261202",
-    "note": "Dallas has won five straight and is 7-2 at home; hosts Boston Monday. Possible Porter debut.",
+    "note": "Dallas (12-8, 7-3 at home) lost 125-101 to Boston Monday, ending a five-game win streak. Porter a game-time decision (ESPN). First of five road games in eight.",
     "opp": "DAL",
     "res": null,
     "t": "8:00 PM",
@@ -1282,7 +1274,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-11-30T11:22:45Z"
+  "updatedAt": "2026-12-01T11:16:04Z"
  },
  "standings": {
   "division": {
@@ -1377,7 +1369,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-01",
    "rows": [
     {
      "abbr": "PHI",
@@ -1401,13 +1393,13 @@
     },
     {
      "abbr": "DET",
-     "w": 12,
+     "w": 13,
      "l": 7,
-     "gb": 3.0,
-     "home": "4-4",
+     "gb": 2.5,
+     "home": "5-4",
      "away": "8-3",
      "l10": "6-4",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "abbr": "MIA",
@@ -1421,13 +1413,13 @@
     },
     {
      "abbr": "BOS",
-     "w": 12,
+     "w": 13,
      "l": 8,
-     "gb": 3.5,
+     "gb": 3.0,
      "home": "6-2",
-     "away": "6-6",
+     "away": "7-6",
      "l10": "4-6",
-     "strk": "L2"
+     "strk": "W1"
     },
     {
      "abbr": "NYK",
@@ -1482,52 +1474,52 @@
     {
      "abbr": "WAS",
      "w": 7,
-     "l": 13,
-     "gb": 8.5,
+     "l": 14,
+     "gb": 9.0,
      "home": "3-7",
-     "away": "4-6",
+     "away": "4-7",
      "l10": "3-7",
-     "strk": "L2"
+     "strk": "L3"
     },
     {
      "abbr": "IND",
      "w": 6,
      "l": 14,
      "gb": 9.5,
-     "home": "3-6",
+     "home": "3-7",
      "away": "3-7",
      "l10": "3-7",
      "strk": "L2"
     },
     {
-     "abbr": "BKN",
+     "abbr": "CHA",
      "w": 5,
      "l": 14,
      "gb": 10.0,
-     "home": "1-6",
-     "away": "4-8",
-     "l10": "3-7",
+     "home": "4-7",
+     "away": "1-7",
+     "l10": "2-8",
      "strk": "W1"
     },
     {
-     "abbr": "CHA",
-     "w": 4,
-     "l": 14,
+     "abbr": "BKN",
+     "w": 5,
+     "l": 15,
      "gb": 10.5,
-     "home": "3-7",
-     "away": "1-7",
-     "l10": "1-9",
-     "strk": "L7"
+     "home": "1-7",
+     "away": "4-8",
+     "l10": "3-7",
+     "strk": "L1"
     },
     {
      "abbr": "MIL",
-     "w": 3,
+     "w": 4,
      "l": 18,
-     "gb": 13.0,
+     "gb": 12.5,
      "home": "2-9",
-     "away": "1-9",
-     "l10": "2-8",
-     "strk": "W1"
+     "away": "2-9",
+     "l10": "3-7",
+     "strk": "W2"
     }
    ]
   },
@@ -1628,7 +1620,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-11-30T11:22:45Z"
+  "updatedAt": "2026-12-01T11:16:04Z"
  },
  "roster": {
   "players": [
@@ -1658,7 +1650,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Missed his 17th straight game Nov 29 at Detroit. Told the Orlando Sentinel Nov 29 he is \"right on schedule\" and the ankle is \"healing really fast and really well\"; he is on the court moving and shooting and now needs to regain his explosiveness and sprinting. The team has not given a timeline."
+    "statusNote": "Missed his 17th straight game Nov 29 at Detroit. Told the Orlando Sentinel Nov 29 he is \"right on schedule\" and the ankle is \"healing really fast and really well\"; he is on the court moving and shooting and now needs to regain his explosiveness and sprinting. The team has not given a timeline. Listed out for Wednesday at Dallas (ESPN)."
    },
    {
     "age": 25,
@@ -1682,7 +1674,7 @@
      "reb": 5.2
     },
     "name": "Franz Wagner",
-    "note": "Missed 48 games last season with a high ankle sprain, then strained his right calf in the playoffs. Left the preseason finale with right shoulder soreness but practiced fully Oct 20 and is off the injury report. Career-high 15 assists Nov 5 at Phoenix, with 6 turnovers. Tied his career high with 38 points Nov 11 at Utah, his third straight 30-point game. Scored 27 with 11 assists Nov 18 vs Philadelphia, his sixth straight 20-point game. Scored 35 with the game-winning jumper with 2.4 seconds left Nov 20 at Brooklyn, his fifth 30-point game this season. His streak of 20-point games ended at seven Nov 22 at Washington (16 pts on 7-of-18). Scored 31 with 7 rebounds and 7 assists Nov 29 at Detroit.",
+    "note": "Missed 48 games last season with a high ankle sprain, then strained his right calf in the playoffs. Left the preseason finale with right shoulder soreness but practiced fully Oct 20 and is off the injury report. Career-high 15 assists Nov 5 at Phoenix, with 6 turnovers. Tied his career high with 38 points Nov 11 at Utah, his third straight 30-point game. Scored 27 with 11 assists Nov 18 vs Philadelphia, his sixth straight 20-point game. Scored 35 with the game-winning jumper with 2.4 seconds left Nov 20 at Brooklyn, his fifth 30-point game this season. His streak of 20-point games ended at seven Nov 22 at Washington (16 pts on 7-of-18). Scored 31 with 7 rebounds and 7 assists Nov 29 at Detroit. One of five East nominees for Player of the Week for Nov 23-29.",
     "num": "22",
     "pos": "F",
     "status": "Healthy",
@@ -1904,7 +1896,7 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Nov 29 at Detroit; no timetable. Assigned to Osceola and recalled Nov 1, presumably for practice. Told the Orlando Sentinel (Oct 28) he expects to play this season. Has not played since March 12."
+    "statusNote": "Out Nov 29 at Detroit and listed out for Dec 2 at Dallas (ESPN); no timetable. Assigned to Osceola and recalled Nov 1, presumably for practice. Told the Orlando Sentinel (Oct 28) he expects to play this season. Has not played since March 12."
    },
    {
     "age": 31,
@@ -1945,7 +1937,7 @@
     "contract": "Two-year minimum: about $2.4M prorated in 2026-27, $3.45M in 2027-28 (second year is a team option, per the Orlando Sentinel)",
     "status": "Day-to-day",
     "injury": "Return-to-competition reconditioning",
-    "statusNote": "Has not made his Magic debut. Sat Nov 28 at Washington and Nov 29 at Detroit while reconditioning (Orlando Sentinel). RotoWire says Wednesday at Dallas is his next chance to debut; no official status for that game yet.",
+    "statusNote": "Has not made his Magic debut. Sat Nov 28 at Washington and Nov 29 at Detroit while reconditioning (Orlando Sentinel). ESPN lists him as a game-time decision for Wednesday at Dallas (not injury related); no official NBA injury report for that game yet.",
     "last": {
      "gp": 38,
      "pts": 17.4,
@@ -2032,7 +2024,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Out Nov 29 at Detroit. Said Nov 14 he is running but not yet doing full-speed sprints; Sweeney said he is \"progressing well and ramping up\" and is evaluated weekly. No timetable."
+    "statusNote": "Out Nov 29 at Detroit and listed out for Dec 2 at Dallas (ESPN). Said Nov 14 he is running but not yet doing full-speed sprints; Sweeney said he is \"progressing well and ramping up\" and is evaluated weekly. No timetable."
    },
    {
     "age": 26,
@@ -2110,11 +2102,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Nov 29 at Detroit. Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
+    "statusNote": "Out Nov 29 at Detroit and listed out for Dec 2 at Dallas (ESPN). Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
    }
   ],
   "statsLabel": "2026-27 per game (through Nov 29)",
-  "updatedAt": "2026-11-30T11:22:45Z"
+  "updatedAt": "2026-12-01T11:16:04Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
