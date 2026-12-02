@@ -5,6 +5,11 @@
   "home": "1-6",
   "keyDates": [
    {
+    "d": "2027-01-07",
+    "label": "Kevin Porter Jr. contract guarantee date",
+    "detail": "Rest of his salary becomes guaranteed if he is not waived by then"
+   },
+   {
     "d": "2027-01-10",
     "detail": "",
     "label": "Jamal Cain contract guarantee date"
@@ -41,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 9-10, seventh in the East, 2.5 games behind New York for sixth and a half game ahead of Cleveland. At Dallas tonight, then at Cleveland Sunday, Dec 6.",
+  "phaseDetail": "Magic 9-10, seventh in the East, two games behind New York for sixth and a game ahead of Cleveland. At Dallas tonight, then at Cleveland Sunday, Dec 6.",
   "record": {
    "w": 9,
    "l": 10
@@ -52,42 +57,46 @@
    "div": 3
   },
   "streak": "W2",
-  "updatedAt": "2026-12-02T09:10:00Z"
+  "updatedAt": "2026-12-02T11:14:52Z"
  },
  "brief": {
   "d": "2026-12-02",
-  "createdAt": "2026-12-02T09:10:00Z",
-  "headline": "Porter Jr. cleared for Magic debut at Dallas tonight",
-  "summary": "Orlando (9-10, seventh in the East) opens a five-games-in-eight-days road stretch at Dallas tonight. Kevin Porter Jr. is not on the initial injury report and is expected to make his Magic debut. Paolo Banchero, Jonathan Isaac, Noah Penda and Izaiyah Nelson remain out.",
+  "createdAt": "2026-12-02T11:14:52Z",
+  "headline": "Porter Jr. set to debut as Magic open road swing at Dallas",
+  "summary": "Orlando (9-10, seventh in the East) plays at Dallas tonight, where DraftKings has the Mavericks as 1.5-point favorites. Kevin Porter Jr. is cleared and expected to make his Magic debut. Tuesday losses by New York and Cleveland left the Magic two games out of sixth and a game clear of eighth.",
   "bullets": [
    {
     "tag": "Health",
-    "text": "Porter was not on Orlando's initial injury report for Wednesday and is expected to debut, per Jason Beede of the Orlando Sentinel (via Hoops Rumors). He said he feels good about his conditioning but has ramped up slowly."
+    "text": "Porter was not on Orlando's initial injury report and is expected to debut, per Jason Beede of the Orlando Sentinel (via Hoops Rumors). Banchero, Isaac, Penda and Nelson are out."
    },
    {
     "tag": "Health",
-    "text": "Isaac still has no return timetable. Jeff Weltman said the team expects him to contribute this season and sees good progress (Hoops Rumors)."
+    "text": "Isaac told the Orlando Sentinel a nerve problem in his left knee caused the sprain that ended his season and keeps setting him back, so he is not doing live play. He does not know when he will return; Jeff Weltman said he expects Isaac to play this season."
+   },
+   {
+    "tag": "Standings",
+    "text": "New York lost 123-117 at Chicago (third straight loss) and Cleveland lost 124-107 at home to Indiana (fourth straight) on Tuesday. Orlando is two games behind the Knicks and one ahead of the Cavaliers, whom it visits Sunday."
+   },
+   {
+    "tag": "Odds",
+    "text": "DraftKings: DAL -1.5, total 218.5, moneyline ORL -103 / DAL -114 (via ESPN). ESPN's BPI gives Dallas a 51.7% chance."
+   },
+   {
+    "tag": "Roster",
+    "text": "Franz Wagner was one of eight East nominees for Player of the Month for October/November. Miami's Giannis Antetokounmpo won (Hoops Rumors)."
    },
    {
     "tag": "Contract",
-    "text": "Porter's two-year deal is guaranteed for $350K this season; the rest becomes guaranteed if he is not waived by Jan 7. The second year is non-guaranteed with a July 8 trigger date (Hoops Rumors)."
-   },
-   {
-    "tag": "Game",
-    "text": "Orlando won the second-chance points battle 25-4 in Sunday's 108-101 win at Detroit. Sean Sweeney credited offensive rebounds and wants fewer turnovers (Hoops Rumors)."
-   },
-   {
-    "tag": "Next game",
-    "text": "Tonight at Dallas, 8:00 PM, TV27 and DAZN. No line confirmed yet."
+    "text": "Porter's deal is guaranteed for $350K this season; the rest becomes guaranteed if he is not waived by Jan 7 (Hoops Rumors)."
    }
   ],
   "recap": null,
   "preview": {
    "title": "Wednesday at Mavericks, 8:00 PM, TV27",
-   "text": "Dallas (12-8, 7-3 at home) lost 125-101 to Boston Monday, ending a five-game win streak; Flagg, Aldama and Christie each scored 17 and Christie made 5 of 7 threes (AP). Flagg leads the Mavericks at 24.8 points per game (ESPN). Caleb Martin (ankle) is day-to-day and Dereck Lively II (foot) is out, per Hoops Nightly. Orlando is 8-4 on the road.",
-   "line": "Not posted yet (Dec 1). ESPN Analytics: DAL 53.2%"
+   "text": "Dallas (12-8, 7-3 at home) lost 125-101 to Boston Monday, ending a five-game win streak. Cooper Flagg averages 24.4 points, 6.4 rebounds and 6.7 assists, and Kyrie Irving 16.3 points (ESPN). Dereck Lively II (foot) is out and Caleb Martin (ankle) is day-to-day. Orlando is 8-4 on the road, and Wagner has averaged 27.9 points over his last 10 games (ESPN).",
+   "line": "DAL -1.5, total 218.5 (DraftKings)"
   },
-  "watch": "Tonight at Dallas, 8:00 PM, TV27, with Porter expected to debut. Then Sunday, Dec 6 at Cleveland, 6:00 PM."
+  "watch": "Tonight at Dallas, 8:00 PM, TV27 and DAZN, with Porter expected to debut. Then Sunday, Dec 6 at Cleveland, 6:00 PM."
  },
  "schedule": {
   "cup": {
@@ -519,7 +528,7 @@
     "d": "2026-12-02",
     "ha": "A",
     "id": "r20261202",
-    "note": "Dallas (12-8, 7-3 at home) lost 125-101 to Boston Monday, ending a five-game win streak. Porter a game-time decision (ESPN). First of five road games in eight.",
+    "note": "Dallas (12-8, 7-3 at home) lost 125-101 to Boston Monday, ending a five-game win streak. Porter cleared to debut. Lively out for DAL. DraftKings: DAL -1.5, total 218.5. First of five road games in Orlando's next eight.",
     "opp": "DAL",
     "res": null,
     "t": "8:00 PM",
@@ -1274,7 +1283,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-01T11:16:04Z"
+  "updatedAt": "2026-12-02T11:14:52Z"
  },
  "standings": {
   "division": {
@@ -1369,33 +1378,33 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "rows": [
     {
      "abbr": "PHI",
-     "w": 16,
+     "w": 17,
      "l": 5,
      "gb": 0.0,
-     "home": "8-3",
+     "home": "9-3",
      "away": "8-2",
-     "l10": "7-3",
-     "strk": "L1"
+     "l10": "8-2",
+     "strk": "W1"
     },
     {
      "abbr": "ATL",
      "w": 13,
-     "l": 6,
-     "gb": 2.0,
+     "l": 7,
+     "gb": 3.0,
      "home": "5-3",
-     "away": "8-3",
-     "l10": "8-2",
-     "strk": "W6"
+     "away": "8-4",
+     "l10": "7-3",
+     "strk": "L1"
     },
     {
      "abbr": "DET",
      "w": 13,
      "l": 7,
-     "gb": 2.5,
+     "gb": 3.0,
      "home": "5-4",
      "away": "8-3",
      "l10": "6-4",
@@ -1403,19 +1412,19 @@
     },
     {
      "abbr": "MIA",
-     "w": 12,
+     "w": 13,
      "l": 7,
      "gb": 3.0,
-     "home": "6-3",
+     "home": "7-3",
      "away": "6-4",
      "l10": "9-1",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "abbr": "BOS",
      "w": 13,
      "l": 8,
-     "gb": 3.0,
+     "gb": 3.5,
      "home": "6-2",
      "away": "7-6",
      "l10": "4-6",
@@ -1424,18 +1433,18 @@
     {
      "abbr": "NYK",
      "w": 12,
-     "l": 8,
-     "gb": 3.5,
+     "l": 9,
+     "gb": 4.5,
      "home": "7-5",
-     "away": "5-3",
+     "away": "5-4",
      "l10": "6-4",
-     "strk": "L2"
+     "strk": "L3"
     },
     {
      "abbr": "ORL",
      "w": 9,
      "l": 10,
-     "gb": 6.0,
+     "gb": 6.5,
      "home": "1-6",
      "away": "8-4",
      "l10": "7-3",
@@ -1444,38 +1453,38 @@
     {
      "abbr": "CLE",
      "w": 9,
-     "l": 11,
-     "gb": 6.5,
-     "home": "7-4",
+     "l": 12,
+     "gb": 7.5,
+     "home": "7-5",
      "away": "2-7",
      "l10": "4-6",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "abbr": "TOR",
      "w": 8,
-     "l": 11,
-     "gb": 7.0,
+     "l": 12,
+     "gb": 8.0,
      "home": "4-7",
-     "away": "4-4",
+     "away": "4-5",
      "l10": "3-7",
-     "strk": "W2"
+     "strk": "L1"
     },
     {
      "abbr": "CHI",
-     "w": 7,
+     "w": 8,
      "l": 12,
      "gb": 8.0,
-     "home": "3-6",
+     "home": "4-6",
      "away": "4-6",
-     "l10": "6-4",
-     "strk": "W3"
+     "l10": "7-3",
+     "strk": "W4"
     },
     {
      "abbr": "WAS",
      "w": 7,
      "l": 14,
-     "gb": 9.0,
+     "gb": 9.5,
      "home": "3-7",
      "away": "4-7",
      "l10": "3-7",
@@ -1483,19 +1492,19 @@
     },
     {
      "abbr": "IND",
-     "w": 6,
+     "w": 7,
      "l": 14,
      "gb": 9.5,
-     "home": "3-7",
-     "away": "3-7",
-     "l10": "3-7",
-     "strk": "L2"
+     "home": "3-6",
+     "away": "4-7",
+     "l10": "4-6",
+     "strk": "W1"
     },
     {
      "abbr": "CHA",
      "w": 5,
      "l": 14,
-     "gb": 10.0,
+     "gb": 10.5,
      "home": "4-7",
      "away": "1-7",
      "l10": "2-8",
@@ -1505,7 +1514,7 @@
      "abbr": "BKN",
      "w": 5,
      "l": 15,
-     "gb": 10.5,
+     "gb": 11.0,
      "home": "1-7",
      "away": "4-8",
      "l10": "3-7",
@@ -1515,9 +1524,9 @@
      "abbr": "MIL",
      "w": 4,
      "l": 18,
-     "gb": 12.5,
-     "home": "2-9",
-     "away": "2-9",
+     "gb": 13.0,
+     "home": "3-9",
+     "away": "1-9",
      "l10": "3-7",
      "strk": "W2"
     }
@@ -1620,7 +1629,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-01T11:16:04Z"
+  "updatedAt": "2026-12-02T11:14:52Z"
  },
  "roster": {
   "players": [
@@ -1650,7 +1659,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Missed his 17th straight game Nov 29 at Detroit. Told the Orlando Sentinel Nov 29 he is \"right on schedule\" and the ankle is \"healing really fast and really well\"; he is on the court moving and shooting and now needs to regain his explosiveness and sprinting. The team has not given a timeline. Listed out for Wednesday at Dallas (ESPN)."
+    "statusNote": "Missed his 17th straight game Nov 29 at Detroit. Told the Orlando Sentinel Nov 29 he is \"right on schedule\" and the ankle is \"healing really fast and really well\"; he is on the court moving and shooting and now needs to regain his explosiveness and sprinting. The team has not given a timeline. Listed out for Dec 2 at Dallas (ESPN)."
    },
    {
     "age": 25,
@@ -1674,7 +1683,7 @@
      "reb": 5.2
     },
     "name": "Franz Wagner",
-    "note": "Missed 48 games last season with a high ankle sprain, then strained his right calf in the playoffs. Left the preseason finale with right shoulder soreness but practiced fully Oct 20 and is off the injury report. Career-high 15 assists Nov 5 at Phoenix, with 6 turnovers. Tied his career high with 38 points Nov 11 at Utah, his third straight 30-point game. Scored 27 with 11 assists Nov 18 vs Philadelphia, his sixth straight 20-point game. Scored 35 with the game-winning jumper with 2.4 seconds left Nov 20 at Brooklyn, his fifth 30-point game this season. His streak of 20-point games ended at seven Nov 22 at Washington (16 pts on 7-of-18). Scored 31 with 7 rebounds and 7 assists Nov 29 at Detroit. One of five East nominees for Player of the Week for Nov 23-29.",
+    "note": "Missed 48 games last season with a high ankle sprain, then strained his right calf in the playoffs. Left the preseason finale with right shoulder soreness but practiced fully Oct 20 and is off the injury report. Career-high 15 assists Nov 5 at Phoenix, with 6 turnovers. Tied his career high with 38 points Nov 11 at Utah, his third straight 30-point game. Scored 27 with 11 assists Nov 18 vs Philadelphia, his sixth straight 20-point game. Scored 35 with the game-winning jumper with 2.4 seconds left Nov 20 at Brooklyn, his fifth 30-point game this season. His streak of 20-point games ended at seven Nov 22 at Washington (16 pts on 7-of-18). Scored 31 with 7 rebounds and 7 assists Nov 29 at Detroit. One of five East nominees for Player of the Week for Nov 23-29. One of eight East nominees for Player of the Month for October/November (Hoops Rumors).",
     "num": "22",
     "pos": "F",
     "status": "Healthy",
@@ -1896,7 +1905,7 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Nov 29 at Detroit and listed out for Dec 2 at Dallas (ESPN); no timetable. Assigned to Osceola and recalled Nov 1, presumably for practice. Told the Orlando Sentinel (Oct 28) he expects to play this season. Has not played since March 12."
+    "statusNote": "Listed out for Dec 2 at Dallas; no timetable. Told the Orlando Sentinel (Dec 1) a nerve problem in his left knee caused the sprain that ended his season and keeps setting him back, so he is not doing live play. Said he does not know when he will return but expects to play this season; Jeff Weltman also said yes. Has not played since March 3 (Orlando Sentinel, Hoops Rumors)."
    },
    {
     "age": 31,
@@ -1934,10 +1943,10 @@
     "ht": "6-5",
     "exp": "6",
     "kind": "Standard",
-    "contract": "Two-year minimum: about $2.4M prorated in 2026-27, $3.45M in 2027-28 (second year is a team option, per the Orlando Sentinel)",
+    "contract": "Two-year minimum: about $2.4M prorated in 2026-27, $3.45M in 2027-28 (second year is a team option, per the Orlando Sentinel); $350K guaranteed this season, the rest guaranteed if not waived by Jan 7 (Hoops Rumors)",
     "status": "Healthy",
     "injury": "",
-    "statusNote": "Not on the initial injury report for Dec 2 at Dallas; expected to make his Magic debut (Orlando Sentinel via Hoops Rumors).",
+    "statusNote": "Cleared on Tuesday's injury report and expected to make his Magic debut Dec 2 at Dallas (Orlando Sentinel via Hoops Rumors). Said his conditioning feels good.",
     "last": {
      "gp": 38,
      "pts": 17.4,
@@ -2106,7 +2115,7 @@
    }
   ],
   "statsLabel": "2026-27 per game (through Nov 29)",
-  "updatedAt": "2026-12-01T11:16:04Z"
+  "updatedAt": "2026-12-02T11:14:52Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
@@ -2182,6 +2191,11 @@
     "text": "The Oct 19 rookie-scale extension deadline passed without a deal. Black becomes a restricted free agent next summer and Orlando can match offers.",
     "title": "Anthony Black: no extension, restricted free agency in 2027",
     "when": "Summer 2027"
+   },
+   {
+    "title": "Kevin Porter Jr. guarantee",
+    "when": "2027-01-07",
+    "text": "Partially guaranteed for $350K this season; the rest becomes guaranteed if he is not waived by Jan 7. Hoops Rumors (via HoopsHype's Michael Scotto) reports the second year is non-guaranteed with a July 8 trigger date."
    },
    {
     "title": "Kevin Porter Jr. team option",

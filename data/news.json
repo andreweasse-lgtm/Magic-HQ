@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "2026-12-02-mavericks-1-5-point-favorites-over-magic",
+   "d": "2026-12-02",
+   "cat": "Game",
+   "headline": "Mavericks 1.5-point favorites over Magic tonight",
+   "summary": "DraftKings lists Dallas -1.5 with a total of 218.5 for tonight's game in Dallas. The Mavericks are without center Dereck Lively II (foot), and Caleb Martin (ankle) is day-to-day.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/game/_/gameId/401910079/magic-mavericks",
+   "flag": null,
+   "addedAt": "2026-12-02T11:14:52Z"
+  },
+  {
    "id": "2026-12-02-porter-jr-cleared-for-magic-debut",
    "d": "2026-12-02",
    "cat": "Injury",
@@ -10,6 +21,39 @@
    "url": "https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html",
    "flag": null,
    "addedAt": "2026-12-02T09:10:00Z"
+  },
+  {
+   "id": "2026-12-01-knicks-and-cavaliers-lose-magic-gain-gro",
+   "d": "2026-12-01",
+   "cat": "Game",
+   "headline": "Knicks and Cavaliers lose, Magic gain ground in East",
+   "summary": "Cleveland lost 124-107 at home to Indiana for its fourth straight loss, and New York fell 123-117 at Chicago for its third in a row. Orlando (9-10) is two games behind the Knicks for sixth and a game ahead of the Cavaliers, whom it visits Sunday.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap?gameId=401910068",
+   "flag": null,
+   "addedAt": "2026-12-02T11:14:52Z"
+  },
+  {
+   "id": "2026-12-01-isaac-says-knee-nerve-issue-still-settin",
+   "d": "2026-12-01",
+   "cat": "Injury",
+   "headline": "Isaac says knee nerve issue still setting him back",
+   "summary": "Jonathan Isaac said a nerve problem in his left knee caused the sprain that ended his season and keeps setting back his return to live play. He does not know when he will return, but he and Jeff Weltman both said he will play this season.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-jonathan-isaac-explains-more-221700421.html",
+   "flag": null,
+   "addedAt": "2026-12-02T11:14:52Z"
+  },
+  {
+   "id": "2026-12-01-wagner-among-east-nominees-for-player-of",
+   "d": "2026-12-01",
+   "cat": "Player",
+   "headline": "Wagner among East nominees for Player of the Month",
+   "summary": "Franz Wagner was one of eight Eastern Conference nominees for October/November Player of the Month. Miami's Giannis Antetokounmpo won in the East and Victor Wembanyama in the West.",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/nba-names-wemby-giannis-players-of-the-month.html",
+   "flag": null,
+   "addedAt": "2026-12-02T11:14:52Z"
   },
   {
    "id": "2026-12-01-porter-listed-as-game-time-decision-for",
@@ -2221,17 +2265,6 @@
    "flag": null,
    "addedAt": "2026-09-23T00:47:00Z",
    "id": "2026-09-03-dazn-named-exclusive-streaming-partner"
-  },
-  {
-   "d": "2026-09-02",
-   "cat": "Team/Business",
-   "headline": "Gray Media deal adds free games in North Florida",
-   "summary": "About 70 games on WTGB (Gainesville), WJHG (Panama City) and WCTV (Tallahassee).",
-   "source": "GlobeNewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/09/02/3355295/0/en/orlando-magic-and-gray-media-announce-full-season-broadcast-partnership.html",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-02-gray-media-deal-adds-free-games-in-north"
   }
  ]
 }
