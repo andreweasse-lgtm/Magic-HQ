@@ -41,7 +41,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 9-10, seventh in the East, 2.5 games behind New York for sixth and a half game ahead of Cleveland. At Dallas Wednesday, then at Cleveland Sunday, Dec 6.",
+  "phaseDetail": "Magic 9-10, seventh in the East, 2.5 games behind New York for sixth and a half game ahead of Cleveland. At Dallas tonight, then at Cleveland Sunday, Dec 6.",
   "record": {
    "w": 9,
    "l": 10
@@ -52,33 +52,33 @@
    "div": 3
   },
   "streak": "W2",
-  "updatedAt": "2026-12-01T21:58:46Z"
+  "updatedAt": "2026-12-02T09:10:00Z"
  },
  "brief": {
-  "d": "2026-12-01",
-  "createdAt": "2026-12-01T11:16:04Z",
-  "headline": "Off day before Dallas; Porter Jr. a game-time call for Wednesday",
-  "summary": "No Magic game Monday or Tuesday. Orlando (9-10) stays seventh in the East and starts a stretch of five road games in eight Wednesday at Dallas, which lost 125-101 to Boston on Monday to end a five-game win streak. ESPN lists Kevin Porter Jr. as a game-time decision for his Magic debut, and Paolo Banchero is still out with no return date.",
+  "d": "2026-12-02",
+  "createdAt": "2026-12-02T09:10:00Z",
+  "headline": "Porter Jr. cleared for Magic debut at Dallas tonight",
+  "summary": "Orlando (9-10, seventh in the East) opens a five-games-in-eight-days road stretch at Dallas tonight. Kevin Porter Jr. is not on the initial injury report and is expected to make his Magic debut. Paolo Banchero, Jonathan Isaac, Noah Penda and Izaiyah Nelson remain out.",
   "bullets": [
    {
     "tag": "Health",
-    "text": "ESPN lists Kevin Porter Jr. as a game-time decision for Wednesday (not injury related) as he finishes reconditioning. Banchero, Isaac, Penda and Nelson are listed out. The official NBA injury report for the game is not out yet."
+    "text": "Porter was not on Orlando's initial injury report for Wednesday and is expected to debut, per Jason Beede of the Orlando Sentinel (via Hoops Rumors). He said he feels good about his conditioning but has ramped up slowly."
+   },
+   {
+    "tag": "Health",
+    "text": "Isaac still has no return timetable. Jeff Weltman said the team expects him to contribute this season and sees good progress (Hoops Rumors)."
+   },
+   {
+    "tag": "Contract",
+    "text": "Porter's two-year deal is guaranteed for $350K this season; the rest becomes guaranteed if he is not waived by Jan 7. The second year is non-guaranteed with a July 8 trigger date (Hoops Rumors)."
+   },
+   {
+    "tag": "Game",
+    "text": "Orlando won the second-chance points battle 25-4 in Sunday's 108-101 win at Detroit. Sean Sweeney credited offensive rebounds and wants fewer turnovers (Hoops Rumors)."
    },
    {
     "tag": "Next game",
-    "text": "Wednesday at Dallas, 8:00 PM, TV27 and DAZN. The Mavericks (12-8) lost 125-101 at home to Boston Monday; Cooper Flagg, Santi Aldama and Max Christie scored 17 each (AP). No line posted yet."
-   },
-   {
-    "tag": "Standings",
-    "text": "Orlando is 9-10, 2.5 games behind New York (12-8) for sixth and a half game ahead of Cleveland (9-11), which hosts Indiana tonight. Boston (13-8) and Detroit (13-7) both won Monday."
-   },
-   {
-    "tag": "Game",
-    "text": "The Magic average 111.0 points and shoot 38.1% from three on the road, second best in the league, against 102.6 points (lowest in the NBA) and 32.9% at home (Orlando Sentinel)."
-   },
-   {
-    "tag": "Game",
-    "text": "Franz Wagner was one of five East nominees for Player of the Week for Nov 23-29. Miami's Giannis Antetokounmpo won (Hoops Rumors)."
+    "text": "Tonight at Dallas, 8:00 PM, TV27 and DAZN. No line confirmed yet."
    }
   ],
   "recap": null,
@@ -87,7 +87,7 @@
    "text": "Dallas (12-8, 7-3 at home) lost 125-101 to Boston Monday, ending a five-game win streak; Flagg, Aldama and Christie each scored 17 and Christie made 5 of 7 threes (AP). Flagg leads the Mavericks at 24.8 points per game (ESPN). Caleb Martin (ankle) is day-to-day and Dereck Lively II (foot) is out, per Hoops Nightly. Orlando is 8-4 on the road.",
    "line": "Not posted yet (Dec 1). ESPN Analytics: DAL 53.2%"
   },
-  "watch": "Wednesday at Dallas, 8:00 PM, TV27, with Porter a game-time decision. Then Sunday, Dec 6 at Cleveland, 6:00 PM."
+  "watch": "Tonight at Dallas, 8:00 PM, TV27, with Porter expected to debut. Then Sunday, Dec 6 at Cleveland, 6:00 PM."
  },
  "schedule": {
   "cup": {
@@ -1935,9 +1935,9 @@
     "exp": "6",
     "kind": "Standard",
     "contract": "Two-year minimum: about $2.4M prorated in 2026-27, $3.45M in 2027-28 (second year is a team option, per the Orlando Sentinel)",
-    "status": "Day-to-day",
-    "injury": "Return-to-competition reconditioning",
-    "statusNote": "Has not made his Magic debut. Sat Nov 28 at Washington and Nov 29 at Detroit while reconditioning (Orlando Sentinel). ESPN lists him as a game-time decision for Wednesday at Dallas (not injury related); no official NBA injury report for that game yet.",
+    "status": "Healthy",
+    "injury": "",
+    "statusNote": "Not on the initial injury report for Dec 2 at Dallas; expected to make his Magic debut (Orlando Sentinel via Hoops Rumors).",
     "last": {
      "gp": 38,
      "pts": 17.4,

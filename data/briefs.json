@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "d": "2026-12-01",
+   "createdAt": "2026-12-01T11:16:04Z",
+   "headline": "Off day before Dallas; Porter Jr. a game-time call for Wednesday",
+   "summary": "No Magic game Monday or Tuesday. Orlando (9-10) stays seventh in the East and starts a stretch of five road games in eight Wednesday at Dallas, which lost 125-101 to Boston on Monday to end a five-game win streak. ESPN lists Kevin Porter Jr. as a game-time decision for his Magic debut, and Paolo Banchero is still out with no return date.",
+   "bullets": [
+    {
+     "tag": "Health",
+     "text": "ESPN lists Kevin Porter Jr. as a game-time decision for Wednesday (not injury related) as he finishes reconditioning. Banchero, Isaac, Penda and Nelson are listed out. The official NBA injury report for the game is not out yet."
+    },
+    {
+     "tag": "Next game",
+     "text": "Wednesday at Dallas, 8:00 PM, TV27 and DAZN. The Mavericks (12-8) lost 125-101 at home to Boston Monday; Cooper Flagg, Santi Aldama and Max Christie scored 17 each (AP). No line posted yet."
+    },
+    {
+     "tag": "Standings",
+     "text": "Orlando is 9-10, 2.5 games behind New York (12-8) for sixth and a half game ahead of Cleveland (9-11), which hosts Indiana tonight. Boston (13-8) and Detroit (13-7) both won Monday."
+    },
+    {
+     "tag": "Game",
+     "text": "The Magic average 111.0 points and shoot 38.1% from three on the road, second best in the league, against 102.6 points (lowest in the NBA) and 32.9% at home (Orlando Sentinel)."
+    },
+    {
+     "tag": "Game",
+     "text": "Franz Wagner was one of five East nominees for Player of the Week for Nov 23-29. Miami's Giannis Antetokounmpo won (Hoops Rumors)."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Wednesday at Mavericks, 8:00 PM, TV27",
+    "text": "Dallas (12-8, 7-3 at home) lost 125-101 to Boston Monday, ending a five-game win streak; Flagg, Aldama and Christie each scored 17 and Christie made 5 of 7 threes (AP). Flagg leads the Mavericks at 24.8 points per game (ESPN). Caleb Martin (ankle) is day-to-day and Dereck Lively II (foot) is out, per Hoops Nightly. Orlando is 8-4 on the road.",
+    "line": "Not posted yet (Dec 1). ESPN Analytics: DAL 53.2%"
+   },
+   "watch": "Wednesday at Dallas, 8:00 PM, TV27, with Porter a game-time decision. Then Sunday, Dec 6 at Cleveland, 6:00 PM."
+  },
+  {
    "d": "2026-11-30",
    "createdAt": "2026-11-30T11:22:45Z",
    "headline": "Banchero 'right on schedule'; Magic alone in seventh before Dallas trip",
