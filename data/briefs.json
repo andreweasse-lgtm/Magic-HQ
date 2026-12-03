@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "d": "2026-12-02",
+   "createdAt": "2026-12-02T11:14:52Z",
+   "headline": "Porter Jr. set to debut as Magic open road swing at Dallas",
+   "summary": "Orlando (9-10, seventh in the East) plays at Dallas tonight, where DraftKings has the Mavericks as 1.5-point favorites. Kevin Porter Jr. is cleared and expected to make his Magic debut. Tuesday losses by New York and Cleveland left the Magic two games out of sixth and a game clear of eighth.",
+   "bullets": [
+    {
+     "tag": "Health",
+     "text": "Porter was not on Orlando's initial injury report and is expected to debut, per Jason Beede of the Orlando Sentinel (via Hoops Rumors). Banchero, Isaac, Penda and Nelson are out."
+    },
+    {
+     "tag": "Health",
+     "text": "Isaac told the Orlando Sentinel a nerve problem in his left knee caused the sprain that ended his season and keeps setting him back, so he is not doing live play. He does not know when he will return; Jeff Weltman said he expects Isaac to play this season."
+    },
+    {
+     "tag": "Standings",
+     "text": "New York lost 123-117 at Chicago (third straight loss) and Cleveland lost 124-107 at home to Indiana (fourth straight) on Tuesday. Orlando is two games behind the Knicks and one ahead of the Cavaliers, whom it visits Sunday."
+    },
+    {
+     "tag": "Odds",
+     "text": "DraftKings: DAL -1.5, total 218.5, moneyline ORL -103 / DAL -114 (via ESPN). ESPN's BPI gives Dallas a 51.7% chance."
+    },
+    {
+     "tag": "Roster",
+     "text": "Franz Wagner was one of eight East nominees for Player of the Month for October/November. Miami's Giannis Antetokounmpo won (Hoops Rumors)."
+    },
+    {
+     "tag": "Contract",
+     "text": "Porter's deal is guaranteed for $350K this season; the rest becomes guaranteed if he is not waived by Jan 7 (Hoops Rumors)."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Wednesday at Mavericks, 8:00 PM, TV27",
+    "text": "Dallas (12-8, 7-3 at home) lost 125-101 to Boston Monday, ending a five-game win streak. Cooper Flagg averages 24.4 points, 6.4 rebounds and 6.7 assists, and Kyrie Irving 16.3 points (ESPN). Dereck Lively II (foot) is out and Caleb Martin (ankle) is day-to-day. Orlando is 8-4 on the road, and Wagner has averaged 27.9 points over his last 10 games (ESPN).",
+    "line": "DAL -1.5, total 218.5 (DraftKings)"
+   },
+   "watch": "Tonight at Dallas, 8:00 PM, TV27 and DAZN, with Porter expected to debut. Then Sunday, Dec 6 at Cleveland, 6:00 PM."
+  },
+  {
    "d": "2026-12-01",
    "createdAt": "2026-12-01T11:16:04Z",
    "headline": "Off day before Dallas; Porter Jr. a game-time call for Wednesday",
@@ -2136,25 +2175,6 @@
    "recap": null,
    "preview": null,
    "watch": "Next up: Monday and Tuesday practices, then preseason at Memphis Oct 7."
-  },
-  {
-   "d": "2026-10-03",
-   "createdAt": "2026-10-03T09:27:17Z",
-   "headline": "Quiet Saturday in camp; Penda and Black near return",
-   "summary": "No new developments since Friday. Noah Penda (hamstring) and Anthony Black (ankle) were doing non-contact work and are close to full availability, per Sean Sweeney. Preseason opens Wednesday at Memphis.",
-   "bullets": [
-    {
-     "tag": "Health",
-     "text": "Penda (hamstring) and Black (ankle) remain in non-contact drills, close to full availability."
-    },
-    {
-     "tag": "Next game",
-     "text": "Preseason opener at Memphis, Wednesday Oct 7, 8:00 PM ET."
-    }
-   ],
-   "recap": null,
-   "preview": null,
-   "watch": "Next up: more camp practices, then preseason at Memphis Oct 7."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "away": "8-4",
+  "away": "9-4",
   "coach": "Sean Sweeney",
   "home": "1-6",
   "keyDates": [
@@ -32,13 +32,13 @@
   ],
   "l10": "7-3",
   "lastGame": {
-   "d": "2026-11-29",
-   "opp": "DET",
+   "d": "2026-12-02",
+   "opp": "DAL",
    "ha": "A",
-   "us": 108,
-   "them": 101,
+   "us": 104,
+   "them": 96,
    "wl": "W",
-   "label": "at Pistons"
+   "label": "at Mavericks"
   },
   "lastSeason": {
    "l": 37,
@@ -46,9 +46,9 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 9-10, seventh in the East, two games behind New York for sixth and a game ahead of Cleveland. At Dallas tonight, then at Cleveland Sunday, Dec 6.",
+  "phaseDetail": "Magic 10-10 after three straight wins, seventh in the East, a game behind New York for sixth and 1.5 ahead of Cleveland. Next: at Cleveland Sunday, Dec 6, 6:00 PM.",
   "record": {
-   "w": 9,
+   "w": 10,
    "l": 10
   },
   "season": "2026-27",
@@ -56,47 +56,47 @@
    "conf": 7,
    "div": 3
   },
-  "streak": "W2",
-  "updatedAt": "2026-12-03T03:11:49Z"
+  "streak": "W3",
+  "updatedAt": "2026-12-03T11:16:45Z"
  },
  "brief": {
-  "d": "2026-12-02",
-  "createdAt": "2026-12-02T11:14:52Z",
-  "headline": "Porter Jr. set to debut as Magic open road swing at Dallas",
-  "summary": "Orlando (9-10, seventh in the East) plays at Dallas tonight, where DraftKings has the Mavericks as 1.5-point favorites. Kevin Porter Jr. is cleared and expected to make his Magic debut. Tuesday losses by New York and Cleveland left the Magic two games out of sixth and a game clear of eighth.",
+  "d": "2026-12-03",
+  "createdAt": "2026-12-03T11:16:45Z",
+  "headline": "Da Silva's perfect 7-for-7 from three lifts Magic to .500",
+  "summary": "Orlando came back from 17 points down to win 104-96 at Dallas on Wednesday, its third straight win and the first time this season it has reached .500. Tristan da Silva made all seven of his threes, a franchise record, and Wendell Carter Jr. returned after a brief exit with right hip tightness. The Magic practice at home before visiting Cleveland on Sunday.",
   "bullets": [
    {
-    "tag": "Health",
-    "text": "Porter was not on Orlando's initial injury report and is expected to debut, per Jason Beede of the Orlando Sentinel (via Hoops Rumors). Banchero, Isaac, Penda and Nelson are out."
+    "tag": "Game",
+    "text": "Wagner had 26 points, 12 rebounds and 6 assists (his eighth double-double), da Silva 23 off the bench on 8-of-9 shooting and Bane 22 with seven threes. It was the first time two Magic players made seven or more threes in the same game (Orlando Sentinel)."
    },
    {
-    "tag": "Health",
-    "text": "Isaac told the Orlando Sentinel a nerve problem in his left knee caused the sprain that ended his season and keeps setting him back, so he is not doing live play. He does not know when he will return; Jeff Weltman said he expects Isaac to play this season."
-   },
-   {
-    "tag": "Standings",
-    "text": "New York lost 123-117 at Chicago (third straight loss) and Cleveland lost 124-107 at home to Indiana (fourth straight) on Tuesday. Orlando is two games behind the Knicks and one ahead of the Cavaliers, whom it visits Sunday."
-   },
-   {
-    "tag": "Odds",
-    "text": "DraftKings: DAL -1.5, total 218.5, moneyline ORL -103 / DAL -114 (via ESPN). ESPN's BPI gives Dallas a 51.7% chance."
+    "tag": "Game",
+    "text": "Orlando made 16 of 41 threes to Dallas's 6 of 27 and won the second half 55-40, overcoming a 52-34 deficit in the paint. Cooper Flagg had 28 points, 8 rebounds and 10 assists for Dallas."
    },
    {
     "tag": "Roster",
-    "text": "Franz Wagner was one of eight East nominees for Player of the Month for October/November. Miami's Giannis Antetokounmpo won (Hoops Rumors)."
+    "text": "Kevin Porter Jr. debuted off the bench: 0 points on 0-of-5 shooting, 5 rebounds and 3 assists in 13 minutes. Anthony Black added 11 points, 8 rebounds and 8 assists in 32 minutes off the bench."
    },
    {
-    "tag": "Contract",
-    "text": "Porter's deal is guaranteed for $350K this season; the rest becomes guaranteed if he is not waived by Jan 7 (Hoops Rumors)."
+    "tag": "Health",
+    "text": "Carter Jr. left early in the third quarter with right hip tightness and was listed questionable to return, but came back later in the quarter and finished with 7 points and 9 rebounds in 35 minutes."
+   },
+   {
+    "tag": "Health",
+    "text": "Noah Penda (partial hamstring tear) is sprinting and said his MRI came back good, but called it \"still a long process\"; he now has to sustain the work longer and with contact (Orlando Sentinel). No timetable. Banchero, Isaac and Nelson also remain out."
+   },
+   {
+    "tag": "Standings",
+    "text": "Milwaukee beat New York 114-103, the Knicks' fourth straight loss. Orlando (10-10) is one game behind the Knicks (12-10) for sixth and 1.5 games ahead of eighth-place Cleveland (9-12)."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Wednesday at Mavericks, 8:00 PM, TV27",
-   "text": "Dallas (12-8, 7-3 at home) lost 125-101 to Boston Monday, ending a five-game win streak. Cooper Flagg averages 24.4 points, 6.4 rebounds and 6.7 assists, and Kyrie Irving 16.3 points (ESPN). Dereck Lively II (foot) is out and Caleb Martin (ankle) is day-to-day. Orlando is 8-4 on the road, and Wagner has averaged 27.9 points over his last 10 games (ESPN).",
-   "line": "DAL -1.5, total 218.5 (DraftKings)"
+  "recap": {
+   "title": "Magic 104, Mavericks 96",
+   "text": "Dallas led 31-23 after one quarter and by as many as 17 in the second before Orlando cut it to 56-49 at halftime. The Magic opened the third on a 7-0 run, took a 77-76 lead on a Wagner jumper late in the quarter, and pulled away when da Silva's three made it 103-96 with 56 seconds left. Wagner scored 16 of his 26 in the second half. Orlando committed 18 turnovers that Dallas turned into 17 points. It was a return to Dallas for coach Sean Sweeney, a Mavericks assistant from 2021 to 2025.",
+   "leaders": "Wagner 26 pts, 12 reb, 6 ast; da Silva 23 pts (7-7 3PT); Bane 22 pts (7 threes); Black 11 pts, 8 reb, 8 ast"
   },
-  "watch": "Tonight at Dallas, 8:00 PM, TV27 and DAZN, with Porter expected to debut. Then Sunday, Dec 6 at Cleveland, 6:00 PM."
+  "preview": null,
+  "watch": "Practice days at home, then Sunday, Dec 6 at Cleveland (9-12, four straight losses), 6:00 PM on TV27 and DAZN."
  },
  "schedule": {
   "cup": {
@@ -530,7 +530,13 @@
     "id": "r20261202",
     "note": "Dallas (12-8, 7-3 at home) lost 125-101 to Boston Monday, ending a five-game win streak. Porter cleared to debut. Lively out for DAL. DraftKings: DAL -1.5, total 218.5. First of five road games in Orlando's next eight.",
     "opp": "DAL",
-    "res": null,
+    "res": {
+     "us": 104,
+     "them": 96,
+     "wl": "W",
+     "ot": "",
+     "note": "da Silva 23 pts on 7-of-7 threes (franchise record for threes without a miss); Wagner 26 pts, 12 reb, 6 ast; Bane 22 (7 threes); Black 11 pts, 8 reb, 8 ast; Porter Jr. 0 pts, 5 reb, 3 ast in his debut; Carter Jr. briefly left with right hip tightness; trailed by 17 in the second quarter; Flagg 28 pts, 10 ast for DAL"
+    },
     "t": "8:00 PM",
     "tag": "",
     "tv": "TV27, DAZN",
@@ -543,7 +549,7 @@
     "t": "6:00 PM",
     "ha": "A",
     "opp": "CLE",
-    "tv": "TBD",
+    "tv": "TV27, DAZN",
     "tag": "",
     "note": "Added by the NBA Nov 27 after Orlando missed the Cup knockout round.",
     "res": null
@@ -1283,7 +1289,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-02T11:14:52Z"
+  "updatedAt": "2026-12-03T11:16:45Z"
  },
  "standings": {
   "division": {
@@ -1378,43 +1384,33 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-03",
    "rows": [
     {
      "abbr": "PHI",
-     "w": 17,
+     "w": 18,
      "l": 5,
      "gb": 0.0,
-     "home": "9-3",
+     "home": "10-3",
      "away": "8-2",
      "l10": "8-2",
-     "strk": "W1"
-    },
-    {
-     "abbr": "ATL",
-     "w": 13,
-     "l": 7,
-     "gb": 3.0,
-     "home": "5-3",
-     "away": "8-4",
-     "l10": "7-3",
-     "strk": "L1"
+     "strk": "W2"
     },
     {
      "abbr": "DET",
-     "w": 13,
+     "w": 14,
      "l": 7,
      "gb": 3.0,
-     "home": "5-4",
+     "home": "6-4",
      "away": "8-3",
      "l10": "6-4",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "abbr": "MIA",
      "w": 13,
      "l": 7,
-     "gb": 3.0,
+     "gb": 3.5,
      "home": "7-3",
      "away": "6-4",
      "l10": "9-1",
@@ -1422,113 +1418,123 @@
     },
     {
      "abbr": "BOS",
-     "w": 13,
+     "w": 14,
      "l": 8,
      "gb": 3.5,
-     "home": "6-2",
+     "home": "7-2",
      "away": "7-6",
      "l10": "4-6",
-     "strk": "W1"
+     "strk": "W2"
+    },
+    {
+     "abbr": "ATL",
+     "w": 13,
+     "l": 8,
+     "gb": 4.0,
+     "home": "5-4",
+     "away": "8-4",
+     "l10": "6-4",
+     "strk": "L2"
     },
     {
      "abbr": "NYK",
      "w": 12,
-     "l": 9,
-     "gb": 4.5,
+     "l": 10,
+     "gb": 5.5,
      "home": "7-5",
-     "away": "5-4",
+     "away": "5-5",
      "l10": "6-4",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "abbr": "ORL",
-     "w": 9,
+     "w": 10,
      "l": 10,
      "gb": 6.5,
      "home": "1-6",
-     "away": "8-4",
+     "away": "9-4",
      "l10": "7-3",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "abbr": "CLE",
      "w": 9,
      "l": 12,
-     "gb": 7.5,
+     "gb": 8.0,
      "home": "7-5",
      "away": "2-7",
      "l10": "4-6",
      "strk": "L4"
     },
     {
-     "abbr": "TOR",
-     "w": 8,
-     "l": 12,
-     "gb": 8.0,
-     "home": "4-7",
-     "away": "4-5",
-     "l10": "3-7",
-     "strk": "L1"
-    },
-    {
      "abbr": "CHI",
      "w": 8,
      "l": 12,
-     "gb": 8.0,
+     "gb": 8.5,
      "home": "4-6",
      "away": "4-6",
      "l10": "7-3",
      "strk": "W4"
     },
     {
+     "abbr": "TOR",
+     "w": 8,
+     "l": 13,
+     "gb": 9.0,
+     "home": "4-7",
+     "away": "4-6",
+     "l10": "3-7",
+     "strk": "L2"
+    },
+    {
+     "abbr": "IND",
+     "w": 8,
+     "l": 14,
+     "gb": 9.5,
+     "home": "3-6",
+     "away": "5-7",
+     "l10": "4-6",
+     "strk": "W2"
+    },
+    {
      "abbr": "WAS",
      "w": 7,
      "l": 14,
-     "gb": 9.5,
+     "gb": 10.0,
      "home": "3-7",
      "away": "4-7",
      "l10": "3-7",
      "strk": "L3"
     },
     {
-     "abbr": "IND",
-     "w": 7,
-     "l": 14,
-     "gb": 9.5,
-     "home": "3-6",
-     "away": "4-7",
-     "l10": "4-6",
+     "abbr": "BKN",
+     "w": 6,
+     "l": 15,
+     "gb": 11.0,
+     "home": "1-7",
+     "away": "5-8",
+     "l10": "3-7",
      "strk": "W1"
     },
     {
      "abbr": "CHA",
      "w": 5,
-     "l": 14,
-     "gb": 10.5,
-     "home": "4-7",
-     "away": "1-7",
-     "l10": "2-8",
-     "strk": "W1"
-    },
-    {
-     "abbr": "BKN",
-     "w": 5,
      "l": 15,
-     "gb": 11.0,
-     "home": "1-7",
-     "away": "4-8",
-     "l10": "3-7",
+     "gb": 11.5,
+     "home": "4-7",
+     "away": "1-8",
+     "l10": "2-8",
      "strk": "L1"
     },
     {
      "abbr": "MIL",
-     "w": 4,
+     "w": 5,
      "l": 18,
      "gb": 13.0,
-     "home": "3-9",
+     "home": "4-9",
      "away": "1-9",
-     "l10": "3-7",
-     "strk": "W2"
+     "l10": "4-6",
+     "strk": "W3"
     }
    ]
   },
@@ -1629,7 +1635,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-02T11:14:52Z"
+  "updatedAt": "2026-12-03T11:16:45Z"
  },
  "roster": {
   "players": [
@@ -1659,17 +1665,17 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Missed his 17th straight game Nov 29 at Detroit. Told the Orlando Sentinel Nov 29 he is \"right on schedule\" and the ankle is \"healing really fast and really well\"; he is on the court moving and shooting and now needs to regain his explosiveness and sprinting. The team has not given a timeline. Listed out for Dec 2 at Dallas (ESPN)."
+    "statusNote": "Missed his 17th straight game Nov 29 at Detroit. Told the Orlando Sentinel Nov 29 he is \"right on schedule\" and the ankle is \"healing really fast and really well\"; he is on the court moving and shooting and now needs to regain his explosiveness and sprinting. The team has not given a timeline. Missed his 18th straight game Dec 2 at Dallas."
    },
    {
     "age": 25,
     "contract": "$41.8M. Signed through 2029-30",
     "cur": {
-     "gp": 19,
-     "pts": 24.5,
-     "reb": 6.8,
-     "ast": 7.9,
-     "fg": 0.47
+     "gp": 20,
+     "pts": 24.6,
+     "reb": 7.1,
+     "ast": 7.8,
+     "fg": 0.466
     },
     "exp": "5",
     "ht": "6-10",
@@ -1693,11 +1699,11 @@
     "age": 28,
     "contract": "$39.4M. Signed through 2028-29",
     "cur": {
-     "gp": 18,
-     "pts": 18.5,
-     "reb": 3.8,
-     "ast": 3.1,
-     "fg": 0.436
+     "gp": 19,
+     "pts": 18.7,
+     "reb": 3.7,
+     "ast": 3.0,
+     "fg": 0.433
     },
     "exp": "6",
     "ht": "6-6",
@@ -1721,11 +1727,11 @@
     "age": 25,
     "contract": "$32.4M. Signed through 2029-30",
     "cur": {
-     "gp": 11,
-     "pts": 9.1,
-     "reb": 5.5,
-     "ast": 4.9,
-     "fg": 0.35
+     "gp": 12,
+     "pts": 8.7,
+     "reb": 5.3,
+     "ast": 4.8,
+     "fg": 0.339
     },
     "exp": "5",
     "ht": "6-5",
@@ -1749,11 +1755,11 @@
     "age": 22,
     "contract": "$10.1M. Final rookie-scale year. No extension; restricted free agent in 2027",
     "cur": {
-     "gp": 15,
-     "pts": 14.7,
-     "reb": 4.8,
-     "ast": 5.1,
-     "fg": 0.439
+     "gp": 16,
+     "pts": 14.5,
+     "reb": 5.0,
+     "ast": 5.3,
+     "fg": 0.426
     },
     "exp": "3",
     "ht": "6-7",
@@ -1767,7 +1773,7 @@
      "reb": 3.8
     },
     "name": "Anthony Black",
-    "note": "No rookie-scale extension by the Oct 19 deadline; restricted free agent in 2027. Sat out Nov 2 vs Washington to manage a right ankle sprain and returned Nov 5 at Phoenix. Left Nov 7 at Golden State with a cramp with 2:47 left in overtime and did not return, per Sweeney. Missed Nov 28 at Washington with back soreness, then returned Nov 29 at Detroit off the bench for the first time since Oct 25 (7 pts, 5 ast in 19 min).",
+    "note": "No rookie-scale extension by the Oct 19 deadline; restricted free agent in 2027. Sat out Nov 2 vs Washington to manage a right ankle sprain and returned Nov 5 at Phoenix. Left Nov 7 at Golden State with a cramp with 2:47 left in overtime and did not return, per Sweeney. Missed Nov 28 at Washington with back soreness, then returned Nov 29 at Detroit off the bench for the first time since Oct 25 (7 pts, 5 ast in 19 min). Had 11 points, 8 rebounds and 8 assists off the bench Dec 2 at Dallas.",
     "num": "0",
     "pos": "G",
     "status": "Healthy",
@@ -1777,11 +1783,11 @@
     "age": 27,
     "contract": "$18.1M. Through 2028-29 (team option in 2028-29)",
     "cur": {
-     "gp": 19,
-     "pts": 12.7,
+     "gp": 20,
+     "pts": 12.4,
      "reb": 8.8,
      "ast": 1.6,
-     "fg": 0.566
+     "fg": 0.563
     },
     "exp": "8",
     "ht": "6-10",
@@ -1799,17 +1805,17 @@
     "num": "34",
     "pos": "C-F",
     "status": "Healthy",
-    "statusNote": ""
+    "statusNote": "Left early in the third quarter Dec 2 at Dallas with right hip tightness and was listed questionable to return, but came back later in the quarter and played 35 minutes (Orlando Sentinel)."
    },
    {
     "age": 35,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 16,
-     "pts": 4.4,
-     "reb": 3.7,
-     "ast": 1.3,
-     "fg": 0.426
+     "gp": 17,
+     "pts": 4.5,
+     "reb": 3.5,
+     "ast": 1.2,
+     "fg": 0.42
     },
     "exp": "15",
     "ht": "6-9",
@@ -1833,11 +1839,11 @@
     "age": 25,
     "contract": "$4.0M. 2027-28 team option ($6.1M) exercised Oct 21; signed through 2027-28",
     "cur": {
-     "gp": 17,
-     "pts": 14.4,
-     "reb": 3.6,
+     "gp": 18,
+     "pts": 14.9,
+     "reb": 3.8,
      "ast": 1.6,
-     "fg": 0.473
+     "fg": 0.492
     },
     "exp": "2",
     "ht": "6-8",
@@ -1851,7 +1857,7 @@
      "reb": 3.7
     },
     "name": "Tristan da Silva",
-    "note": "Played World Cup qualifiers for Germany in August. Moved to the bench Nov 16 when Suggs rejoined the starting lineup. Scored a team-high 18 off the bench (4 threes) Nov 22 at Washington. Scored 22 off the bench with six threes Nov 28 at Washington.",
+    "note": "Played World Cup qualifiers for Germany in August. Moved to the bench Nov 16 when Suggs rejoined the starting lineup. Scored a team-high 18 off the bench (4 threes) Nov 22 at Washington. Scored 22 off the bench with six threes Nov 28 at Washington. Went 7-for-7 from three for 23 points off the bench Dec 2 at Dallas, the most threes without a miss in franchise history.",
     "num": "23",
     "pos": "F",
     "status": "Healthy",
@@ -1861,11 +1867,11 @@
     "age": 27,
     "contract": "$7.6M. Final year, UFA 2027",
     "cur": {
-     "gp": 17,
+     "gp": 18,
      "pts": 4.5,
-     "reb": 4.8,
+     "reb": 4.6,
      "ast": 0.8,
-     "fg": 0.66
+     "fg": 0.673
     },
     "exp": "7",
     "ht": "6-11",
@@ -1905,7 +1911,7 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Listed out for Dec 2 at Dallas; no timetable. Told the Orlando Sentinel (Dec 1) a nerve problem in his left knee caused the sprain that ended his season and keeps setting him back, so he is not doing live play. Said he does not know when he will return but expects to play this season; Jeff Weltman also said yes. Has not played since March 3 (Orlando Sentinel, Hoops Rumors)."
+    "statusNote": "Out Dec 2 at Dallas; no timetable. Told the Orlando Sentinel (Dec 1) a nerve problem in his left knee caused the sprain that ended his season and keeps setting him back, so he is not doing live play. Said he does not know when he will return but expects to play this season; Jeff Weltman also said yes. Has not played since March 3 (Orlando Sentinel, Hoops Rumors)."
    },
    {
     "age": 31,
@@ -1946,7 +1952,7 @@
     "contract": "Two-year minimum: about $2.4M prorated in 2026-27, $3.45M in 2027-28 (second year is a team option, per the Orlando Sentinel); $350K guaranteed this season, the rest guaranteed if not waived by Jan 7 (Hoops Rumors)",
     "status": "Healthy",
     "injury": "",
-    "statusNote": "Cleared on Tuesday's injury report and expected to make his Magic debut Dec 2 at Dallas (Orlando Sentinel via Hoops Rumors). Said his conditioning feels good.",
+    "statusNote": "",
     "last": {
      "gp": 38,
      "pts": 17.4,
@@ -1954,8 +1960,14 @@
      "ast": 7.4,
      "fg": 0.465
     },
-    "cur": null,
-    "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily). Grew up in Seattle with Banchero, who said Nov 29 that teammates have embraced him and \"he loves to play defense\" (Orlando Sentinel)."
+    "cur": {
+     "gp": 1,
+     "pts": 0.0,
+     "reb": 5.0,
+     "ast": 3.0,
+     "fg": 0.0
+    },
+    "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily). Grew up in Seattle with Banchero, who said Nov 29 that teammates have embraced him and \"he loves to play defense\" (Orlando Sentinel). Debuted Dec 2 at Dallas: 0 points on 0-of-5, 5 rebounds, 3 assists in 13 minutes off the bench."
    },
    {
     "age": 27,
@@ -2033,7 +2045,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Out Nov 29 at Detroit and listed out for Dec 2 at Dallas (ESPN). Said Nov 14 he is running but not yet doing full-speed sprints; Sweeney said he is \"progressing well and ramping up\" and is evaluated weekly. No timetable."
+    "statusNote": "Has missed all 20 games. Told the Orlando Sentinel Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process\"; next he has to sustain the work for longer and with contact. No timetable."
    },
    {
     "age": 26,
@@ -2111,11 +2123,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Nov 29 at Detroit and listed out for Dec 2 at Dallas (ESPN). Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
+    "statusNote": "Out Nov 29 at Detroit and out Dec 2 at Dallas. Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
    }
   ],
-  "statsLabel": "2026-27 per game (through Nov 29)",
-  "updatedAt": "2026-12-02T11:14:52Z"
+  "statsLabel": "2026-27 per game (through Dec 2)",
+  "updatedAt": "2026-12-03T11:16:45Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",

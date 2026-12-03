@@ -1,6 +1,72 @@
 {
  "items": [
   {
+   "id": "2026-12-02-magic-rally-from-17-down-to-beat-maveric",
+   "d": "2026-12-02",
+   "cat": "Game",
+   "headline": "Magic rally from 17 down to beat Mavericks, reach .500",
+   "summary": "Orlando won 104-96 at Dallas for its third straight win and its first .500 record (10-10) of the season. Franz Wagner had 26 points, 12 rebounds and 6 assists, and the Magic outscored Dallas 55-40 in the second half.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/beede-breakdown-magic-win-third-035600193.html",
+   "flag": null,
+   "addedAt": "2026-12-03T11:16:45Z"
+  },
+  {
+   "id": "2026-12-02-da-silva-s-7-for-7-from-three-sets-magic",
+   "d": "2026-12-02",
+   "cat": "Player",
+   "headline": "Da Silva's 7-for-7 from three sets Magic record",
+   "summary": "Tristan da Silva scored 23 points off the bench and made all seven of his three-point attempts, the most threes without a miss in franchise history. Desmond Bane added seven threes, the first time two Magic players hit seven or more in one game.",
+   "source": "Field Level Media",
+   "url": "https://fieldlevelmedia.com/nba/tristan-da-silvas-perfect-night-from-deep-leads-magic-past-mavericks/",
+   "flag": null,
+   "addedAt": "2026-12-03T11:16:45Z"
+  },
+  {
+   "id": "2026-12-02-porter-jr-scoreless-in-magic-debut",
+   "d": "2026-12-02",
+   "cat": "Player",
+   "headline": "Porter Jr. scoreless in Magic debut",
+   "summary": "Kevin Porter Jr. checked in late in the first quarter and finished with 0 points on 0-of-5 shooting, 5 rebounds and 3 assists in 13 minutes.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-beat-mavs-third-win-042100815.html",
+   "flag": null,
+   "addedAt": "2026-12-03T11:16:45Z"
+  },
+  {
+   "id": "2026-12-02-carter-jr-returns-after-hip-tightness-sc",
+   "d": "2026-12-02",
+   "cat": "Injury",
+   "headline": "Carter Jr. returns after hip tightness scare",
+   "summary": "Wendell Carter Jr. left early in the third quarter at Dallas with right hip tightness and was listed questionable to return. He came back later in the quarter and finished with 7 points and 9 rebounds in 35 minutes.",
+   "source": "Dallas Sports Journal (via Yardbarker)",
+   "url": "https://www.yardbarker.com/nba/articles/orlando_magic_receive_bad_wendell_carter_jr_injury_update/s1_17810_44655922",
+   "flag": null,
+   "addedAt": "2026-12-03T11:16:45Z"
+  },
+  {
+   "id": "2026-12-02-penda-sprinting-but-calls-rehab-still-a",
+   "d": "2026-12-02",
+   "cat": "Injury",
+   "headline": "Penda sprinting but calls rehab 'still a long process'",
+   "summary": "Noah Penda, out all season with a partially torn right hamstring, said he is sprinting and his MRI came back good. He still needs to sustain the work for longer and with contact, and there is no timetable.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/still-long-process-magic-forward-212200436.html",
+   "flag": null,
+   "addedAt": "2026-12-03T11:16:45Z"
+  },
+  {
+   "id": "2026-12-02-bucks-beat-knicks-magic-one-game-out-of",
+   "d": "2026-12-02",
+   "cat": "Game",
+   "headline": "Bucks beat Knicks, Magic one game out of sixth",
+   "summary": "Milwaukee beat New York 114-103, the Knicks' fourth straight loss. Orlando (10-10) is now one game behind the Knicks (12-10) for sixth in the East.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap?gameId=401910080",
+   "flag": null,
+   "addedAt": "2026-12-03T11:16:45Z"
+  },
+  {
    "id": "2026-12-02-mavericks-1-5-point-favorites-over-magic",
    "d": "2026-12-02",
    "cat": "Game",
@@ -2254,17 +2320,6 @@
    "flag": null,
    "addedAt": "2026-09-23T00:47:00Z",
    "id": "2026-09-04-media-day-and-camp-schedule-set"
-  },
-  {
-   "d": "2026-09-03",
-   "cat": "Team/Business",
-   "headline": "DAZN named exclusive streaming partner",
-   "summary": "DAZN carries all non-national games in the Magic's territory. Orlando is the fifth NBA team on DAZN.",
-   "source": "Sports Video Group",
-   "url": "https://www.sportsvideo.org/2026/09/03/orlando-magic-name-dazn-as-dtc-streaming-partner-will-join-ota-distribution-plans-for-2026-27-season/",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-03-dazn-named-exclusive-streaming-partner"
   }
  ]
 }
