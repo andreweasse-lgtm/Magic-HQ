@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 10-10 after three straight wins, seventh in the East, a game behind New York for sixth and 1.5 ahead of Cleveland. Next: at Cleveland Sunday, Dec 6, 6:00 PM.",
+  "phaseDetail": "Magic 10-10 after three straight wins, seventh in the East, a game behind New York for sixth and a game ahead of Cleveland. Next: at Cleveland Sunday, Dec 6, 6:00 PM.",
   "record": {
    "w": 10,
    "l": 10
@@ -57,30 +57,38 @@
    "div": 3
   },
   "streak": "W3",
-  "updatedAt": "2026-12-04T09:12:16Z"
+  "updatedAt": "2026-12-04T11:14:16Z"
  },
  "brief": {
   "d": "2026-12-04",
-  "createdAt": "2026-12-04T09:12:16Z",
-  "headline": "Quiet day: Magic at .500 and idle before Sunday at Cleveland",
-  "summary": "No new Magic news has been confirmed since Wednesday's 104-96 win at Dallas. Orlando is 10-10 on a three-game winning streak and next plays at Cleveland on Sunday, Dec 6.",
+  "createdAt": "2026-12-04T11:14:16Z",
+  "headline": "Magic idle as Cavaliers end skid before Sunday's meeting",
+  "summary": "No new Magic injury or roster news since Wednesday's win at Dallas. Orlando (10-10) is seventh in the East, one game behind New York and one ahead of Cleveland, which beat Chicago 116-104 Thursday to snap a four-game losing streak. The teams meet Sunday in Cleveland.",
   "bullets": [
    {
     "tag": "Standings",
-    "text": "Orlando is 10-10, seventh in the East, one game behind sixth-place New York and 1.5 ahead of eighth-place Cleveland."
-   },
-   {
-    "tag": "Health",
-    "text": "No new injury updates confirmed. Banchero, Isaac, Nelson and Penda (partial hamstring tear) remain out; Carter Jr. finished Wednesday's game after brief hip tightness."
+    "text": "Orlando is 10-10, seventh in the East: one game behind sixth-place New York (12-10) and one ahead of eighth-place Cleveland (10-12). Miami won its fourth straight Thursday, 125-121 over Washington, and leads the Southeast at 14-7."
    },
    {
     "tag": "Next game",
-    "text": "Sunday, Dec 6 at Cleveland, 6:00 PM on TV27 and DAZN. Odds not yet confirmed."
+    "text": "Sunday at Cleveland, 6:00 PM, TV27 and DAZN. Jarrett Allen and Donovan Mitchell scored 22 each in Thursday's win at Chicago; James Harden returned from an illness with 19 points and 9 assists, and Evan Mobley missed his 10th game with a sprained toe (CBS Chicago)."
+   },
+   {
+    "tag": "Health",
+    "text": "No changes. Banchero (ankle, out for 18 of 20 games), Isaac (knee), Penda (hamstring) and Nelson (ankle) remain out. No setback has been reported for Carter Jr. after Wednesday's hip tightness."
+   },
+   {
+    "tag": "Game",
+    "text": "Orlando is 8-3 since Nov 10. In that span Bane has made 46.4% of his threes and da Silva 50%, and the Magic's nine road wins are the most in the East (NBA.com)."
    }
   ],
   "recap": null,
-  "preview": null,
-  "watch": "Sunday, Dec 6 at Cleveland, 6:00 PM, TV27 and DAZN."
+  "preview": {
+   "title": "Sunday at Cavaliers, 6:00 PM, TV27",
+   "text": "First regular-season meeting. Cleveland (10-12) is 7-5 at home and 4-6 in its last 10; Orlando (10-10) is 9-4 on the road and has won three straight. Mobley (sprained toe) has missed 10 games for the Cavaliers.",
+   "line": "Not posted yet"
+  },
+  "watch": "Sunday, Dec 6 at Cleveland, 6:00 PM, TV27 and DAZN. Then home vs Chicago on Thursday, Dec 10."
  },
  "schedule": {
   "cup": {
@@ -535,7 +543,7 @@
     "opp": "CLE",
     "tv": "TV27, DAZN",
     "tag": "",
-    "note": "Added by the NBA Nov 27 after Orlando missed the Cup knockout round.",
+    "note": "Added by the NBA Nov 27 after Orlando missed the Cup knockout round. Cleveland (10-12, 7-5 at home) beat Chicago 116-104 on Dec 3 to end a four-game losing streak; Mobley (sprained toe) has missed 10 games. First regular-season meeting.",
     "res": null
    },
    {
@@ -1273,7 +1281,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-03T11:16:45Z"
+  "updatedAt": "2026-12-04T11:14:16Z"
  },
  "standings": {
   "division": {
@@ -1368,7 +1376,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "rows": [
     {
      "abbr": "PHI",
@@ -1392,13 +1400,13 @@
     },
     {
      "abbr": "MIA",
-     "w": 13,
+     "w": 14,
      "l": 7,
-     "gb": 3.5,
-     "home": "7-3",
+     "gb": 3.0,
+     "home": "8-3",
      "away": "6-4",
      "l10": "9-1",
-     "strk": "W3"
+     "strk": "W4"
     },
     {
      "abbr": "BOS",
@@ -1442,23 +1450,13 @@
     },
     {
      "abbr": "CLE",
-     "w": 9,
+     "w": 10,
      "l": 12,
-     "gb": 8.0,
+     "gb": 7.5,
      "home": "7-5",
-     "away": "2-7",
+     "away": "3-7",
      "l10": "4-6",
-     "strk": "L4"
-    },
-    {
-     "abbr": "CHI",
-     "w": 8,
-     "l": 12,
-     "gb": 8.5,
-     "home": "4-6",
-     "away": "4-6",
-     "l10": "7-3",
-     "strk": "W4"
+     "strk": "W1"
     },
     {
      "abbr": "TOR",
@@ -1469,6 +1467,16 @@
      "away": "4-6",
      "l10": "3-7",
      "strk": "L2"
+    },
+    {
+     "abbr": "CHI",
+     "w": 8,
+     "l": 13,
+     "gb": 9.0,
+     "home": "4-7",
+     "away": "4-6",
+     "l10": "6-4",
+     "strk": "L1"
     },
     {
      "abbr": "IND",
@@ -1483,12 +1491,12 @@
     {
      "abbr": "WAS",
      "w": 7,
-     "l": 14,
-     "gb": 10.0,
+     "l": 15,
+     "gb": 10.5,
      "home": "3-7",
-     "away": "4-7",
+     "away": "4-8",
      "l10": "3-7",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "abbr": "BKN",
@@ -1619,7 +1627,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-03T11:16:45Z"
+  "updatedAt": "2026-12-04T11:14:16Z"
  },
  "roster": {
   "players": [

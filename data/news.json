@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-03-cavaliers-beat-bulls-to-end-four-game-sk",
+   "d": "2026-12-03",
+   "cat": "Game",
+   "headline": "Cavaliers beat Bulls to end four-game skid before hosting Magic",
+   "summary": "Cleveland won 116-104 at Chicago on Thursday behind 22 points each from Jarrett Allen and Donovan Mitchell, ending a four-game losing streak. James Harden returned from an illness with 19 points and 9 assists; Evan Mobley missed his 10th game with a sprained toe. The Cavaliers (10-12) host Orlando on Sunday.",
+   "source": "CBS Chicago",
+   "url": "https://www.cbsnews.com/chicago/news/cavaliers-vs-bulls-game-recap-dec-3-2026/",
+   "flag": null,
+   "addedAt": "2026-12-04T11:14:16Z"
+  },
+  {
+   "id": "2026-12-03-heat-rally-past-wizards-for-fourth-strai",
+   "d": "2026-12-03",
+   "cat": "Game",
+   "headline": "Heat rally past Wizards for fourth straight win",
+   "summary": "Miami came back from 16 points down in the third quarter to beat Washington 125-121 at home on Thursday, its fourth win in a row. The Heat (14-7) lead the Southeast; Washington has lost four straight.",
+   "source": "Field Level Media",
+   "url": "https://fieldlevelmedia.com/nba/stars-lead-way-as-heat-top-wizards-extend-win-streak/",
+   "flag": null,
+   "addedAt": "2026-12-04T11:14:16Z"
+  },
+  {
+   "id": "2026-12-03-bane-and-da-silva-shooting-fuels-8-3-run",
+   "d": "2026-12-03",
+   "cat": "Player",
+   "headline": "Bane and da Silva shooting fuels 8-3 run",
+   "summary": "Orlando is 8-3 since Nov 10, with Desmond Bane making 51 of 110 threes (46.4%) and Tristan da Silva 33 of 66 (50%) in that span. The Magic's 9-4 road record is the most road wins by an East team.",
+   "source": "NBA.com (Josh Cohen)",
+   "url": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-at-mavs-20261203",
+   "flag": null,
+   "addedAt": "2026-12-04T11:14:16Z"
+  },
+  {
+   "id": "2026-12-03-espn-power-rankings-move-magic-up-to-17t",
+   "d": "2026-12-03",
+   "cat": "Team/Business",
+   "headline": "ESPN power rankings move Magic up to 17th",
+   "summary": "ESPN moved Orlando up two spots to 17th. It named three-point shooting the team's biggest weakness while noting the Magic rank fourth in three-point percentage over their last 10 games.",
+   "source": "Yahoo Sports (Roundtable)",
+   "url": "https://sports.yahoo.com/nba/articles/orlando-magic-good-news-latest-120053496.html",
+   "flag": null,
+   "addedAt": "2026-12-04T11:14:16Z"
+  },
+  {
    "id": "2026-12-02-magic-rally-from-17-down-to-beat-maveric",
    "d": "2026-12-02",
    "cat": "Game",
@@ -87,6 +131,17 @@
    "url": "https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html",
    "flag": null,
    "addedAt": "2026-12-02T09:10:00Z"
+  },
+  {
+   "id": "2026-12-01-power-rankings-nba-com-16th-nbc-17th-ath",
+   "d": "2026-12-01",
+   "cat": "Team/Business",
+   "headline": "Power rankings: NBA.com 16th, NBC 17th, Athletic 20th",
+   "summary": "NBA.com moved Orlando from 21st to 16th, NBC Sports from 20th to 17th and The Athletic from 21st to 20th after the Magic's road wins at Washington and Detroit.",
+   "source": "Magic On SI",
+   "url": "https://www.si.com/nba/magic/onsi/nba-power-rankings-roundup-magic-see-spike-after-win-streak",
+   "flag": null,
+   "addedAt": "2026-12-04T11:14:16Z"
   },
   {
    "id": "2026-12-01-knicks-and-cavaliers-lose-magic-gain-gro",
@@ -2298,28 +2353,6 @@
    "flag": null,
    "addedAt": "2026-09-23T00:47:00Z",
    "id": "2026-09-08-franz-wagner-and-jonathan-isaac-listed-q"
-  },
-  {
-   "d": "2026-09-04",
-   "cat": "Contract",
-   "headline": "Branham and Davison sign Exhibit 10 deals",
-   "summary": "Malaki Branham (2022 No. 20 pick) and JD Davison (2024-25 G League MVP) join camp on non-guaranteed contracts.",
-   "source": "Orlando Sentinel",
-   "url": "https://www.newsbeep.com/us/836085/",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-04-branham-and-davison-sign-exhibit-10-deal"
-  },
-  {
-   "d": "2026-09-04",
-   "cat": "Schedule",
-   "headline": "Media day and camp schedule set",
-   "summary": "Media day Sept 28 at 11 AM. Camp runs Sept 29 to Oct 6 at the AdventHealth Training Center, off Oct 3.",
-   "source": "Magic PR",
-   "url": "https://magicpr.wordpress.com/2026/09/04/2014-training-camp-sep-29-oct-6/",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-04-media-day-and-camp-schedule-set"
   }
  ]
 }
