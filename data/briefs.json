@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "d": "2026-12-03",
+   "createdAt": "2026-12-03T11:16:45Z",
+   "headline": "Da Silva's perfect 7-for-7 from three lifts Magic to .500",
+   "summary": "Orlando came back from 17 points down to win 104-96 at Dallas on Wednesday, its third straight win and the first time this season it has reached .500. Tristan da Silva made all seven of his threes, a franchise record, and Wendell Carter Jr. returned after a brief exit with right hip tightness. The Magic practice at home before visiting Cleveland on Sunday.",
+   "bullets": [
+    {
+     "tag": "Game",
+     "text": "Wagner had 26 points, 12 rebounds and 6 assists (his eighth double-double), da Silva 23 off the bench on 8-of-9 shooting and Bane 22 with seven threes. It was the first time two Magic players made seven or more threes in the same game (Orlando Sentinel)."
+    },
+    {
+     "tag": "Game",
+     "text": "Orlando made 16 of 41 threes to Dallas's 6 of 27 and won the second half 55-40, overcoming a 52-34 deficit in the paint. Cooper Flagg had 28 points, 8 rebounds and 10 assists for Dallas."
+    },
+    {
+     "tag": "Roster",
+     "text": "Kevin Porter Jr. debuted off the bench: 0 points on 0-of-5 shooting, 5 rebounds and 3 assists in 13 minutes. Anthony Black added 11 points, 8 rebounds and 8 assists in 32 minutes off the bench."
+    },
+    {
+     "tag": "Health",
+     "text": "Carter Jr. left early in the third quarter with right hip tightness and was listed questionable to return, but came back later in the quarter and finished with 7 points and 9 rebounds in 35 minutes."
+    },
+    {
+     "tag": "Health",
+     "text": "Noah Penda (partial hamstring tear) is sprinting and said his MRI came back good, but called it \"still a long process\"; he now has to sustain the work longer and with contact (Orlando Sentinel). No timetable. Banchero, Isaac and Nelson also remain out."
+    },
+    {
+     "tag": "Standings",
+     "text": "Milwaukee beat New York 114-103, the Knicks' fourth straight loss. Orlando (10-10) is one game behind the Knicks (12-10) for sixth and 1.5 games ahead of eighth-place Cleveland (9-12)."
+    }
+   ],
+   "recap": {
+    "title": "Magic 104, Mavericks 96",
+    "text": "Dallas led 31-23 after one quarter and by as many as 17 in the second before Orlando cut it to 56-49 at halftime. The Magic opened the third on a 7-0 run, took a 77-76 lead on a Wagner jumper late in the quarter, and pulled away when da Silva's three made it 103-96 with 56 seconds left. Wagner scored 16 of his 26 in the second half. Orlando committed 18 turnovers that Dallas turned into 17 points. It was a return to Dallas for coach Sean Sweeney, a Mavericks assistant from 2021 to 2025.",
+    "leaders": "Wagner 26 pts, 12 reb, 6 ast; da Silva 23 pts (7-7 3PT); Bane 22 pts (7 threes); Black 11 pts, 8 reb, 8 ast"
+   },
+   "preview": null,
+   "watch": "Practice days at home, then Sunday, Dec 6 at Cleveland (9-12, four straight losses), 6:00 PM on TV27 and DAZN."
+  },
+  {
    "d": "2026-12-02",
    "createdAt": "2026-12-02T11:14:52Z",
    "headline": "Porter Jr. set to debut as Magic open road swing at Dallas",
