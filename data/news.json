@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "id": "2026-12-04-hawks-beat-76ers-in-cup-quarterfinal",
+   "d": "2026-12-04",
+   "cat": "Game",
+   "headline": "Hawks beat 76ers in Cup quarterfinal",
+   "summary": "Atlanta rallied past Philadelphia 107-98 Friday to reach the NBA Cup semifinals; Jalen Johnson scored 23 and LeBron James had a season-high 28 for the 76ers. The game counts in the standings: Atlanta moves to 14-8 and Philadelphia falls to 18-6.",
+   "source": "Associated Press",
+   "url": "https://sports.yahoo.com/nba/articles/hawks-beat-76ers-107-98-061106506.html",
+   "flag": null,
+   "addedAt": "2026-12-05T11:13:10Z"
+  },
+  {
+   "id": "2026-12-04-magic-defense-up-to-seventh-over-last-11",
+   "d": "2026-12-04",
+   "cat": "Player",
+   "headline": "Magic defense up to seventh over last 11 games",
+   "summary": "Orlando ranked 25th in defensive rating through nine games but seventh over the last 11, leading the league in defensive rebounding percentage (73.6%) in that span. Franz Wagner and Sean Sweeney credited improved communication.",
+   "source": "Orlando Sentinel",
+   "url": "https://sports.yahoo.com/nba/articles/voices-carry-magic-improved-communication-214000033.html",
+   "flag": null,
+   "addedAt": "2026-12-05T11:13:10Z"
+  },
+  {
+   "id": "2026-12-04-banchero-working-out-penda-scrimmaging",
+   "d": "2026-12-04",
+   "cat": "Injury",
+   "headline": "Banchero working out, Penda scrimmaging",
+   "summary": "Paolo Banchero did an individual workout after Friday's practice; Sweeney said he is progressing well with no timetable. Noah Penda played in a full-court scrimmage and Jonathan Isaac did individual shooting.",
+   "source": "Orlando Sentinel",
+   "url": "https://sports.yahoo.com/nba/articles/voices-carry-magic-improved-communication-214000033.html",
+   "flag": null,
+   "addedAt": "2026-12-05T11:13:10Z"
+  },
+  {
    "id": "2026-12-03-cavaliers-beat-bulls-to-end-four-game-sk",
    "d": "2026-12-03",
    "cat": "Game",

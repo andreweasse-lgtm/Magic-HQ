@@ -57,38 +57,42 @@
    "div": 3
   },
   "streak": "W3",
-  "updatedAt": "2026-12-05T03:40:29Z"
+  "updatedAt": "2026-12-05T11:13:10Z"
  },
  "brief": {
-  "d": "2026-12-04",
-  "createdAt": "2026-12-04T11:14:16Z",
-  "headline": "Magic idle as Cavaliers end skid before Sunday's meeting",
-  "summary": "No new Magic injury or roster news since Wednesday's win at Dallas. Orlando (10-10) is seventh in the East, one game behind New York and one ahead of Cleveland, which beat Chicago 116-104 Thursday to snap a four-game losing streak. The teams meet Sunday in Cleveland.",
+  "d": "2026-12-05",
+  "createdAt": "2026-12-05T11:13:10Z",
+  "headline": "Banchero working out after practice, Penda back in full-court scrimmage",
+  "summary": "Paolo Banchero did an individual workout after Friday's practice; Sean Sweeney said he is progressing well but there is no timetable. Noah Penda took part in a full-court scrimmage, a step up from the sprinting he described earlier this week. Orlando (10-10) practices again Saturday before Sunday's game at Cleveland.",
   "bullets": [
    {
-    "tag": "Standings",
-    "text": "Orlando is 10-10, seventh in the East: one game behind sixth-place New York (12-10) and one ahead of eighth-place Cleveland (10-12). Miami won its fourth straight Thursday, 125-121 over Washington, and leads the Southeast at 14-7."
-   },
-   {
-    "tag": "Next game",
-    "text": "Sunday at Cleveland, 6:00 PM, TV27 and DAZN. Jarrett Allen and Donovan Mitchell scored 22 each in Thursday's win at Chicago; James Harden returned from an illness with 19 points and 9 assists, and Evan Mobley missed his 10th game with a sprained toe (CBS Chicago)."
+    "tag": "Health",
+    "text": "Banchero (right high ankle sprain) has missed 18 straight games. He did an individual workout after practice Friday, and Sweeney said he is \"progressing well\" with \"no timetable necessarily\" (Orlando Sentinel)."
    },
    {
     "tag": "Health",
-    "text": "No changes. Banchero (ankle, out for 18 of 20 games), Isaac (knee), Penda (hamstring) and Nelson (ankle) remain out. No setback has been reported for Carter Jr. after Wednesday's hip tightness."
+    "text": "Penda (partial right hamstring tear) played in a full-court scrimmage Friday with Jase Richardson, Jevon Carter and Alex Morales. Isaac (left knee) did individual shooting after practice. Nelson (left ankle) remains out."
    },
    {
     "tag": "Game",
-    "text": "Orlando is 8-3 since Nov 10. In that span Bane has made 46.4% of his threes and da Silva 50%, and the Magic's nine road wins are the most in the East (NBA.com)."
+    "text": "Orlando was 25th in defensive rating through its first nine games and is seventh over the last 11, with the league's best defensive rebounding rate (73.6%) in that span (NBA.com via Orlando Sentinel). Wagner credited better communication; Carter Jr. said the team has \"got to be better at home,\" where it is 1-6."
+   },
+   {
+    "tag": "Standings",
+    "text": "Atlanta beat Philadelphia 107-98 Friday in an NBA Cup quarterfinal, which counts in the standings. Orlando stays seventh, one game behind New York and one ahead of Cleveland. Boston plays at Detroit in the other East quarterfinal tonight."
+   },
+   {
+    "tag": "Next game",
+    "text": "Sunday at Cleveland, 6:00 PM, TV27 and DAZN. Evan Mobley (toe), Nae'Qwan Tomlin (back) and Norchad Omier (foot) are listed out for the Cavaliers (CBS Sports). No line posted yet."
    }
   ],
   "recap": null,
   "preview": {
    "title": "Sunday at Cavaliers, 6:00 PM, TV27",
-   "text": "First regular-season meeting. Cleveland (10-12) is 7-5 at home and 4-6 in its last 10; Orlando (10-10) is 9-4 on the road and has won three straight. Mobley (sprained toe) has missed 10 games for the Cavaliers.",
+   "text": "First regular-season meeting. Cleveland (10-12) is 7-5 at home and beat Chicago Thursday to end a four-game losing streak; Orlando (10-10) is 9-4 on the road and has won three straight. Mobley (toe) has missed 10 games and Tomlin and Omier are also out for the Cavaliers.",
    "line": "Not posted yet"
   },
-  "watch": "Sunday, Dec 6 at Cleveland, 6:00 PM, TV27 and DAZN. Then home vs Chicago on Thursday, Dec 10."
+  "watch": "Saturday practice and the first official injury report for Sunday at Cleveland (6:00 PM, TV27, DAZN). Then home vs Chicago on Thursday, Dec 10."
  },
  "schedule": {
   "cup": {
@@ -543,7 +547,7 @@
     "opp": "CLE",
     "tv": "TV27, DAZN",
     "tag": "",
-    "note": "Added by the NBA Nov 27 after Orlando missed the Cup knockout round. Cleveland (10-12, 7-5 at home) beat Chicago 116-104 on Dec 3 to end a four-game losing streak; Mobley (sprained toe) has missed 10 games. First regular-season meeting.",
+    "note": "Added by the NBA Nov 27 after Orlando missed the Cup knockout round. Cleveland (10-12, 7-5 at home) beat Chicago 116-104 on Dec 3 to end a four-game losing streak. Mobley (toe), Tomlin (back) and Omier (foot) listed out (CBS Sports). First regular-season meeting.",
     "res": null
    },
    {
@@ -1281,7 +1285,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-04T11:14:16Z"
+  "updatedAt": "2026-12-05T11:13:10Z"
  },
  "standings": {
   "division": {
@@ -1376,63 +1380,63 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "rows": [
     {
      "abbr": "PHI",
      "w": 18,
-     "l": 5,
+     "l": 6,
      "gb": 0.0,
      "home": "10-3",
-     "away": "8-2",
-     "l10": "8-2",
-     "strk": "W2"
-    },
-    {
-     "abbr": "DET",
-     "w": 14,
-     "l": 7,
-     "gb": 3.0,
-     "home": "6-4",
      "away": "8-3",
-     "l10": "6-4",
-     "strk": "W2"
+     "l10": "7-3",
+     "strk": "L1"
     },
     {
      "abbr": "MIA",
      "w": 14,
      "l": 7,
-     "gb": 3.0,
+     "gb": 2.5,
      "home": "8-3",
      "away": "6-4",
      "l10": "9-1",
      "strk": "W4"
     },
     {
+     "abbr": "DET",
+     "w": 14,
+     "l": 7,
+     "gb": 2.5,
+     "home": "6-4",
+     "away": "8-3",
+     "l10": "6-4",
+     "strk": "W2"
+    },
+    {
+     "abbr": "ATL",
+     "w": 14,
+     "l": 8,
+     "gb": 3.0,
+     "home": "6-4",
+     "away": "8-4",
+     "l10": "7-3",
+     "strk": "W1"
+    },
+    {
      "abbr": "BOS",
      "w": 14,
      "l": 8,
-     "gb": 3.5,
+     "gb": 3.0,
      "home": "7-2",
      "away": "7-6",
      "l10": "4-6",
      "strk": "W2"
     },
     {
-     "abbr": "ATL",
-     "w": 13,
-     "l": 8,
-     "gb": 4.0,
-     "home": "5-4",
-     "away": "8-4",
-     "l10": "6-4",
-     "strk": "L2"
-    },
-    {
      "abbr": "NYK",
      "w": 12,
      "l": 10,
-     "gb": 5.5,
+     "gb": 5.0,
      "home": "7-5",
      "away": "5-5",
      "l10": "6-4",
@@ -1442,7 +1446,7 @@
      "abbr": "ORL",
      "w": 10,
      "l": 10,
-     "gb": 6.5,
+     "gb": 6.0,
      "home": "1-6",
      "away": "9-4",
      "l10": "7-3",
@@ -1452,7 +1456,7 @@
      "abbr": "CLE",
      "w": 10,
      "l": 12,
-     "gb": 7.5,
+     "gb": 7.0,
      "home": "7-5",
      "away": "3-7",
      "l10": "4-6",
@@ -1462,7 +1466,7 @@
      "abbr": "TOR",
      "w": 8,
      "l": 13,
-     "gb": 9.0,
+     "gb": 8.5,
      "home": "4-7",
      "away": "4-6",
      "l10": "3-7",
@@ -1472,7 +1476,7 @@
      "abbr": "CHI",
      "w": 8,
      "l": 13,
-     "gb": 9.0,
+     "gb": 8.5,
      "home": "4-7",
      "away": "4-6",
      "l10": "6-4",
@@ -1482,7 +1486,7 @@
      "abbr": "IND",
      "w": 8,
      "l": 14,
-     "gb": 9.5,
+     "gb": 9.0,
      "home": "3-6",
      "away": "5-7",
      "l10": "4-6",
@@ -1492,7 +1496,7 @@
      "abbr": "WAS",
      "w": 7,
      "l": 15,
-     "gb": 10.5,
+     "gb": 10.0,
      "home": "3-7",
      "away": "4-8",
      "l10": "3-7",
@@ -1502,7 +1506,7 @@
      "abbr": "BKN",
      "w": 6,
      "l": 15,
-     "gb": 11.0,
+     "gb": 10.5,
      "home": "1-7",
      "away": "5-8",
      "l10": "3-7",
@@ -1512,7 +1516,7 @@
      "abbr": "CHA",
      "w": 5,
      "l": 15,
-     "gb": 11.5,
+     "gb": 11.0,
      "home": "4-7",
      "away": "1-8",
      "l10": "2-8",
@@ -1522,7 +1526,7 @@
      "abbr": "MIL",
      "w": 5,
      "l": 18,
-     "gb": 13.0,
+     "gb": 12.5,
      "home": "4-9",
      "away": "1-9",
      "l10": "4-6",
@@ -1627,7 +1631,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-04T11:14:16Z"
+  "updatedAt": "2026-12-05T11:13:10Z"
  },
  "roster": {
   "players": [
@@ -1657,7 +1661,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Missed his 17th straight game Nov 29 at Detroit. Told the Orlando Sentinel Nov 29 he is \"right on schedule\" and the ankle is \"healing really fast and really well\"; he is on the court moving and shooting and now needs to regain his explosiveness and sprinting. The team has not given a timeline. Missed his 18th straight game Dec 2 at Dallas."
+    "statusNote": "Has missed 18 straight games, most recently Dec 2 at Dallas. Did an individual workout after practice Dec 4; Sweeney said he is \"progressing well\" with \"no timetable necessarily\" (Orlando Sentinel). Told the Sentinel Nov 29 the ankle is \"healing really fast and really well\" and he needs to regain his explosiveness and sprinting."
    },
    {
     "age": 25,
@@ -1903,7 +1907,7 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Dec 2 at Dallas; no timetable. Told the Orlando Sentinel (Dec 1) a nerve problem in his left knee caused the sprain that ended his season and keeps setting him back, so he is not doing live play. Said he does not know when he will return but expects to play this season; Jeff Weltman also said yes. Has not played since March 3 (Orlando Sentinel, Hoops Rumors)."
+    "statusNote": "Out Dec 2 at Dallas; no timetable. Did individual shooting drills after practice Dec 4 (Orlando Sentinel). Told the Sentinel Dec 1 a nerve problem in his left knee keeps setting him back, so he is not doing live play; he and Jeff Weltman both expect him to play this season. Has not played since March 3."
    },
    {
     "age": 31,
@@ -2037,7 +2041,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Has missed all 20 games. Told the Orlando Sentinel Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process\"; next he has to sustain the work for longer and with contact. No timetable."
+    "statusNote": "Has missed all 20 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
    },
    {
     "age": 26,
@@ -2119,7 +2123,7 @@
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 2)",
-  "updatedAt": "2026-12-03T11:16:45Z"
+  "updatedAt": "2026-12-05T11:13:10Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",

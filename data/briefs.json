@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "d": "2026-12-04",
+   "createdAt": "2026-12-04T11:14:16Z",
+   "headline": "Magic idle as Cavaliers end skid before Sunday's meeting",
+   "summary": "No new Magic injury or roster news since Wednesday's win at Dallas. Orlando (10-10) is seventh in the East, one game behind New York and one ahead of Cleveland, which beat Chicago 116-104 Thursday to snap a four-game losing streak. The teams meet Sunday in Cleveland.",
+   "bullets": [
+    {
+     "tag": "Standings",
+     "text": "Orlando is 10-10, seventh in the East: one game behind sixth-place New York (12-10) and one ahead of eighth-place Cleveland (10-12). Miami won its fourth straight Thursday, 125-121 over Washington, and leads the Southeast at 14-7."
+    },
+    {
+     "tag": "Next game",
+     "text": "Sunday at Cleveland, 6:00 PM, TV27 and DAZN. Jarrett Allen and Donovan Mitchell scored 22 each in Thursday's win at Chicago; James Harden returned from an illness with 19 points and 9 assists, and Evan Mobley missed his 10th game with a sprained toe (CBS Chicago)."
+    },
+    {
+     "tag": "Health",
+     "text": "No changes. Banchero (ankle, out for 18 of 20 games), Isaac (knee), Penda (hamstring) and Nelson (ankle) remain out. No setback has been reported for Carter Jr. after Wednesday's hip tightness."
+    },
+    {
+     "tag": "Game",
+     "text": "Orlando is 8-3 since Nov 10. In that span Bane has made 46.4% of his threes and da Silva 50%, and the Magic's nine road wins are the most in the East (NBA.com)."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Sunday at Cavaliers, 6:00 PM, TV27",
+    "text": "First regular-season meeting. Cleveland (10-12) is 7-5 at home and 4-6 in its last 10; Orlando (10-10) is 9-4 on the road and has won three straight. Mobley (sprained toe) has missed 10 games for the Cavaliers.",
+    "line": "Not posted yet"
+   },
+   "watch": "Sunday, Dec 6 at Cleveland, 6:00 PM, TV27 and DAZN. Then home vs Chicago on Thursday, Dec 10."
+  },
+  {
    "d": "2026-12-03",
    "createdAt": "2026-12-03T11:16:45Z",
    "headline": "Da Silva's perfect 7-for-7 from three lifts Magic to .500",
@@ -2164,29 +2195,6 @@
    "recap": null,
    "preview": null,
    "watch": "Next up: preseason at Memphis Wednesday, Oct 7, 8:00 PM ET."
-  },
-  {
-   "d": "2026-10-05",
-   "createdAt": "2026-10-05T10:53:08Z",
-   "headline": "Quiet Monday: full-court practice, Memphis opener Wednesday",
-   "summary": "No new injury or roster news since Sunday. Anthony Black (ankle) and Noah Penda (hamstring) were back at full practice Sunday, and neither is confirmed yet for Wednesday's preseason opener at Memphis. Monday's practice is full-court running, with a mixed session Tuesday.",
-   "bullets": [
-    {
-     "tag": "Health",
-     "text": "Black and Penda practiced fully Sunday; Wednesday availability not yet confirmed."
-    },
-    {
-     "tag": "Health",
-     "text": "Jalen Suggs missed the Sunday media portion with a minor illness, not an injury."
-    },
-    {
-     "tag": "Next game",
-     "text": "Preseason opener at Memphis, Wednesday Oct 7, 8:00 PM ET."
-    }
-   ],
-   "recap": null,
-   "preview": null,
-   "watch": "Next up: Tuesday practice, then preseason at Memphis Oct 7."
   }
  ]
 }
