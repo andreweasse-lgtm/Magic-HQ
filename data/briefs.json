@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "d": "2026-12-05",
+   "createdAt": "2026-12-05T11:13:10Z",
+   "headline": "Banchero working out after practice, Penda back in full-court scrimmage",
+   "summary": "Paolo Banchero did an individual workout after Friday's practice; Sean Sweeney said he is progressing well but there is no timetable. Noah Penda took part in a full-court scrimmage, a step up from the sprinting he described earlier this week. Orlando (10-10) practices again Saturday before Sunday's game at Cleveland.",
+   "bullets": [
+    {
+     "tag": "Health",
+     "text": "Banchero (right high ankle sprain) has missed 18 straight games. He did an individual workout after practice Friday, and Sweeney said he is \"progressing well\" with \"no timetable necessarily\" (Orlando Sentinel)."
+    },
+    {
+     "tag": "Health",
+     "text": "Penda (partial right hamstring tear) played in a full-court scrimmage Friday with Jase Richardson, Jevon Carter and Alex Morales. Isaac (left knee) did individual shooting after practice. Nelson (left ankle) remains out."
+    },
+    {
+     "tag": "Game",
+     "text": "Orlando was 25th in defensive rating through its first nine games and is seventh over the last 11, with the league's best defensive rebounding rate (73.6%) in that span (NBA.com via Orlando Sentinel). Wagner credited better communication; Carter Jr. said the team has \"got to be better at home,\" where it is 1-6."
+    },
+    {
+     "tag": "Standings",
+     "text": "Atlanta beat Philadelphia 107-98 Friday in an NBA Cup quarterfinal, which counts in the standings. Orlando stays seventh, one game behind New York and one ahead of Cleveland. Boston plays at Detroit in the other East quarterfinal tonight."
+    },
+    {
+     "tag": "Next game",
+     "text": "Sunday at Cleveland, 6:00 PM, TV27 and DAZN. Evan Mobley (toe), Nae'Qwan Tomlin (back) and Norchad Omier (foot) are listed out for the Cavaliers (CBS Sports). No line posted yet."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Sunday at Cavaliers, 6:00 PM, TV27",
+    "text": "First regular-season meeting. Cleveland (10-12) is 7-5 at home and beat Chicago Thursday to end a four-game losing streak; Orlando (10-10) is 9-4 on the road and has won three straight. Mobley (toe) has missed 10 games and Tomlin and Omier are also out for the Cavaliers.",
+    "line": "Not posted yet"
+   },
+   "watch": "Saturday practice and the first official injury report for Sunday at Cleveland (6:00 PM, TV27, DAZN). Then home vs Chicago on Thursday, Dec 10."
+  },
+  {
    "d": "2026-12-04",
    "createdAt": "2026-12-04T11:14:16Z",
    "headline": "Magic idle as Cavaliers end skid before Sunday's meeting",
@@ -2176,25 +2211,6 @@
     "line": "No line posted"
    },
    "watch": "Tonight's preseason opener, then at Cleveland Sunday, Oct 11."
-  },
-  {
-   "d": "2026-10-06",
-   "createdAt": "2026-10-06T10:48:46Z",
-   "headline": "Quiet Tuesday: Black and Penda close, Memphis opener Wednesday",
-   "summary": "No new injuries or roster moves since Monday. Anthony Black (ankle) and Noah Penda (hamstring) practiced Sunday and Sean Sweeney says both are close to ready, but neither is confirmed for Wednesday's preseason opener at Memphis.",
-   "bullets": [
-    {
-     "tag": "Health",
-     "text": "Black and Penda are close to returning per Sweeney; Wednesday availability not confirmed."
-    },
-    {
-     "tag": "Next game",
-     "text": "Preseason opener at Memphis, Wednesday Oct 7, 8:00 PM ET. TV to be announced; no line posted yet."
-    }
-   ],
-   "recap": null,
-   "preview": null,
-   "watch": "Next up: preseason at Memphis Wednesday, Oct 7, 8:00 PM ET."
   }
  ]
 }

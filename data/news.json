@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "id": "2026-12-05-banchero-isaac-penda-nelson-ruled-out-at",
+   "d": "2026-12-05",
+   "cat": "Injury",
+   "headline": "Banchero, Isaac, Penda, Nelson ruled out at Cleveland",
+   "summary": "The Magic ruled out Paolo Banchero (right high ankle sprain), Jonathan Isaac (left knee), Noah Penda (hamstring) and Izaiyah Nelson (left ankle) for Sunday at Cleveland. Two-way players Colin Castleton and Alex Morales are listed on G League assignment.",
+   "source": "Cavaliers Nation",
+   "url": "https://cavaliersnation.com/2026/12/05/magic-rule-out-paolo-banchero-and-jonathan-isaac-for-cavs-game/",
+   "flag": null,
+   "addedAt": "2026-12-06T11:13:23Z"
+  },
+  {
+   "id": "2026-12-05-sweeney-wants-better-three-point-defense",
+   "d": "2026-12-05",
+   "cat": "Coaching",
+   "headline": "Sweeney wants better three-point defense before Cavs game",
+   "summary": "After Saturday's practice Sean Sweeney said the Magic must improve closeouts and contests, \"especially in the corners.\" Opponents shoot 37.7% from three against Orlando, second-worst in the NBA, and Cleveland makes 40.8% of its corner threes.",
+   "source": "Orlando Sentinel",
+   "url": "https://sports.yahoo.com/nba/articles/sweeney-wants-magic-defend-perimeter-212400784.html",
+   "flag": null,
+   "addedAt": "2026-12-06T11:13:23Z"
+  },
+  {
+   "id": "2026-12-05-celtics-beat-pistons-in-cup-quarterfinal",
+   "d": "2026-12-05",
+   "cat": "Game",
+   "headline": "Celtics beat Pistons in Cup quarterfinal",
+   "summary": "Boston won 117-103 at Detroit Saturday behind 27 points from Jayson Tatum and 23 from Payton Pritchard, and plays at Atlanta in Tuesday's semifinal. The game counts in the standings: Boston moves to 15-8 and Detroit falls to 14-8.",
+   "source": "Associated Press",
+   "url": "https://abcnews.com/Sports/wireStory/tatum-pritchard-lead-celtics-past-pistons-nba-cup-138698495",
+   "flag": null,
+   "addedAt": "2026-12-06T11:13:23Z"
+  },
+  {
+   "id": "2026-12-05-allen-questionable-mobley-out-for-cavali",
+   "d": "2026-12-05",
+   "cat": "Injury",
+   "headline": "Allen questionable, Mobley out for Cavaliers vs Magic",
+   "summary": "Cleveland listed Jarrett Allen as questionable with a right oblique strain and ruled out Evan Mobley (left big toe sprain) and Nae'Qwan Tomlin (low back stress reaction). Mobley has been cleared for full basketball activities but not for Sunday's game.",
+   "source": "Cavaliers Nation",
+   "url": "https://cavaliersnation.com/2026/12/05/jarrett-allen-questionable-for-cavs-magic-with-evan-mobley-out/",
+   "flag": null,
+   "addedAt": "2026-12-06T11:13:23Z"
+  },
+  {
+   "id": "2026-12-05-cavaliers-2-5-point-favorites-over-magic",
+   "d": "2026-12-05",
+   "cat": "Game",
+   "headline": "Cavaliers 2.5-point favorites over Magic Sunday",
+   "summary": "FanDuel lists Cleveland -2.5 with a total of 221.5 for Sunday's 6:00 PM game; moneyline Cavaliers -130, Magic +110.",
+   "source": "FanDuel Research",
+   "url": "https://www.fanduel.com/research/nba-predictions-odds-12-6-2026",
+   "flag": null,
+   "addedAt": "2026-12-06T11:13:23Z"
+  },
+  {
    "id": "2026-12-04-hawks-beat-76ers-in-cup-quarterfinal",
    "d": "2026-12-04",
    "cat": "Game",

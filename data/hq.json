@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 10-10 after three straight wins, seventh in the East, a game behind New York for sixth and a game ahead of Cleveland. Next: at Cleveland Sunday, Dec 6, 6:00 PM.",
+  "phaseDetail": "Magic 10-10 after three straight wins, seventh in the East, a game behind New York for sixth and a game ahead of Cleveland. Tonight: at Cleveland, 6:00 PM, TV27.",
   "record": {
    "w": 10,
    "l": 10
@@ -57,47 +57,47 @@
    "div": 3
   },
   "streak": "W3",
-  "updatedAt": "2026-12-06T03:18:47Z"
+  "updatedAt": "2026-12-06T11:13:23Z"
  },
  "brief": {
-  "d": "2026-12-05",
-  "createdAt": "2026-12-05T11:13:10Z",
-  "headline": "Banchero working out after practice, Penda back in full-court scrimmage",
-  "summary": "Paolo Banchero did an individual workout after Friday's practice; Sean Sweeney said he is progressing well but there is no timetable. Noah Penda took part in a full-court scrimmage, a step up from the sprinting he described earlier this week. Orlando (10-10) practices again Saturday before Sunday's game at Cleveland.",
+  "d": "2026-12-06",
+  "createdAt": "2026-12-06T11:13:23Z",
+  "headline": "Magic go for four straight at Cleveland; Banchero, Isaac out again",
+  "summary": "Orlando (10-10) plays at Cleveland at 6:00 PM looking for a fourth straight win. Banchero, Isaac, Penda and Nelson are ruled out; the Cavaliers are without Evan Mobley and list Jarrett Allen as questionable with a right oblique strain. FanDuel has Cleveland by 2.5. Boston beat Detroit in Saturday's Cup quarterfinal, and Orlando stays seventh.",
   "bullets": [
    {
     "tag": "Health",
-    "text": "Banchero (right high ankle sprain) has missed 18 straight games. He did an individual workout after practice Friday, and Sweeney said he is \"progressing well\" with \"no timetable necessarily\" (Orlando Sentinel)."
-   },
-   {
-    "tag": "Health",
-    "text": "Penda (partial right hamstring tear) played in a full-court scrimmage Friday with Jase Richardson, Jevon Carter and Alex Morales. Isaac (left knee) did individual shooting after practice. Nelson (left ankle) remains out."
-   },
-   {
-    "tag": "Game",
-    "text": "Orlando was 25th in defensive rating through its first nine games and is seventh over the last 11, with the league's best defensive rebounding rate (73.6%) in that span (NBA.com via Orlando Sentinel). Wagner credited better communication; Carter Jr. said the team has \"got to be better at home,\" where it is 1-6."
-   },
-   {
-    "tag": "Standings",
-    "text": "Atlanta beat Philadelphia 107-98 Friday in an NBA Cup quarterfinal, which counts in the standings. Orlando stays seventh, one game behind New York and one ahead of Cleveland. Boston plays at Detroit in the other East quarterfinal tonight."
+    "text": "Magic ruled out Banchero (right high ankle sprain; would be his 19th straight missed game), Isaac (left knee injury management), Penda (partially torn right hamstring) and Nelson (left ankle recovery). Two-way players Castleton and Morales are listed on G League assignment (NBA injury report via Cavaliers Nation)."
    },
    {
     "tag": "Next game",
-    "text": "Sunday at Cleveland, 6:00 PM, TV27 and DAZN. Evan Mobley (toe), Nae'Qwan Tomlin (back) and Norchad Omier (foot) are listed out for the Cavaliers (CBS Sports). No line posted yet."
+    "text": "Cleveland: Mobley (left big toe sprain, 10 straight games missed) and Nae'Qwan Tomlin (low back stress reaction) are out; Jarrett Allen is questionable (right oblique strain); Norchad Omier is on G League assignment. Mobley has been cleared for full basketball activities (Cavaliers Nation)."
+   },
+   {
+    "tag": "Coaching",
+    "text": "After Saturday's practice Sweeney said \"covering the three-point line is something that we can certainly do a better job of,\" with closeouts and contests \"especially in the corners.\" Opponents shoot 37.7% from three against Orlando, second-worst in the league, and Cleveland makes 40.8% of its corner threes, second-best (Orlando Sentinel)."
+   },
+   {
+    "tag": "Odds",
+    "text": "FanDuel: Cleveland -2.5, total 221.5; moneyline CLE -130, ORL +110."
+   },
+   {
+    "tag": "Standings",
+    "text": "Boston beat Detroit 117-103 in an NBA Cup quarterfinal Saturday, which counts in the standings: Boston 15-8, Detroit 14-8. Orlando stays seventh, one game behind New York and one ahead of Cleveland. A win tonight would put Orlando two games clear of the Cavaliers."
    }
   ],
   "recap": null,
   "preview": {
-   "title": "Sunday at Cavaliers, 6:00 PM, TV27",
-   "text": "First regular-season meeting. Cleveland (10-12) is 7-5 at home and beat Chicago Thursday to end a four-game losing streak; Orlando (10-10) is 9-4 on the road and has won three straight. Mobley (toe) has missed 10 games and Tomlin and Omier are also out for the Cavaliers.",
-   "line": "Not posted yet"
+   "title": "Tonight at Cavaliers, 6:00 PM, TV27",
+   "text": "First of four meetings (also Dec 16 and Jan 7 in Orlando, Feb 6 in Cleveland). Cleveland (10-12) is 7-5 at home and 4-6 in its last 10; Orlando (10-10) is 9-4 on the road and has won three straight. Donovan Mitchell averages 25 points and James Harden 19.1 for the Cavaliers.",
+   "line": "CLE -2.5, total 221.5; CLE -130, ORL +110 (FanDuel)"
   },
-  "watch": "Saturday practice and the first official injury report for Sunday at Cleveland (6:00 PM, TV27, DAZN). Then home vs Chicago on Thursday, Dec 10."
+  "watch": "Tip at 6:00 PM on TV27 and DAZN. Then home vs Chicago on Thursday, Dec 10, 7:00 PM, and at Philadelphia Saturday, Dec 12."
  },
  "schedule": {
   "cup": {
    "group": "East Group A",
-   "note": "Group play finished 3-1 (-1 point differential): W at TOR Oct 30, W vs MIL Nov 13, W at BKN Nov 20, L vs DET Nov 24. Finished third in East Group A behind Detroit and Toronto on point differential and was eliminated Nov 27 when Detroit beat Milwaukee 113-98. Boston took the East wild card. Quarterfinals Dec 4-5, semifinals Dec 8-9, final Dec 11 in Indianapolis.",
+   "note": "Group play finished 3-1 (-1 point differential): W at TOR Oct 30, W vs MIL Nov 13, W at BKN Nov 20, L vs DET Nov 24. Finished third in East Group A behind Detroit and Toronto on point differential and was eliminated Nov 27 when Detroit beat Milwaukee 113-98. Boston took the East wild card. Quarterfinals: Atlanta beat Philadelphia Dec 4, Boston beat Detroit Dec 5. Semifinals Tuesday, Dec 8: Boston at Atlanta, San Antonio at Memphis. Final Dec 11 in Indianapolis.",
    "teams": [
     "DET",
     "TOR",
@@ -547,7 +547,7 @@
     "opp": "CLE",
     "tv": "TV27, DAZN",
     "tag": "",
-    "note": "Added by the NBA Nov 27 after Orlando missed the Cup knockout round. Cleveland (10-12, 7-5 at home) beat Chicago 116-104 on Dec 3 to end a four-game losing streak. Mobley (toe), Tomlin (back) and Omier (foot) listed out (CBS Sports). First regular-season meeting.",
+    "note": "Added by the NBA Nov 27 after Orlando missed the Cup knockout round. Cleveland (10-12, 7-5 at home) beat Chicago 116-104 on Dec 3 to end a four-game losing streak. Mobley (toe) and Tomlin (back) out, Allen questionable (right oblique strain) (Cavaliers Nation). FanDuel: CLE -2.5, total 221.5. First of four meetings.",
     "res": null
    },
    {
@@ -1285,7 +1285,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-05T11:13:10Z"
+  "updatedAt": "2026-12-06T11:13:23Z"
  },
  "standings": {
   "division": {
@@ -1380,7 +1380,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-06",
    "rows": [
     {
      "abbr": "PHI",
@@ -1403,14 +1403,24 @@
      "strk": "W4"
     },
     {
+     "abbr": "BOS",
+     "w": 15,
+     "l": 8,
+     "gb": 2.5,
+     "home": "7-2",
+     "away": "8-6",
+     "l10": "4-6",
+     "strk": "W3"
+    },
+    {
      "abbr": "DET",
      "w": 14,
-     "l": 7,
-     "gb": 2.5,
-     "home": "6-4",
+     "l": 8,
+     "gb": 3.0,
+     "home": "6-5",
      "away": "8-3",
      "l10": "6-4",
-     "strk": "W2"
+     "strk": "L1"
     },
     {
      "abbr": "ATL",
@@ -1421,16 +1431,6 @@
      "away": "8-4",
      "l10": "7-3",
      "strk": "W1"
-    },
-    {
-     "abbr": "BOS",
-     "w": 14,
-     "l": 8,
-     "gb": 3.0,
-     "home": "7-2",
-     "away": "7-6",
-     "l10": "4-6",
-     "strk": "W2"
     },
     {
      "abbr": "NYK",
@@ -1631,7 +1631,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-05T11:13:10Z"
+  "updatedAt": "2026-12-06T11:13:23Z"
  },
  "roster": {
   "players": [
@@ -1661,7 +1661,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Has missed 18 straight games, most recently Dec 2 at Dallas. Did an individual workout after practice Dec 4; Sweeney said he is \"progressing well\" with \"no timetable necessarily\" (Orlando Sentinel). Told the Sentinel Nov 29 the ankle is \"healing really fast and really well\" and he needs to regain his explosiveness and sprinting."
+    "statusNote": "Ruled out Dec 6 at Cleveland, which would be his 19th straight missed game. Did an individual workout after practice Dec 4; Sweeney said he is \"progressing well\" with \"no timetable necessarily\" (Orlando Sentinel). Told the Sentinel Nov 29 the ankle is \"healing really fast and really well\" and he needs to regain his explosiveness and sprinting."
    },
    {
     "age": 25,
@@ -1801,7 +1801,7 @@
     "num": "34",
     "pos": "C-F",
     "status": "Healthy",
-    "statusNote": "Left early in the third quarter Dec 2 at Dallas with right hip tightness and was listed questionable to return, but came back later in the quarter and played 35 minutes (Orlando Sentinel)."
+    "statusNote": ""
    },
    {
     "age": 35,
@@ -1907,7 +1907,7 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Dec 2 at Dallas; no timetable. Did individual shooting drills after practice Dec 4 (Orlando Sentinel). Told the Sentinel Dec 1 a nerve problem in his left knee keeps setting him back, so he is not doing live play; he and Jeff Weltman both expect him to play this season. Has not played since March 3."
+    "statusNote": "Ruled out Dec 6 at Cleveland; no timetable. Did individual shooting drills after practice Dec 4 (Orlando Sentinel). Told the Sentinel Dec 1 a nerve problem in his left knee keeps setting him back, so he is not doing live play; he and Jeff Weltman both expect him to play this season. Has not played since March 3."
    },
    {
     "age": 31,
@@ -2041,7 +2041,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Has missed all 20 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
+    "statusNote": "Ruled out Dec 6 at Cleveland; has missed all 20 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
    },
    {
     "age": 26,
@@ -2069,7 +2069,7 @@
     "num": "14",
     "pos": "C",
     "status": "Healthy",
-    "statusNote": ""
+    "statusNote": "Listed on G League assignment (Osceola) for Dec 6 at Cleveland (NBA injury report)."
    },
    {
     "age": 28,
@@ -2097,7 +2097,7 @@
     "num": "30",
     "pos": "G",
     "status": "Healthy",
-    "statusNote": ""
+    "statusNote": "Listed on G League assignment (Osceola) for Dec 6 at Cleveland (NBA injury report)."
    },
    {
     "age": 22,
@@ -2119,11 +2119,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Nov 29 at Detroit and out Dec 2 at Dallas. Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
+    "statusNote": "Ruled out Dec 6 at Cleveland. Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 2)",
-  "updatedAt": "2026-12-05T11:13:10Z"
+  "updatedAt": "2026-12-06T11:13:23Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
