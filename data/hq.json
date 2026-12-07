@@ -1,6 +1,6 @@
 {
  "meta": {
-  "away": "9-4",
+  "away": "10-4",
   "coach": "Sean Sweeney",
   "home": "1-6",
   "keyDates": [
@@ -32,13 +32,13 @@
   ],
   "l10": "7-3",
   "lastGame": {
-   "d": "2026-12-02",
-   "opp": "DAL",
+   "d": "2026-12-06",
+   "opp": "CLE",
    "ha": "A",
-   "us": 104,
-   "them": 96,
+   "us": 118,
+   "them": 105,
    "wl": "W",
-   "label": "at Mavericks"
+   "label": "at Cavaliers"
   },
   "lastSeason": {
    "l": 37,
@@ -46,53 +46,61 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 10-10 after three straight wins, seventh in the East, a game behind New York for sixth and a game ahead of Cleveland. Tonight: at Cleveland, 6:00 PM, TV27.",
+  "phaseDetail": "Magic 11-10 after four straight wins, all on the road, and sixth in the East by percentage points over New York. Next: Thursday vs Chicago, 7:00 PM.",
   "record": {
-   "w": 10,
+   "w": 11,
    "l": 10
   },
   "season": "2026-27",
   "standing": {
-   "conf": 7,
+   "conf": 6,
    "div": 3
   },
-  "streak": "W3",
-  "updatedAt": "2026-12-07T03:34:34Z"
+  "streak": "W4",
+  "updatedAt": "2026-12-07T11:16:09Z"
  },
  "brief": {
-  "d": "2026-12-06",
-  "createdAt": "2026-12-06T11:13:23Z",
-  "headline": "Magic go for four straight at Cleveland; Banchero, Isaac out again",
-  "summary": "Orlando (10-10) plays at Cleveland at 6:00 PM looking for a fourth straight win. Banchero, Isaac, Penda and Nelson are ruled out; the Cavaliers are without Evan Mobley and list Jarrett Allen as questionable with a right oblique strain. FanDuel has Cleveland by 2.5. Boston beat Detroit in Saturday's Cup quarterfinal, and Orlando stays seventh.",
+  "d": "2026-12-07",
+  "createdAt": "2026-12-07T11:16:09Z",
+  "headline": "Wagner scores 37 as Magic win fourth straight, move above .500",
+  "summary": "Franz Wagner scored 37, with 21 in the fourth quarter, as Orlando beat Cleveland 118-105 Sunday for its fourth straight win, all on the road. At 11-10 the Magic are above .500 for the first time this season and moved up to sixth in the East after New York lost to Washington. Monday is an off day; Chicago visits Thursday to start a stretch of seven home games in ten.",
   "bullets": [
    {
+    "tag": "Game",
+    "text": "Wagner shot 14-of-21 with 7 rebounds and 7 assists and went 8-of-9 in the fourth. He is the first player in franchise history with two 20-point fourth quarters in one season (the other was Oct 25 at New York). Bane added 20, da Silva 14 off the bench, and Carter Jr. and Suggs 13 each (Orlando Sentinel, NBA.com)."
+   },
+   {
+    "tag": "Game",
+    "text": "Orlando won the boards 48-32, blocked a season-high nine shots and scored 22 points off 15 Cleveland turnovers. The Cavaliers, who average 48.2 paint points, scored 34 in the paint. Mitchell had 31 for Cleveland; Harden shot 4-of-17."
+   },
+   {
+    "tag": "Roster",
+    "text": "Kevin Porter Jr. scored his first points for Orlando in his second game: 5 points and 4 rebounds in 14 minutes. Bitadze started at center (8 pts, 9 reb, 3 blk) and Black had 8 points and 8 rebounds off the bench."
+   },
+   {
     "tag": "Health",
-    "text": "Magic ruled out Banchero (right high ankle sprain; would be his 19th straight missed game), Isaac (left knee injury management), Penda (partially torn right hamstring) and Nelson (left ankle recovery). Two-way players Castleton and Morales are listed on G League assignment (NBA injury report via Cavaliers Nation)."
-   },
-   {
-    "tag": "Next game",
-    "text": "Cleveland: Mobley (left big toe sprain, 10 straight games missed) and Nae'Qwan Tomlin (low back stress reaction) are out; Jarrett Allen is questionable (right oblique strain); Norchad Omier is on G League assignment. Mobley has been cleared for full basketball activities (Cavaliers Nation)."
-   },
-   {
-    "tag": "Coaching",
-    "text": "After Saturday's practice Sweeney said \"covering the three-point line is something that we can certainly do a better job of,\" with closeouts and contests \"especially in the corners.\" Opponents shoot 37.7% from three against Orlando, second-worst in the league, and Cleveland makes 40.8% of its corner threes, second-best (Orlando Sentinel)."
-   },
-   {
-    "tag": "Odds",
-    "text": "FanDuel: Cleveland -2.5, total 221.5; moneyline CLE -130, ORL +110."
+    "text": "No change. Banchero (right high ankle sprain) has now missed 19 straight games; Isaac (left knee), Penda (right hamstring) and Nelson (left ankle) remain out. Castleton and Morales were on G League assignment."
    },
    {
     "tag": "Standings",
-    "text": "Boston beat Detroit 117-103 in an NBA Cup quarterfinal Saturday, which counts in the standings: Boston 15-8, Detroit 14-8. Orlando stays seventh, one game behind New York and one ahead of Cleveland. A win tonight would put Orlando two games clear of the Cavaliers."
+    "text": "Washington won 115-112 at New York, the Knicks' fifth straight loss, so Orlando (11-10) moves into sixth, percentage points ahead of the Knicks (12-11). The Magic are 2.5 games behind Atlanta and Detroit for fifth and two games clear of eighth-place Cleveland. Their 10 road wins are the most in the East; they are 1-6 at home."
+   },
+   {
+    "tag": "Odds",
+    "text": "FanDuel futures (Monday): win total up to 43.5 (Over +100, Under -130) from 41.5 a week ago; make playoffs -185 (was -155); Southeast +410; East +2500; title +7500."
+   },
+   {
+    "tag": "Next game",
+    "text": "Thursday vs Chicago (8-13, 4-6 on the road), 7:00 PM at Kia Center. TV not yet listed and no line posted. Seven of Orlando's next 10 games are at home."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Tonight at Cavaliers, 6:00 PM, TV27",
-   "text": "First of four meetings (also Dec 16 and Jan 7 in Orlando, Feb 6 in Cleveland). Cleveland (10-12) is 7-5 at home and 4-6 in its last 10; Orlando (10-10) is 9-4 on the road and has won three straight. Donovan Mitchell averages 25 points and James Harden 19.1 for the Cavaliers.",
-   "line": "CLE -2.5, total 221.5; CLE -130, ORL +110 (FanDuel)"
+  "recap": {
+   "title": "Magic 118, Cavaliers 105",
+   "text": "Cleveland led 21-18 after one. Orlando led 47-43 at the half and 78-72 after three, then won the fourth 40-33; neither team led by double digits until Orlando went up 88-78 with 9:34 left. A 9-0 Wagner run made it 97-81 and the lead reached 20. Orlando shot 40-of-80, 11-of-30 from three and 27-of-32 at the line; Cleveland made 16 of 45 threes. Jarrett Allen played through his oblique strain (14 pts, 9 reb); Evan Mobley sat again. Orlando is 10-4 on the road.",
+   "leaders": "Wagner 37 pts, 7 reb, 7 ast; Bane 20; da Silva 14; Carter Jr. 13; Suggs 13. CLE: Mitchell 31, Watson 18."
   },
-  "watch": "Tip at 6:00 PM on TV27 and DAZN. Then home vs Chicago on Thursday, Dec 10, 7:00 PM, and at Philadelphia Saturday, Dec 12."
+  "preview": null,
+  "watch": "Off Monday. Thursday, Dec 10: Bulls at Magic, 7:00 PM. Then at Philadelphia Saturday, Dec 12, and home vs the 76ers Monday, Dec 14 (Peacock)."
  },
  "schedule": {
   "cup": {
@@ -548,7 +556,13 @@
     "tv": "TV27, DAZN",
     "tag": "",
     "note": "Added by the NBA Nov 27 after Orlando missed the Cup knockout round. Cleveland (10-12, 7-5 at home) beat Chicago 116-104 on Dec 3 to end a four-game losing streak. Mobley (toe) and Tomlin (back) out, Allen questionable (right oblique strain) (Cavaliers Nation). FanDuel: CLE -2.5, total 221.5. First of four meetings.",
-    "res": null
+    "res": {
+     "us": 118,
+     "them": 105,
+     "wl": "W",
+     "ot": "",
+     "note": "Wagner 37 pts (21 in the fourth, 8-of-9), 7 reb, 7 ast; Bane 20; da Silva 14 off the bench; Carter Jr. and Suggs 13 each; Bitadze 8 pts, 9 reb, 3 blk; Black 8 pts, 8 reb; Porter Jr. 5 pts in 14 min; season-high 9 blocks; won the boards 48-32; led 78-72 after three; Mitchell 31 for CLE; Allen played (14 pts, 9 reb), Mobley out; Orlando above .500 for the first time this season"
+    }
    },
    {
     "id": "r20261210",
@@ -559,7 +573,7 @@
     "opp": "CHI",
     "tv": "TBD",
     "tag": "",
-    "note": "Added by the NBA Nov 27 after Orlando missed the Cup knockout round.",
+    "note": "Added by the NBA Nov 27 after Orlando missed the Cup knockout round. Chicago is 8-13 and 4-6 on the road. Orlando is 1-6 at home. First of seven home games in Orlando's next 10.",
     "res": null
    },
    {
@@ -1285,7 +1299,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-06T11:13:23Z"
+  "updatedAt": "2026-12-07T11:16:09Z"
  },
  "standings": {
   "division": {
@@ -1380,7 +1394,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-07",
    "rows": [
     {
      "abbr": "PHI",
@@ -1413,16 +1427,6 @@
      "strk": "W3"
     },
     {
-     "abbr": "DET",
-     "w": 14,
-     "l": 8,
-     "gb": 3.0,
-     "home": "6-5",
-     "away": "8-3",
-     "l10": "6-4",
-     "strk": "L1"
-    },
-    {
      "abbr": "ATL",
      "w": 14,
      "l": 8,
@@ -1433,34 +1437,44 @@
      "strk": "W1"
     },
     {
-     "abbr": "NYK",
-     "w": 12,
-     "l": 10,
-     "gb": 5.0,
-     "home": "7-5",
-     "away": "5-5",
+     "abbr": "DET",
+     "w": 14,
+     "l": 8,
+     "gb": 3.0,
+     "home": "6-5",
+     "away": "8-3",
      "l10": "6-4",
-     "strk": "L4"
+     "strk": "L1"
     },
     {
      "abbr": "ORL",
-     "w": 10,
+     "w": 11,
      "l": 10,
-     "gb": 6.0,
+     "gb": 5.5,
      "home": "1-6",
-     "away": "9-4",
+     "away": "10-4",
      "l10": "7-3",
-     "strk": "W3"
+     "strk": "W4"
+    },
+    {
+     "abbr": "NYK",
+     "w": 12,
+     "l": 11,
+     "gb": 5.5,
+     "home": "7-6",
+     "away": "5-5",
+     "l10": "5-5",
+     "strk": "L5"
     },
     {
      "abbr": "CLE",
      "w": 10,
-     "l": 12,
-     "gb": 7.0,
-     "home": "7-5",
+     "l": 13,
+     "gb": 7.5,
+     "home": "7-6",
      "away": "3-7",
      "l10": "4-6",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "abbr": "TOR",
@@ -1494,13 +1508,13 @@
     },
     {
      "abbr": "WAS",
-     "w": 7,
+     "w": 8,
      "l": 15,
-     "gb": 10.0,
+     "gb": 9.5,
      "home": "3-7",
-     "away": "4-8",
-     "l10": "3-7",
-     "strk": "L4"
+     "away": "5-8",
+     "l10": "4-6",
+     "strk": "W1"
     },
     {
      "abbr": "BKN",
@@ -1525,12 +1539,12 @@
     {
      "abbr": "MIL",
      "w": 5,
-     "l": 18,
-     "gb": 12.5,
+     "l": 19,
+     "gb": 13.0,
      "home": "4-9",
-     "away": "1-9",
+     "away": "1-10",
      "l10": "4-6",
-     "strk": "W3"
+     "strk": "L1"
     }
    ]
   },
@@ -1631,7 +1645,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-06T11:13:23Z"
+  "updatedAt": "2026-12-07T11:16:09Z"
  },
  "roster": {
   "players": [
@@ -1661,17 +1675,17 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Ruled out Dec 6 at Cleveland, which would be his 19th straight missed game. Did an individual workout after practice Dec 4; Sweeney said he is \"progressing well\" with \"no timetable necessarily\" (Orlando Sentinel). Told the Sentinel Nov 29 the ankle is \"healing really fast and really well\" and he needs to regain his explosiveness and sprinting."
+    "statusNote": "Missed Dec 6 at Cleveland, his 19th straight game. Did an individual workout after practice Dec 4; Sweeney said he is \"progressing well\" with \"no timetable necessarily\" (Orlando Sentinel). Told the Sentinel Nov 29 the ankle is \"healing really fast and really well\" and he needs to regain his explosiveness and sprinting."
    },
    {
     "age": 25,
     "contract": "$41.8M. Signed through 2029-30",
     "cur": {
-     "gp": 20,
-     "pts": 24.6,
-     "reb": 7.1,
+     "gp": 21,
+     "pts": 25.2,
+     "reb": 7.0,
      "ast": 7.8,
-     "fg": 0.466
+     "fg": 0.476
     },
     "exp": "5",
     "ht": "6-10",
@@ -1695,11 +1709,11 @@
     "age": 28,
     "contract": "$39.4M. Signed through 2028-29",
     "cur": {
-     "gp": 19,
-     "pts": 18.7,
+     "gp": 20,
+     "pts": 18.8,
      "reb": 3.7,
      "ast": 3.0,
-     "fg": 0.433
+     "fg": 0.43
     },
     "exp": "6",
     "ht": "6-6",
@@ -1723,11 +1737,11 @@
     "age": 25,
     "contract": "$32.4M. Signed through 2029-30",
     "cur": {
-     "gp": 12,
-     "pts": 8.7,
-     "reb": 5.3,
-     "ast": 4.8,
-     "fg": 0.339
+     "gp": 13,
+     "pts": 9.0,
+     "reb": 5.2,
+     "ast": 4.5,
+     "fg": 0.356
     },
     "exp": "5",
     "ht": "6-5",
@@ -1751,11 +1765,11 @@
     "age": 22,
     "contract": "$10.1M. Final rookie-scale year. No extension; restricted free agent in 2027",
     "cur": {
-     "gp": 16,
-     "pts": 14.5,
-     "reb": 5.0,
-     "ast": 5.3,
-     "fg": 0.426
+     "gp": 17,
+     "pts": 14.1,
+     "reb": 5.2,
+     "ast": 5.2,
+     "fg": 0.422
     },
     "exp": "3",
     "ht": "6-7",
@@ -1779,11 +1793,11 @@
     "age": 27,
     "contract": "$18.1M. Through 2028-29 (team option in 2028-29)",
     "cur": {
-     "gp": 20,
+     "gp": 21,
      "pts": 12.4,
-     "reb": 8.8,
+     "reb": 8.7,
      "ast": 1.6,
-     "fg": 0.563
+     "fg": 0.56
     },
     "exp": "8",
     "ht": "6-10",
@@ -1807,11 +1821,11 @@
     "age": 35,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 17,
-     "pts": 4.5,
-     "reb": 3.5,
-     "ast": 1.2,
-     "fg": 0.42
+     "gp": 18,
+     "pts": 4.2,
+     "reb": 3.4,
+     "ast": 1.1,
+     "fg": 0.403
     },
     "exp": "15",
     "ht": "6-9",
@@ -1835,11 +1849,11 @@
     "age": 25,
     "contract": "$4.0M. 2027-28 team option ($6.1M) exercised Oct 21; signed through 2027-28",
     "cur": {
-     "gp": 18,
-     "pts": 14.9,
+     "gp": 19,
+     "pts": 14.8,
      "reb": 3.8,
-     "ast": 1.6,
-     "fg": 0.492
+     "ast": 1.5,
+     "fg": 0.493
     },
     "exp": "2",
     "ht": "6-8",
@@ -1863,11 +1877,11 @@
     "age": 27,
     "contract": "$7.6M. Final year, UFA 2027",
     "cur": {
-     "gp": 18,
-     "pts": 4.5,
-     "reb": 4.6,
+     "gp": 19,
+     "pts": 4.7,
+     "reb": 4.8,
      "ast": 0.8,
-     "fg": 0.673
+     "fg": 0.667
     },
     "exp": "7",
     "ht": "6-11",
@@ -1907,16 +1921,16 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Ruled out Dec 6 at Cleveland; no timetable. Did individual shooting drills after practice Dec 4 (Orlando Sentinel). Told the Sentinel Dec 1 a nerve problem in his left knee keeps setting him back, so he is not doing live play; he and Jeff Weltman both expect him to play this season. Has not played since March 3."
+    "statusNote": "Missed Dec 6 at Cleveland; no timetable. Did individual shooting drills after practice Dec 4 (Orlando Sentinel). Told the Sentinel Dec 1 a nerve problem in his left knee keeps setting him back, so he is not doing live play; he and Jeff Weltman both expect him to play this season. Has not played since March 3."
    },
    {
     "age": 31,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 15,
-     "pts": 5.5,
+     "gp": 16,
+     "pts": 5.1,
      "reb": 1.3,
-     "ast": 1.7,
+     "ast": 1.6,
      "fg": 0.408
     },
     "exp": "8",
@@ -1957,11 +1971,11 @@
      "fg": 0.465
     },
     "cur": {
-     "gp": 1,
-     "pts": 0.0,
-     "reb": 5.0,
-     "ast": 3.0,
-     "fg": 0.0
+     "gp": 2,
+     "pts": 2.5,
+     "reb": 4.5,
+     "ast": 2.5,
+     "fg": 0.222
     },
     "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily). Grew up in Seattle with Banchero, who said Nov 29 that teammates have embraced him and \"he loves to play defense\" (Orlando Sentinel). Debuted Dec 2 at Dallas: 0 points on 0-of-5, 5 rebounds, 3 assists in 13 minutes off the bench."
    },
@@ -1969,9 +1983,9 @@
     "age": 27,
     "contract": "$2.6M. Not fully guaranteed until Jan 10",
     "cur": {
-     "gp": 16,
-     "pts": 4.6,
-     "reb": 2.7,
+     "gp": 17,
+     "pts": 4.4,
+     "reb": 2.5,
      "ast": 0.3,
      "fg": 0.391
     },
@@ -1997,10 +2011,10 @@
     "age": 20,
     "contract": "$3.1M rookie scale. 2027-28 team option ($3.3M) exercised Oct 21",
     "cur": {
-     "gp": 14,
-     "pts": 4.8,
-     "reb": 1.6,
-     "ast": 2.0,
+     "gp": 15,
+     "pts": 4.5,
+     "reb": 1.5,
+     "ast": 1.9,
      "fg": 0.321
     },
     "exp": "1",
@@ -2041,7 +2055,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Ruled out Dec 6 at Cleveland; has missed all 20 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
+    "statusNote": "Missed Dec 6 at Cleveland; has missed all 21 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
    },
    {
     "age": 26,
@@ -2069,7 +2083,7 @@
     "num": "14",
     "pos": "C",
     "status": "Healthy",
-    "statusNote": "Listed on G League assignment (Osceola) for Dec 6 at Cleveland (NBA injury report)."
+    "statusNote": "On G League assignment (Osceola) for Dec 6 at Cleveland (NBA injury report)."
    },
    {
     "age": 28,
@@ -2097,7 +2111,7 @@
     "num": "30",
     "pos": "G",
     "status": "Healthy",
-    "statusNote": "Listed on G League assignment (Osceola) for Dec 6 at Cleveland (NBA injury report)."
+    "statusNote": "On G League assignment (Osceola) for Dec 6 at Cleveland (NBA injury report)."
    },
    {
     "age": 22,
@@ -2119,11 +2133,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Ruled out Dec 6 at Cleveland. Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
+    "statusNote": "Missed Dec 6 at Cleveland. Sweeney said Nov 18 he is \"progressing, doing some on-court stuff here, a little bit at a time,\" but the work is \"just minimal\"; no timeline (Jason Beede, Orlando Sentinel). Had surgery this offseason on the left ankle he fractured in Summer League and has not made his NBA debut."
    }
   ],
-  "statsLabel": "2026-27 per game (through Dec 2)",
-  "updatedAt": "2026-12-06T11:13:23Z"
+  "statsLabel": "2026-27 per game (through Dec 6)",
+  "updatedAt": "2026-12-07T11:16:09Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
@@ -2254,38 +2268,39 @@
    }
   ],
   "futures": {
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-07",
    "book": "FanDuel Sportsbook",
    "rows": [
     {
      "market": "Win total",
-     "price": "41.5",
-     "detail": "Over -130, Under +100. Was 40.5 (Over -115, Under -110) on Nov 23."
+     "price": "43.5",
+     "detail": "Over +100, Under -130. Was 41.5 (Over -130, Under +100) on Nov 30."
     },
     {
      "market": "Make playoffs",
-     "price": "-155",
-     "detail": "Miss +120. Was -120 on Nov 23. Make the Play-In -190 (was -155)."
+     "price": "-185",
+     "detail": "Miss +150. Was -155 on Nov 30. Make the Play-In -160 (was -190)."
     },
     {
      "market": "Southeast Division",
-     "price": "+460",
-     "detail": "Was +430 on Nov 23."
+     "price": "+410",
+     "detail": "Was +460 on Nov 30. Finish 2nd +200, 3rd +105."
     },
     {
      "market": "Eastern Conference",
-     "price": "+2700",
-     "detail": "Was +2500 on Nov 23."
+     "price": "+2500",
+     "detail": "Was +2700 on Nov 30."
     },
     {
      "market": "NBA title",
-     "price": "+8000",
-     "detail": "Unchanged from Nov 23."
+     "price": "+7500",
+     "detail": "Was +8000 on Nov 30."
     }
    ],
    "extra": [
-    "FanDuel seed prices (Nov 30): 6th +800, 7th +550, 8th +500; top-six finish +210; seed over 7.5 -150.",
-    "FanDuel playoff advancement (Nov 30): reach East semifinals +380, East finals +1100.",
+    "FanDuel seed prices (Dec 7): 6th +650, 7th +600, 8th +600; top-six finish +160 (was +210); seed over 7.5 -115 (was -150).",
+    "FanDuel playoff advancement (Dec 7): reach East semifinals +320 (was +380), East finals +1000 (was +1100).",
+    "FanDuel win thresholds (Dec 7): 40+ wins -270, 45+ +130, 50+ +500.",
     "Sweeney Coach of the Year +1000, Black Sixth Man +2000 (BetRivers, late September)."
    ]
   },
@@ -2375,6 +2390,26 @@
    "total": "$220.3M"
   },
   "predictions": [
+   {
+    "outlet": "Bleacher Report (Andy Bailey)",
+    "d": "2026-12-04",
+    "text": "13th, up from 20th. Says Orlando \"may have finally stumbled into a winning formula\" during Banchero's absence by surrounding Wagner with shooters; with Wagner, Bane and da Silva on the floor together during the win streak, Orlando scored 126.2 points per 100 possessions and was plus-14.8."
+   },
+   {
+    "outlet": "ESPN (panel)",
+    "d": "2026-12-02",
+    "text": "17th, up from 19th. Names three-point shooting as the biggest weakness but notes Orlando ranks fourth in three-point percentage over its past 10 games after finishing 27th and 30th the past two seasons."
+   },
+   {
+    "outlet": "CBS Sports (Brad Botkin)",
+    "d": "2026-12-02",
+    "text": "14th. \"Orlando has quietly won seven of 10.\" Says Wagner \"makes everything happen\" and \"when he leaves the court, the Magic get blitzed.\""
+   },
+   {
+    "outlet": "NBA.com, NBC Sports, The Athletic (via Magic On SI)",
+    "d": "2026-12-01",
+    "text": "NBA.com moved Orlando from 21st to 16th, NBC Sports from 20th to 17th and The Athletic from 21st to 20th after the road wins at Washington and Detroit."
+   },
    {
     "outlet": "OKC Thunder Wire (via Yahoo Sports)",
     "d": "2026-11-30",

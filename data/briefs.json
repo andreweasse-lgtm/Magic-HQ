@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "d": "2026-12-06",
+   "createdAt": "2026-12-06T11:13:23Z",
+   "headline": "Magic go for four straight at Cleveland; Banchero, Isaac out again",
+   "summary": "Orlando (10-10) plays at Cleveland at 6:00 PM looking for a fourth straight win. Banchero, Isaac, Penda and Nelson are ruled out; the Cavaliers are without Evan Mobley and list Jarrett Allen as questionable with a right oblique strain. FanDuel has Cleveland by 2.5. Boston beat Detroit in Saturday's Cup quarterfinal, and Orlando stays seventh.",
+   "bullets": [
+    {
+     "tag": "Health",
+     "text": "Magic ruled out Banchero (right high ankle sprain; would be his 19th straight missed game), Isaac (left knee injury management), Penda (partially torn right hamstring) and Nelson (left ankle recovery). Two-way players Castleton and Morales are listed on G League assignment (NBA injury report via Cavaliers Nation)."
+    },
+    {
+     "tag": "Next game",
+     "text": "Cleveland: Mobley (left big toe sprain, 10 straight games missed) and Nae'Qwan Tomlin (low back stress reaction) are out; Jarrett Allen is questionable (right oblique strain); Norchad Omier is on G League assignment. Mobley has been cleared for full basketball activities (Cavaliers Nation)."
+    },
+    {
+     "tag": "Coaching",
+     "text": "After Saturday's practice Sweeney said \"covering the three-point line is something that we can certainly do a better job of,\" with closeouts and contests \"especially in the corners.\" Opponents shoot 37.7% from three against Orlando, second-worst in the league, and Cleveland makes 40.8% of its corner threes, second-best (Orlando Sentinel)."
+    },
+    {
+     "tag": "Odds",
+     "text": "FanDuel: Cleveland -2.5, total 221.5; moneyline CLE -130, ORL +110."
+    },
+    {
+     "tag": "Standings",
+     "text": "Boston beat Detroit 117-103 in an NBA Cup quarterfinal Saturday, which counts in the standings: Boston 15-8, Detroit 14-8. Orlando stays seventh, one game behind New York and one ahead of Cleveland. A win tonight would put Orlando two games clear of the Cavaliers."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Tonight at Cavaliers, 6:00 PM, TV27",
+    "text": "First of four meetings (also Dec 16 and Jan 7 in Orlando, Feb 6 in Cleveland). Cleveland (10-12) is 7-5 at home and 4-6 in its last 10; Orlando (10-10) is 9-4 on the road and has won three straight. Donovan Mitchell averages 25 points and James Harden 19.1 for the Cavaliers.",
+    "line": "CLE -2.5, total 221.5; CLE -130, ORL +110 (FanDuel)"
+   },
+   "watch": "Tip at 6:00 PM on TV27 and DAZN. Then home vs Chicago on Thursday, Dec 10, 7:00 PM, and at Philadelphia Saturday, Dec 12."
+  },
+  {
    "d": "2026-12-05",
    "createdAt": "2026-12-05T11:13:10Z",
    "headline": "Banchero working out after practice, Penda back in full-court scrimmage",
@@ -2184,33 +2219,6 @@
    },
    "preview": null,
    "watch": "At Cleveland Sunday, Oct 11 (6:30 PM, ESPN), then home vs Cleveland Tuesday."
-  },
-  {
-   "d": "2026-10-07",
-   "createdAt": "2026-10-07T10:36:15Z",
-   "headline": "Preseason opener at Memphis tonight, 8:00 PM ET",
-   "summary": "The Magic open the preseason tonight at Memphis. I could not confirm any new injury, roster or contract news since yesterday. Anthony Black (ankle) and Noah Penda (hamstring) were close to returning per Sean Sweeney, but their availability for tonight is not confirmed.",
-   "bullets": [
-    {
-     "tag": "Next game",
-     "text": "Preseason opener at Memphis, tonight 8:00 PM ET. TV not confirmed; no line posted."
-    },
-    {
-     "tag": "Health",
-     "text": "Black and Penda status for tonight not confirmed; check the pregame report."
-    },
-    {
-     "tag": "Contract",
-     "text": "Anthony Black extension deadline is Oct 19; no deal reported."
-    }
-   ],
-   "recap": null,
-   "preview": {
-    "title": "Tonight at Memphis, 8:00 PM",
-    "text": "First preseason game under Sean Sweeney. Bane returns to Memphis.",
-    "line": "No line posted"
-   },
-   "watch": "Tonight's preseason opener, then at Cleveland Sunday, Oct 11."
   }
  ]
 }

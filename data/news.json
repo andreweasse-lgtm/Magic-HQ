@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "id": "2026-12-07-fanduel-raises-magic-win-total-to-43-5",
+   "d": "2026-12-07",
+   "cat": "Team/Business",
+   "headline": "FanDuel raises Magic win total to 43.5",
+   "summary": "FanDuel moved Orlando's win total to 43.5 (Over +100, Under -130) from 41.5 a week ago. Make playoffs is -185 (was -155), Southeast +410, East +2500 and title +7500.",
+   "source": "FanDuel Sportsbook",
+   "url": "https://sportsbook.fanduel.com/teams/nba/orlando-magic/odds",
+   "flag": null,
+   "addedAt": "2026-12-07T11:16:09Z"
+  },
+  {
+   "id": "2026-12-06-wagner-scores-37-as-magic-beat-cavaliers",
+   "d": "2026-12-06",
+   "cat": "Game",
+   "headline": "Wagner scores 37 as Magic beat Cavaliers for fourth straight",
+   "summary": "Franz Wagner scored 37, including 21 in the fourth quarter, as Orlando won 118-105 at Cleveland. Bane had 20 and da Silva 14, and the Magic (11-10) are above .500 for the first time this season after a 2-7 start.",
+   "source": "Orlando Sentinel",
+   "url": "https://sports.yahoo.com/nba/articles/magic-win-fourth-row-behind-023800122.html",
+   "flag": null,
+   "addedAt": "2026-12-07T11:16:09Z"
+  },
+  {
+   "id": "2026-12-06-wagner-first-magic-player-with-two-20-po",
+   "d": "2026-12-06",
+   "cat": "Player",
+   "headline": "Wagner first Magic player with two 20-point fourth quarters in a season",
+   "summary": "Wagner went 8-of-9 in the fourth and is the first player in franchise history with multiple 20-point fourth quarters in one season (also Oct 25 at New York). It was his sixth 30-point, 5-rebound, 5-assist game this season, second most in the league behind Luka Doncic.",
+   "source": "NBA.com",
+   "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+   "flag": null,
+   "addedAt": "2026-12-07T11:16:09Z"
+  },
+  {
+   "id": "2026-12-06-porter-jr-scores-first-points-for-magic",
+   "d": "2026-12-06",
+   "cat": "Player",
+   "headline": "Porter Jr. scores first points for Magic",
+   "summary": "Kevin Porter Jr. had 5 points, 4 rebounds and 2 assists in 14 minutes at Cleveland, his second game since signing Nov 25. He was scoreless in his debut at Dallas.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/boxscore/_/gameId/401937098",
+   "flag": null,
+   "addedAt": "2026-12-07T11:16:09Z"
+  },
+  {
+   "id": "2026-12-06-wizards-beat-knicks-magic-move-up-to-six",
+   "d": "2026-12-06",
+   "cat": "Game",
+   "headline": "Wizards beat Knicks; Magic move up to sixth in East",
+   "summary": "Washington won 115-112 at New York, the Knicks' fifth straight loss. Orlando (11-10) moves ahead of New York (12-11) into sixth by percentage points.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/game/_/gameId/401937099/wizards-knicks",
+   "flag": null,
+   "addedAt": "2026-12-07T11:16:09Z"
+  },
+  {
    "id": "2026-12-05-banchero-isaac-penda-nelson-ruled-out-at",
    "d": "2026-12-05",
    "cat": "Injury",
@@ -54,6 +109,17 @@
    "url": "https://www.fanduel.com/research/nba-predictions-odds-12-6-2026",
    "flag": null,
    "addedAt": "2026-12-06T11:13:23Z"
+  },
+  {
+   "id": "2026-12-04-bleacher-report-moves-magic-up-to-13th-i",
+   "d": "2026-12-04",
+   "cat": "Team/Business",
+   "headline": "Bleacher Report moves Magic up to 13th in power rankings",
+   "summary": "Bleacher Report's Andy Bailey moved Orlando from 20th to 13th, saying the Magic \"may have finally stumbled into a winning formula\" by surrounding Wagner with shooters. CBS Sports had Orlando 14th on Dec 2.",
+   "source": "Bleacher Report",
+   "url": "https://bleacherreport.com/articles/25540647-new-nba-power-rankings-lakers-and-rockets-rising-knicks-falling",
+   "flag": null,
+   "addedAt": "2026-12-07T11:16:09Z"
   },
   {
    "id": "2026-12-04-hawks-beat-76ers-in-cup-quarterfinal",
