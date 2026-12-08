@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "id": "2026-12-07-wagner-named-east-player-of-the-week",
+   "d": "2026-12-07",
+   "cat": "Player",
+   "headline": "Wagner named East Player of the Week",
+   "summary": "Franz Wagner averaged 31.5 points, 9.5 rebounds and 6.5 assists in road wins at Dallas and Cleveland. It is his second career weekly award and the first for a Magic player since Paolo Banchero in March 2025.",
+   "source": "NBA.com",
+   "url": "https://www.nba.com/magic/news/orlando-magic-franz-wagner-named-nba-eastern-conference-player-of-the-week-20261207",
+   "flag": null,
+   "addedAt": "2026-12-08T11:13:32Z"
+  },
+  {
+   "id": "2026-12-07-magic-road-start-tied-for-third-best",
+   "d": "2026-12-07",
+   "cat": "Game",
+   "headline": "Magic road start tied for third best in team history",
+   "summary": "Orlando is 10-4 on the road, the most road wins in the East, but has one home win, tied for fewest in the league. The Magic practice twice before hosting Chicago Thursday.",
+   "source": "Orlando Sentinel",
+   "url": "https://sports.yahoo.com/nba/articles/road-success-powering-magic-nba-205900321.html",
+   "flag": null,
+   "addedAt": "2026-12-08T11:13:32Z"
+  },
+  {
+   "id": "2026-12-07-carter-jr-bitadze-pairing-anchors-def",
+   "d": "2026-12-07",
+   "cat": "Player",
+   "headline": "Carter Jr.-Bitadze pairing anchors Magic defense",
+   "summary": "Orlando's defensive rating is a team-best 95.2 with Wendell Carter Jr. and Goga Bitadze on the floor together. Opponents have averaged a league-low 35.3 paint points over the Magic's 9-3 stretch.",
+   "source": "NBA.com",
+   "url": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-at-cavs-20261207",
+   "flag": null,
+   "addedAt": "2026-12-08T11:13:32Z"
+  },
+  {
+   "id": "2026-12-07-magic-to-honor-david-steele-on-dec-16",
+   "d": "2026-12-07",
+   "cat": "Team/Business",
+   "headline": "Magic to honor David Steele on Dec. 16",
+   "summary": "The longtime Magic broadcaster, who retired in July after 37 seasons, will get an on-court tribute after the first quarter of the Dec. 16 home game against Cleveland and will join the MagicTV 27 telecast.",
+   "source": "NBA.com",
+   "url": "https://www.nba.com/magic/news/orlando-magic-to-host-david-steele-night-20261207",
+   "flag": null,
+   "addedAt": "2026-12-08T11:13:32Z"
+  },
+  {
+   "id": "2026-12-07-bulls-routed-by-nets-ahead-of-orlando",
+   "d": "2026-12-07",
+   "cat": "Game",
+   "headline": "Bulls routed by Nets 118-91 ahead of Orlando visit",
+   "summary": "Chicago fell to 8-14 with its second straight loss, playing without Norm Powell (hamstring) and Caleb Wilson (broken hand); Josh Giddey sat with hamstring soreness and is day-to-day. The Bulls play at Orlando Thursday.",
+   "source": "CBS Chicago",
+   "url": "https://www.cbsnews.com/chicago/news/nets-beat-bulls-118-91/",
+   "flag": null,
+   "addedAt": "2026-12-08T11:13:32Z"
+  },
+  {
    "id": "2026-12-07-fanduel-raises-magic-win-total-to-43-5",
    "d": "2026-12-07",
    "cat": "Team/Business",
@@ -2496,17 +2551,6 @@
    "flag": null,
    "addedAt": "2026-09-23T00:47:00Z",
    "id": "2026-09-11-banchero-last-season-was-the-most-diffic"
-  },
-  {
-   "d": "2026-09-08",
-   "cat": "Injury",
-   "headline": "Franz Wagner and Jonathan Isaac listed questionable for start of season",
-   "summary": "CBS's injury page lists Wagner (calf) and Isaac (knee) as questionable and Izaiyah Nelson (ankle) out until at least Nov 1. No team statement yet.",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nba/teams/ORL/orlando-magic/injuries/",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-08-franz-wagner-and-jonathan-isaac-listed-q"
   }
  ]
 }

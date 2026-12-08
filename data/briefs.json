@@ -1,6 +1,49 @@
 {
  "items": [
   {
+   "d": "2026-12-07",
+   "createdAt": "2026-12-07T11:16:09Z",
+   "headline": "Wagner scores 37 as Magic win fourth straight, move above .500",
+   "summary": "Franz Wagner scored 37, with 21 in the fourth quarter, as Orlando beat Cleveland 118-105 Sunday for its fourth straight win, all on the road. At 11-10 the Magic are above .500 for the first time this season and moved up to sixth in the East after New York lost to Washington. Monday is an off day; Chicago visits Thursday to start a stretch of seven home games in ten.",
+   "bullets": [
+    {
+     "tag": "Game",
+     "text": "Wagner shot 14-of-21 with 7 rebounds and 7 assists and went 8-of-9 in the fourth. He is the first player in franchise history with two 20-point fourth quarters in one season (the other was Oct 25 at New York). Bane added 20, da Silva 14 off the bench, and Carter Jr. and Suggs 13 each (Orlando Sentinel, NBA.com)."
+    },
+    {
+     "tag": "Game",
+     "text": "Orlando won the boards 48-32, blocked a season-high nine shots and scored 22 points off 15 Cleveland turnovers. The Cavaliers, who average 48.2 paint points, scored 34 in the paint. Mitchell had 31 for Cleveland; Harden shot 4-of-17."
+    },
+    {
+     "tag": "Roster",
+     "text": "Kevin Porter Jr. scored his first points for Orlando in his second game: 5 points and 4 rebounds in 14 minutes. Bitadze started at center (8 pts, 9 reb, 3 blk) and Black had 8 points and 8 rebounds off the bench."
+    },
+    {
+     "tag": "Health",
+     "text": "No change. Banchero (right high ankle sprain) has now missed 19 straight games; Isaac (left knee), Penda (right hamstring) and Nelson (left ankle) remain out. Castleton and Morales were on G League assignment."
+    },
+    {
+     "tag": "Standings",
+     "text": "Washington won 115-112 at New York, the Knicks' fifth straight loss, so Orlando (11-10) moves into sixth, percentage points ahead of the Knicks (12-11). The Magic are 2.5 games behind Atlanta and Detroit for fifth and two games clear of eighth-place Cleveland. Their 10 road wins are the most in the East; they are 1-6 at home."
+    },
+    {
+     "tag": "Odds",
+     "text": "FanDuel futures (Monday): win total up to 43.5 (Over +100, Under -130) from 41.5 a week ago; make playoffs -185 (was -155); Southeast +410; East +2500; title +7500."
+    },
+    {
+     "tag": "Next game",
+     "text": "Thursday vs Chicago (8-13, 4-6 on the road), 7:00 PM at Kia Center. TV not yet listed and no line posted. Seven of Orlando's next 10 games are at home."
+    }
+   ],
+   "recap": {
+    "title": "Magic 118, Cavaliers 105",
+    "text": "Cleveland led 21-18 after one. Orlando led 47-43 at the half and 78-72 after three, then won the fourth 40-33; neither team led by double digits until Orlando went up 88-78 with 9:34 left. A 9-0 Wagner run made it 97-81 and the lead reached 20. Orlando shot 40-of-80, 11-of-30 from three and 27-of-32 at the line; Cleveland made 16 of 45 threes. Jarrett Allen played through his oblique strain (14 pts, 9 reb); Evan Mobley sat again. Orlando is 10-4 on the road.",
+    "leaders": "Wagner 37 pts, 7 reb, 7 ast; Bane 20; da Silva 14; Carter Jr. 13; Suggs 13. CLE: Mitchell 31, Watson 18."
+   },
+   "preview": null,
+   "watch": "Off Monday. Thursday, Dec 10: Bulls at Magic, 7:00 PM. Then at Philadelphia Saturday, Dec 12, and home vs the 76ers Monday, Dec 14 (Peacock)."
+  },
+  {
    "d": "2026-12-06",
    "createdAt": "2026-12-06T11:13:23Z",
    "headline": "Magic go for four straight at Cleveland; Banchero, Isaac out again",
@@ -2178,45 +2221,6 @@
     }
    ],
    "recap": null,
-   "preview": null,
-   "watch": "At Cleveland Sunday, Oct 11 (6:30 PM, ESPN), then home vs Cleveland Tuesday."
-  },
-  {
-   "d": "2026-10-08",
-   "createdAt": "2026-10-08T10:58:24Z",
-   "headline": "Magic win preseason opener at Memphis, 122-118",
-   "summary": "Orlando won its first preseason game under Sean Sweeney, 122-118 at FedExForum. Anthony Black and Jalen Suggs were ruled out, and Jase Richardson started in Black's place. The Magic visit Cleveland on Sunday.",
-   "bullets": [
-    {
-     "tag": "Game",
-     "text": "Magic 122, Grizzlies 118 in the preseason opener, Sweeney's first game as head coach."
-    },
-    {
-     "tag": "Game",
-     "text": "Jamal Cain scored 15 on 6-of-9 shooting with 3 threes. Franz Wagner had 6 points, 7 assists and 2 steals in 14 minutes. Alex Morales grabbed 10 rebounds in 24 minutes."
-    },
-    {
-     "tag": "Health",
-     "text": "Black (ankle) and Suggs were ruled out. The reason for Suggs's absence was not confirmed (he was under the weather Oct 4). Penda's status for the game was not confirmed."
-    },
-    {
-     "tag": "Lineup",
-     "text": "Richardson started for Black and played 23 minutes (3 pts, 3 reb, 3 ast). Orlando opened with Spain pick-and-rolls featuring Wagner and Banchero."
-    },
-    {
-     "tag": "Contract",
-     "text": "Black extension deadline is Oct 19; no deal reported."
-    },
-    {
-     "tag": "Next game",
-     "text": "Sunday Oct 11 at Cleveland, 6:30 PM ET, ESPN. No line posted."
-    }
-   ],
-   "recap": {
-    "title": "Magic 122, Grizzlies 118",
-    "text": "Orlando won the preseason opener at Memphis without Black and Suggs. The offense looked clean early, with Spain pick-and-roll actions leading to baskets for Wendell Carter Jr.",
-    "leaders": "Cain 15 pts; Morales 10 reb; Wagner 6 pts, 7 ast"
-   },
    "preview": null,
    "watch": "At Cleveland Sunday, Oct 11 (6:30 PM, ESPN), then home vs Cleveland Tuesday."
   }
