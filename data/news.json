@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "id": "2026-12-08-banchero-doing-more-and-more-but-no-retu",
+   "d": "2026-12-08",
+   "cat": "Injury",
+   "headline": "Banchero doing 'more and more' but no return timeline",
+   "summary": "Sweeney said Banchero is working \"more on his own\" than with the team and the Magic are \"seeing him do more and more,\" with the focus on his health and conditioning. He has missed 19 straight games with a right high ankle sprain and will return \"whenever he's ready.\"",
+   "source": "Orlando Sentinel",
+   "url": "https://sports.yahoo.com/nba/articles/magic-paolo-banchero-doing-more-223500114.html",
+   "flag": null,
+   "addedAt": "2026-12-09T11:12:50Z"
+  },
+  {
+   "id": "2026-12-08-fever-hire-magic-s-becky-bonner-as-gener",
+   "d": "2026-12-08",
+   "cat": "Front Office",
+   "headline": "Fever hire Magic's Becky Bonner as general manager",
+   "summary": "Becky Bonner, Orlando's director of pro personnel since 2024 and a member of Jeff Weltman's basketball operations staff since 2017, was named general manager of the WNBA's Indiana Fever. She is expected to start Wednesday.",
+   "source": "Orlando Sentinel",
+   "url": "https://sports.yahoo.com/wnba/articles/wnba-indiana-fever-hire-magic-225200007.html",
+   "flag": null,
+   "addedAt": "2026-12-09T11:12:50Z"
+  },
+  {
+   "id": "2026-12-08-celtics-beat-hawks-in-cup-semifinal-atla",
+   "d": "2026-12-08",
+   "cat": "Game",
+   "headline": "Celtics beat Hawks in Cup semifinal; Atlanta falls to 14-9",
+   "summary": "Jayson Tatum scored 33 as Boston won 111-97 at Atlanta to reach Friday's NBA Cup final in Indianapolis (8 PM, Prime). The game counts in the standings: Boston moves to 16-8 and Atlanta falls to 14-9, two games ahead of Orlando.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/celtics-beat-hawks-111-97-023911526.html",
+   "flag": null,
+   "addedAt": "2026-12-09T11:12:50Z"
+  },
+  {
+   "id": "2026-12-08-spurs-beat-grizzlies-to-set-cup-final-wi",
+   "d": "2026-12-08",
+   "cat": "Game",
+   "headline": "Spurs beat Grizzlies to set Cup final with Celtics",
+   "summary": "Victor Wembanyama had 35 points and 14 rebounds as San Antonio won 109-91 at Memphis. The Spurs face Boston in the NBA Cup final Friday.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/san-antonio-memphis-final-score-053537089.html",
+   "flag": null,
+   "addedAt": "2026-12-09T11:12:50Z"
+  },
+  {
+   "id": "2026-12-08-bulls-powell-nearing-return-ahead-of-orl",
+   "d": "2026-12-08",
+   "cat": "Injury",
+   "headline": "Bulls' Powell nearing return ahead of Orlando trip",
+   "summary": "Norman Powell (right hamstring strain) practiced over the weekend and was scheduled to travel for Thursday's game in Orlando; coach Tiago Splitter expects him back this week. Josh Giddey is day-to-day with hamstring tightness and Caleb Wilson remains out with a broken right hand.",
+   "source": "On Tap Sports Net",
+   "url": "https://ontapsportsnet.com/nba/chicago-bulls/bulls-notebook-december-8-2026/",
+   "flag": null,
+   "addedAt": "2026-12-09T11:12:50Z"
+  },
+  {
    "id": "2026-12-07-wagner-named-east-player-of-the-week",
    "d": "2026-12-07",
    "cat": "Player",
