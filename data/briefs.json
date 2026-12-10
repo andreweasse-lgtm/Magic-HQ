@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "d": "2026-12-09",
+   "createdAt": "2026-12-09T11:12:50Z",
+   "headline": "Banchero doing more on court, still no timeline; Bulls visit Thursday",
+   "summary": "Sweeney said Tuesday that Paolo Banchero is doing \"more and more\" in his ankle rehab, mostly on his own, but there is still no timeline for his return. Orlando (11-10) practices again today before Thursday's home game against Chicago, which expects Norman Powell back from a hamstring strain this week. Boston beat Atlanta in the NBA Cup semifinals, leaving the Hawks two games ahead of the sixth-place Magic. Magic director of pro personnel Becky Bonner left to become the Indiana Fever's general manager.",
+   "bullets": [
+    {
+     "tag": "Health",
+     "text": "Banchero (right high ankle sprain, 19 straight games missed) is \"doing a little bit of both, but more on his own,\" Sweeney said Tuesday. \"(We're) seeing him do more and more, and doing a great job.\" The focus is \"his health and then his conditioning,\" and he will return \"whenever he's ready\"; no timeline (Orlando Sentinel). No new updates on Isaac, Penda or Nelson, who all remain out."
+    },
+    {
+     "tag": "Front office",
+     "text": "Becky Bonner, the Magic's director of pro personnel, was hired as general manager of the WNBA's Indiana Fever and is expected to start today. She joined Orlando's basketball operations staff in 2017 as director of player development and moved to pro personnel in 2024 (Orlando Sentinel)."
+    },
+    {
+     "tag": "Standings",
+     "text": "Boston beat Atlanta 111-97 in Tuesday's NBA Cup semifinal (Tatum 33 pts, 10 reb), which counts in the standings: the Celtics are second at 16-8 and the Hawks fall to 14-9, two games ahead of Orlando for fifth. Miami and Detroit (14-8) are 2.5 ahead; New York (12-11) is percentage points behind the Magic (ESPN)."
+    },
+    {
+     "tag": "Next game",
+     "text": "Chicago's Norman Powell (right hamstring strain, seven straight games missed) practiced over the weekend and was scheduled to travel to Orlando; coach Tiago Splitter expects him back this week. Josh Giddey is day-to-day (hamstring) and Caleb Wilson (broken right hand) is out. Splitter called his team \"soft\" after Monday's 118-91 home loss to Brooklyn (On Tap Sports Net). No line posted yet."
+    },
+    {
+     "tag": "Community",
+     "text": "NBA Cup final Friday: Boston vs San Antonio, 8:00 PM on Prime at Hinkle Fieldhouse in Indianapolis. The Spurs beat Memphis 109-91 Tuesday behind 35 points and 14 rebounds from Victor Wembanyama. The final does not count in the standings (ESPN, Yahoo Sports)."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Thursday vs Bulls, 7:00 PM, TV27",
+    "text": "Orlando (11-10, 1-6 at home) opens a stretch of seven home games in 10 against Chicago (8-14, 4-6 on the road), which has lost two straight. The Bulls allow 121.1 points a game, most in the East (AP). Norman Powell (hamstring) is expected back this week and Josh Giddey is day-to-day; Caleb Wilson is out. Banchero, Isaac, Penda and Nelson remain out for Orlando. First of four meetings.",
+    "line": "Not posted yet"
+   },
+   "watch": "Practice today. Thursday, Dec 10: Bulls at Magic, 7:00 PM (TV27, DAZN). Then at Philadelphia Saturday (7:30 PM) and home vs the 76ers Monday (Peacock). NBA Cup final Friday: Boston vs San Antonio, 8:00 PM, Prime."
+  },
+  {
    "d": "2026-12-08",
    "createdAt": "2026-12-08T11:13:32Z",
    "headline": "Wagner named East Player of the Week; Bulls up next Thursday",
@@ -2204,37 +2239,6 @@
     "line": "No line posted"
    },
    "watch": "Home vs Cleveland Tuesday (7:00 PM, Peacock), then Miami Friday."
-  },
-  {
-   "d": "2026-10-10",
-   "createdAt": "2026-10-10T10:08:58Z",
-   "headline": "Quiet Saturday: Magic head to Cleveland Sunday",
-   "summary": "No new Magic stories were confirmed today. Orlando beat Memphis 122-118 in the preseason opener and plays at Cleveland on Sunday. No source found changed the status of Anthony Black or Jalen Suggs.",
-   "bullets": [
-    {
-     "tag": "Game",
-     "text": "Last result: Magic 122, Grizzlies 118 on Oct 7."
-    },
-    {
-     "tag": "Health",
-     "text": "No new injury updates confirmed for Black (ankle) or Suggs."
-    },
-    {
-     "tag": "Contract",
-     "text": "Black extension deadline is Oct 19; no deal reported."
-    },
-    {
-     "tag": "Next game",
-     "text": "Sunday Oct 11 at Cleveland, 6:30 PM ET, ESPN. No line posted."
-    }
-   ],
-   "recap": null,
-   "preview": {
-    "title": "Sunday at Cavaliers, 6:30 PM, ESPN",
-    "text": "Second preseason game for Orlando. Home vs Cleveland follows Tuesday.",
-    "line": "No line posted"
-   },
-   "watch": "At Cleveland Sunday, Oct 11 (6:30 PM, ESPN), then home vs Cleveland Tuesday (7:00 PM, Peacock)."
   }
  ]
 }
