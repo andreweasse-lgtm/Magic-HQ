@@ -2,7 +2,7 @@
  "meta": {
   "away": "10-4",
   "coach": "Sean Sweeney",
-  "home": "1-6",
+  "home": "1-7",
   "keyDates": [
    {
     "d": "2026-12-16",
@@ -35,15 +35,15 @@
     "label": "Regular season ends"
    }
   ],
-  "l10": "7-3",
+  "l10": "6-4",
   "lastGame": {
-   "d": "2026-12-06",
-   "opp": "CLE",
-   "ha": "A",
-   "us": 118,
-   "them": 105,
-   "wl": "W",
-   "label": "at Cavaliers"
+   "d": "2026-12-10",
+   "opp": "CHI",
+   "ha": "H",
+   "us": 101,
+   "them": 106,
+   "wl": "L",
+   "label": "vs Bulls"
   },
   "lastSeason": {
    "l": 37,
@@ -51,57 +51,57 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 11-10 after four straight road wins, sixth in the East by percentage points over New York and two games behind fifth-place Atlanta. Tonight vs Chicago, 7:00 PM, TV27.",
+  "phaseDetail": "Magic 11-11 after a 106-101 home loss to Chicago ended a four-game win streak; 1-7 at Kia Center. Next: at Philadelphia Saturday, 7:30 PM, TV27.",
   "record": {
    "w": 11,
-   "l": 10
+   "l": 11
   },
   "season": "2026-27",
   "standing": {
    "conf": 6,
    "div": 3
   },
-  "streak": "W4",
-  "updatedAt": "2026-12-10T18:58:42Z"
+  "streak": "L1",
+  "updatedAt": "2026-12-11T04:35:00Z"
  },
  "brief": {
-  "d": "2026-12-10",
-  "createdAt": "2026-12-10T11:14:09Z",
-  "headline": "Game day: Magic bring four-game streak home against Bulls",
-  "summary": "Orlando (11-10) hosts Chicago (8-14) at 7:00 PM, the first of seven home games in 10, looking for its second win at Kia Center this season. The Magic are 1-6 at home and 10-4 on the road. Bulls leading scorer Norman Powell is off the injury report after missing seven games, and Josh Giddey is probable. Banchero, Isaac, Penda and Nelson are out for Orlando.",
+  "d": "2026-12-11",
+  "createdAt": "2026-12-11T04:35:00Z",
+  "headline": "Magic fall 106-101 to Bulls, drop to 1-7 at home",
+  "summary": "Orlando (11-11) saw its four-game win streak end at Kia Center, losing to Chicago 106-101 after 18 turnovers and a late inbound giveaway. Kevin Porter Jr. led the way with 24 points off the bench. The Magic now head to Philadelphia on Saturday. Banchero, Isaac, Penda and Nelson were out.",
   "bullets": [
    {
-    "tag": "Next game",
-    "text": "Chicago's Norman Powell (right hamstring strain, 20.8 ppg) is off the injury report after a full practice Wednesday; he has not played since Nov. 20. Josh Giddey is probable (right hamstring soreness) and Caleb Wilson (broken right hand) is out (On Tap Sports Net, NBA injury report). The Bulls have lost two straight and allow 121.1 points a game, most in the East (AP)."
-   },
-   {
-    "tag": "Health",
-    "text": "Orlando lists Banchero (right high ankle sprain), Isaac (left knee), Penda (partially torn right hamstring) and Nelson (left ankle) out. It will be Banchero's 20th straight missed game; there was no new timeline after Tuesday's update (Orlando Sentinel)."
-   },
-   {
-    "tag": "Lineup",
-    "text": "Projected starters: Suggs, Bane, Wagner, Carter Jr. and Bitadze, the two-big group that has started the last four games (Roundtable Sports projection)."
+    "tag": "Game",
+    "text": "Chicago led 104-101 with 12.5 seconds left after Tre Jones made one of two free throws; Orlando turned the ball over on the inbound and Buddy Hield sealed it at the line. The game had 17 lead changes (Orlando Sentinel)."
    },
    {
     "tag": "Game",
-    "text": "Bane is shooting 42.1% from three, second among qualified players behind Jamal Murray, and his 82 threes trail only Luka Doncic. Sweeney called his play over the last month \"All-Star caliber\" (Orlando Sentinel). Orlando's offensive rating is 106.1 at home, last in the league, and 114.3 on the road (Roundtable Sports)."
+    "text": "Orlando committed 18 turnovers that led to 19 Bulls points. Wagner had 21 points and 7 assists but 7 turnovers and went 0-for-6 from three. Sweeney pointed to turnovers and fouling as the difference (Orlando Sentinel)."
    },
    {
-    "tag": "Odds",
-    "text": "BookMaker: ORL -8, total 221.5, moneyline ORL -334, CHI +270. FanDuel Research listed ORL -8.5 and -330 on Wednesday."
+    "tag": "Lineup",
+    "text": "Porter Jr. scored 24 points on 8-of-14 shooting in 22 minutes, Carter Jr. had 18 points and 11 rebounds and Bane added 19 (Orlando Sentinel)."
    },
    {
     "tag": "Standings",
-    "text": "No games Wednesday. Orlando stays sixth, percentage points ahead of New York (12-11), which plays at Charlotte tonight, and two games behind fifth-place Atlanta. Also tonight: Detroit at Philadelphia, Cleveland at Miami."
+    "text": "Orlando is 11-11 (10-4 away, 1-7 home). Chicago improved to 9-14, with Norman Powell back for 14 points and Josh Giddey adding 18 points and 8 rebounds."
+   },
+   {
+    "tag": "Health",
+    "text": "No new injury news found. Banchero (right high ankle sprain), Isaac, Penda and Nelson remain out; the next injury report comes Friday."
+   },
+   {
+    "tag": "Next game",
+    "text": "At Philadelphia Saturday, 7:30 PM, TV27, then home vs the 76ers Monday at 7:00 PM (Peacock)."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Thursday vs Bulls, 7:00 PM, TV27",
-   "text": "Orlando (11-10, 1-6 at home) puts a four-game win streak on the line against Chicago (8-14, 4-6 on the road), which lost 118-91 at home to Brooklyn on Monday. Norman Powell returns from a hamstring strain for the Bulls and Josh Giddey is probable; Caleb Wilson is out. Banchero, Isaac, Penda and Nelson are out for Orlando. First of four meetings; the teams split 2-2 last season.",
-   "line": "ORL -8, total 221.5, ORL -334 (BookMaker)"
+  "recap": {
+   "title": "Bulls 106, Magic 101",
+   "text": "Orlando led 91-89 early in the fourth after a Porter Jr. steal and score, but Chicago made 21 of 25 free throws and capitalized on 18 Magic turnovers. The loss snapped a four-game win streak.",
+   "leaders": "Porter Jr. 24 pts; Wagner 21 pts, 7 ast; Bane 19 pts; Carter Jr. 18 pts, 11 reb"
   },
-  "watch": "Tonight: Bulls at Magic, 7:00 PM (TV27, DAZN). Then at Philadelphia Saturday, 7:30 PM (TV27), and home vs the 76ers Monday (Peacock). NBA Cup final Friday: Boston vs San Antonio, 8:00 PM, Prime."
+  "preview": null,
+  "watch": "Saturday at Philadelphia, 7:30 PM on TV27; watch for Friday injury report updates on Banchero."
  },
  "schedule": {
   "cup": {
@@ -575,7 +575,13 @@
     "tv": "TV27, DAZN",
     "tag": "",
     "note": "Added by the NBA Nov 27 after Orlando missed the Cup knockout round. Chicago (8-14, 4-6 on the road) lost 118-91 at home to Brooklyn Dec 7, its second straight loss. Norman Powell (right hamstring strain, seven straight games missed) is off the injury report; Josh Giddey is probable (right hamstring soreness); Caleb Wilson (broken right hand) is out (On Tap Sports Net). BookMaker: ORL -8, total 221.5. Orlando is 1-6 at home. First of seven home games in Orlando's next 10 and first of four meetings.",
-    "res": null
+    "res": {
+     "us": 101,
+     "them": 106,
+     "wl": "L",
+     "ot": "",
+     "note": "Porter Jr. 24 pts off the bench; Wagner 21 pts, 7 ast, 7 TO, 0-for-6 from three; Carter Jr. 18 pts, 11 reb; Bane 19; 18 turnovers led to 19 Bulls points; Giddey 18 pts, 8 reb for CHI; 17 lead changes; Tre Jones free throw made it 104-101 with 12.5 sec left, then Orlando turned it over on the inbound"
+    }
    },
    {
     "d": "2026-12-12",
@@ -1450,12 +1456,12 @@
     {
      "abbr": "ORL",
      "w": 11,
-     "l": 10,
+     "l": 11,
      "gb": 5.5,
-     "home": "1-6",
+     "home": "1-7",
      "away": "10-4",
-     "l10": "7-3",
-     "strk": "W4"
+     "l10": "6-4",
+     "strk": "L1"
     },
     {
      "abbr": "NYK",
@@ -1499,13 +1505,13 @@
     },
     {
      "abbr": "CHI",
-     "w": 8,
+     "w": 9,
      "l": 14,
      "gb": 9.0,
      "home": "4-8",
-     "away": "4-6",
+     "away": "5-6",
      "l10": "5-5",
-     "strk": "L2"
+     "strk": "W1"
     },
     {
      "abbr": "WAS",

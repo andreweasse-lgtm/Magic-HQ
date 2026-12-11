@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "d": "2026-12-10",
+   "createdAt": "2026-12-10T11:14:09Z",
+   "headline": "Game day: Magic bring four-game streak home against Bulls",
+   "summary": "Orlando (11-10) hosts Chicago (8-14) at 7:00 PM, the first of seven home games in 10, looking for its second win at Kia Center this season. The Magic are 1-6 at home and 10-4 on the road. Bulls leading scorer Norman Powell is off the injury report after missing seven games, and Josh Giddey is probable. Banchero, Isaac, Penda and Nelson are out for Orlando.",
+   "bullets": [
+    {
+     "tag": "Next game",
+     "text": "Chicago's Norman Powell (right hamstring strain, 20.8 ppg) is off the injury report after a full practice Wednesday; he has not played since Nov. 20. Josh Giddey is probable (right hamstring soreness) and Caleb Wilson (broken right hand) is out (On Tap Sports Net, NBA injury report). The Bulls have lost two straight and allow 121.1 points a game, most in the East (AP)."
+    },
+    {
+     "tag": "Health",
+     "text": "Orlando lists Banchero (right high ankle sprain), Isaac (left knee), Penda (partially torn right hamstring) and Nelson (left ankle) out. It will be Banchero's 20th straight missed game; there was no new timeline after Tuesday's update (Orlando Sentinel)."
+    },
+    {
+     "tag": "Lineup",
+     "text": "Projected starters: Suggs, Bane, Wagner, Carter Jr. and Bitadze, the two-big group that has started the last four games (Roundtable Sports projection)."
+    },
+    {
+     "tag": "Game",
+     "text": "Bane is shooting 42.1% from three, second among qualified players behind Jamal Murray, and his 82 threes trail only Luka Doncic. Sweeney called his play over the last month \"All-Star caliber\" (Orlando Sentinel). Orlando's offensive rating is 106.1 at home, last in the league, and 114.3 on the road (Roundtable Sports)."
+    },
+    {
+     "tag": "Odds",
+     "text": "BookMaker: ORL -8, total 221.5, moneyline ORL -334, CHI +270. FanDuel Research listed ORL -8.5 and -330 on Wednesday."
+    },
+    {
+     "tag": "Standings",
+     "text": "No games Wednesday. Orlando stays sixth, percentage points ahead of New York (12-11), which plays at Charlotte tonight, and two games behind fifth-place Atlanta. Also tonight: Detroit at Philadelphia, Cleveland at Miami."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Thursday vs Bulls, 7:00 PM, TV27",
+    "text": "Orlando (11-10, 1-6 at home) puts a four-game win streak on the line against Chicago (8-14, 4-6 on the road), which lost 118-91 at home to Brooklyn on Monday. Norman Powell returns from a hamstring strain for the Bulls and Josh Giddey is probable; Caleb Wilson is out. Banchero, Isaac, Penda and Nelson are out for Orlando. First of four meetings; the teams split 2-2 last season.",
+    "line": "ORL -8, total 221.5, ORL -334 (BookMaker)"
+   },
+   "watch": "Tonight: Bulls at Magic, 7:00 PM (TV27, DAZN). Then at Philadelphia Saturday, 7:30 PM (TV27), and home vs the 76ers Monday (Peacock). NBA Cup final Friday: Boston vs San Antonio, 8:00 PM, Prime."
+  },
+  {
    "d": "2026-12-09",
    "createdAt": "2026-12-09T11:12:50Z",
    "headline": "Banchero doing more on court, still no timeline; Bulls visit Thursday",
