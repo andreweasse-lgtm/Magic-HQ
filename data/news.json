@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-10-nelson-has-second-left-ankle-surgery-no",
+   "d": "2026-12-10",
+   "cat": "Injury",
+   "headline": "Nelson has second left ankle surgery, no return timeline",
+   "summary": "Two-way rookie Izaiyah Nelson recently had a second procedure on the left ankle he fractured at Summer League in July, Jason Beede reported after seeing him on a scooter before the Bulls game. No return timeline was given.",
+   "source": "Hoops Rumors (via Orlando Sentinel)",
+   "url": "https://www.hoopsrumors.com/2026/12/magics-izaiyah-nelson-had-second-left-ankle-surgery.html",
+   "flag": null,
+   "addedAt": "2026-12-11T11:15:00Z"
+  },
+  {
+   "id": "2026-12-10-amick-black-still-seen-as-a-possible-tra",
+   "d": "2026-12-10",
+   "cat": "Trade/Rumor",
+   "headline": "Amick: Black still seen as a possible trade candidate",
+   "summary": "Sam Amick of The Athletic reports league sources still point to Anthony Black as a possible trade candidate, while the Magic insist he will likely stay through the deadline. Black is headed for restricted free agency and Orlando is already deep into tax and apron territory.",
+   "source": "Hoops Rumors (via The Athletic)",
+   "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-pacers-divincenzo-black-clippers.html",
+   "flag": "rumor",
+   "addedAt": "2026-12-11T11:15:00Z"
+  },
+  {
+   "id": "2026-12-10-bitadze-starts-wearing-a-preventative-fa",
+   "d": "2026-12-10",
+   "cat": "Player",
+   "headline": "Bitadze starts wearing a preventative face mask",
+   "summary": "Goga Bitadze wore a black face mask for the first time at Thursday's shootaround, mainly as a precaution, and was listed available. Carter Jr. called it the \"Dark Knight\" look.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-notebook-carter-jr-vucevic-202100850.html",
+   "flag": null,
+   "addedAt": "2026-12-11T11:15:00Z"
+  },
+  {
+   "id": "2026-12-10-76ers-lose-to-shorthanded-pistons-before",
+   "d": "2026-12-10",
+   "cat": "Game",
+   "headline": "76ers lose to shorthanded Pistons before hosting Magic",
+   "summary": "Philadelphia fell 110-93 at home to a Detroit team missing Cade Cunningham and Jalen Duren, its first losing streak of the season. Jaylen Brown and Dean Wade sat out; Nick Nurse said Brown is \"not quite ready yet.\"",
+   "source": "NBC Sports Philadelphia",
+   "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-vs-pistons-analysis-joel-embiid-lebron-james-tyrese-maxey/4511087/",
+   "flag": null,
+   "addedAt": "2026-12-11T11:15:00Z"
+  },
+  {
    "id": "2026-12-10-bulls-beat-magic-106-101-orlando-1-7-home",
    "d": "2026-12-10",
    "cat": "Game",
@@ -2639,17 +2683,6 @@
    "flag": null,
    "addedAt": "2026-09-23T00:47:00Z",
    "id": "2026-09-13-camp-s-three-big-stories-shooting-da-sil"
-  },
-  {
-   "d": "2026-09-11",
-   "cat": "Player",
-   "headline": "Banchero: last season was the most difficult of his career",
-   "summary": "On the Internal Reps podcast he called it a frustrating year for him and the organization, and said it propelled him toward the player he will be.",
-   "source": "Orlando Magic Daily",
-   "url": "https://orlandomagicdaily.com/paolo-banchero-thinks-has-answer-orlando-magics-rough-season",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-11-banchero-last-season-was-the-most-diffic"
   }
  ]
 }
