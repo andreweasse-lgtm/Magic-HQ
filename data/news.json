@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "id": "2026-12-11-morales-questionable-at-philadelphia-wit",
+   "d": "2026-12-11",
+   "cat": "Injury",
+   "headline": "Morales questionable at Philadelphia with sprained thumb",
+   "summary": "Two-way guard Alex Morales is questionable for Saturday at Philadelphia with a sprained left thumb on his non-shooting hand. Banchero, Isaac, Penda and Nelson remain out.",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/alex-morales-injury-questionable-for-saturday-543176",
+   "flag": null,
+   "addedAt": "2026-12-12T11:14:32Z"
+  },
+  {
+   "id": "2026-12-11-76ers-rule-out-jaylen-brown-again-before",
+   "d": "2026-12-11",
+   "cat": "Game",
+   "headline": "76ers rule out Jaylen Brown again before Magic game",
+   "summary": "Philadelphia ruled out Jaylen Brown (hamstring) for Saturday against Orlando, his seventh straight missed game, per Kyle Neubeck of AllPHLY. He has been ramping up at practice and could return Monday in Orlando.",
+   "source": "CBS Sports (RotoWire)",
+   "url": "https://www.cbssports.com/fantasy/basketball/news/76ers-jaylen-brown-ruled-out-for-saturday-543174/",
+   "flag": null,
+   "addedAt": "2026-12-12T11:14:32Z"
+  },
+  {
+   "id": "2026-12-11-turnovers-keep-costing-magic-in-home-los",
+   "d": "2026-12-11",
+   "cat": "Game",
+   "headline": "Turnovers keep costing Magic in home losses",
+   "summary": "Wagner had three turnovers in the final 90 seconds of Thursday's loss to Chicago. Orlando's 16.6% turnover rate ranks 24th and the Magic are 2-7 when they commit 18 or more; Bane called the offense \"a little stagnant.\"",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/mistakes-pile-magic-latest-home-212100385.html",
+   "flag": null,
+   "addedAt": "2026-12-12T11:14:32Z"
+  },
+  {
+   "id": "2026-12-11-magic-first-team-with-10-road-wins-befor",
+   "d": "2026-12-11",
+   "cat": "Game",
+   "headline": "Magic first team with 10 road wins before 2nd home win",
+   "summary": "At 10-4 on the road and 1-7 at home, Orlando is the first team in NBA history to win 10 road games before its second home win, per Brandon Kravitz.",
+   "source": "Heavy (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/orlando-magic-bizarre-nba-history-183542887.html",
+   "flag": null,
+   "addedAt": "2026-12-12T11:14:32Z"
+  },
+  {
+   "id": "2026-12-11-celtics-beat-spurs-94-84-to-win-nba-cup",
+   "d": "2026-12-11",
+   "cat": "Game",
+   "headline": "Celtics beat Spurs 94-84 to win NBA Cup",
+   "summary": "Boston beat San Antonio 94-84 in the NBA Cup final at Hinkle Fieldhouse in Indianapolis. Paul George led Boston with 22; Victor Wembanyama had 30 for San Antonio. The final does not count in the standings.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/celtics-down-spurs-win-nba-035259253.html",
+   "flag": null,
+   "addedAt": "2026-12-12T11:14:32Z"
+  },
+  {
    "id": "2026-12-10-nelson-has-second-left-ankle-surgery-no",
    "d": "2026-12-10",
    "cat": "Injury",

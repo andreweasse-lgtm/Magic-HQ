@@ -1,6 +1,49 @@
 {
  "items": [
   {
+   "d": "2026-12-11",
+   "createdAt": "2026-12-11T11:15:00Z",
+   "headline": "Nelson has second ankle surgery; Magic visit 76ers Saturday",
+   "summary": "Two-way rookie Izaiyah Nelson had a second procedure on his fractured left ankle and has no return timeline, per the Orlando Sentinel. Orlando (11-11) slipped to seventh in the East after Thursday's 106-101 home loss to Chicago. Next is a home-and-home with first-place Philadelphia, starting Saturday in Philadelphia, and the 76ers have lost two straight.",
+   "bullets": [
+    {
+     "tag": "Health",
+     "text": "Izaiyah Nelson had a second left ankle surgery, Jason Beede reported after spotting him on a scooter before the Bulls game. No return timeline; Sweeney said he is \"still going through the injury return-to-play protocol\" (Hoops Rumors, Orlando Sentinel)."
+    },
+    {
+     "tag": "Game",
+     "text": "Final from Thursday: Bulls 106, Magic 101. Carter Jr. finished with 18 points and 13 rebounds (NBA.com). Magic On SI noted Jalen Suggs had 3 points in 21 minutes while Porter Jr. scored 24 off the bench."
+    },
+    {
+     "tag": "Rumor",
+     "text": "Sam Amick (The Athletic) says league sources still see Anthony Black as a possible trade candidate, though the Magic insist he will likely stay through the Feb 11 deadline. Orlando is already deep in tax and apron territory before any raise for Black (Hoops Rumors)."
+    },
+    {
+     "tag": "Lineup",
+     "text": "Goga Bitadze started wearing a black face mask at Thursday's shootaround, mainly as a precaution because he takes frequent hits to the face. He was listed available (Orlando Sentinel)."
+    },
+    {
+     "tag": "Standings",
+     "text": "The Knicks beat Charlotte 114-103 to snap a five-game skid and moved past Orlando into sixth at 13-11. Toronto (10-13) is eighth, 1.5 games behind the Magic."
+    },
+    {
+     "tag": "Next game",
+     "text": "At Philadelphia Saturday, 7:30 PM, TV27 and DAZN. The 76ers (18-7) lost 110-93 at home to a shorthanded Detroit Thursday; Jaylen Brown (hamstring) sat again and Nick Nurse said he is \"not quite ready yet\" (NBC Sports Philadelphia). The teams meet again Monday in Orlando, 7:00 PM, Peacock."
+    }
+   ],
+   "recap": {
+    "title": "Bulls 106, Magic 101",
+    "text": "Orlando led 91-89 early in the fourth, but Chicago made 21 of 25 free throws and scored 19 points off 18 Magic turnovers. Down three with 12.5 seconds left, da Silva stepped on the sideline receiving the inbound pass. The loss ended a four-game win streak.",
+    "leaders": "Porter Jr. 24 pts; Wagner 21 pts, 7 ast; Bane 19 pts; Carter Jr. 18 pts, 13 reb"
+   },
+   "preview": {
+    "title": "Saturday at 76ers, 7:30 PM, TV27",
+    "text": "Philadelphia (18-7, 10-4 at home) is on its first losing streak of the season after losses to Atlanta and Detroit. Brown and Dean Wade sat out Thursday. Philadelphia won the first meeting 121-116 in Orlando on Nov 18. Banchero, Isaac, Penda and Nelson were all out Thursday for Orlando; the next injury report comes Friday.",
+    "line": "No sportsbook line posted as of Friday morning"
+   },
+   "watch": "Friday's injury report for Saturday at Philadelphia: Banchero has missed 20 straight games, and Jaylen Brown is still out for the 76ers. The NBA Cup final, Boston vs San Antonio, is tonight at 8:00 PM on Prime."
+  },
+  {
    "d": "2026-12-10",
    "createdAt": "2026-12-10T11:14:09Z",
    "headline": "Game day: Magic bring four-game streak home against Bulls",
@@ -2208,41 +2251,6 @@
     "line": "No line posted"
    },
    "watch": "Miami Friday (7:00 PM), then the Black extension deadline Monday, Oct 19."
-  },
-  {
-   "d": "2026-10-12",
-   "createdAt": "2026-10-12T11:15:09Z",
-   "headline": "Report: no Anthony Black extension expected by Oct 19",
-   "summary": "Marc Stein and Jake Fischer report the Magic and Anthony Black are not expected to agree on a rookie-scale extension before the Oct 19 deadline, which would make him a restricted free agent next summer. Orlando is off Monday after Sunday's 119-105 preseason loss at Cleveland and hosts the Cavaliers on Tuesday.",
-   "bullets": [
-    {
-     "tag": "Contract",
-     "text": "Stein and Fischer: the sides have not held serious extension talks this offseason or in camp, and a deal by Oct 19 is not expected. Without one, Black is a restricted free agent in 2027."
-    },
-    {
-     "tag": "Health",
-     "text": "Noah Penda returned from his right hamstring strain at Cleveland (8 pts, 5 reb, 5 ast in 22 min). Black (right ankle) practiced fully Friday but sat again; Suggs (illness), Isaac (personal reasons) and Nelson (left ankle rehab) were also out, and Bane rested."
-    },
-    {
-     "tag": "Lineup",
-     "text": "Jase Richardson started for Suggs and Tristan da Silva for Bane. Banchero and Wagner played only the first half for the second straight game."
-    },
-    {
-     "tag": "Odds",
-     "text": "FanDuel has the Magic win total at 43.5 (Over -115 / Under -110) and make playoffs at -165. Opener vs Atlanta: Magic -2.5, total 233.5."
-    },
-    {
-     "tag": "Next game",
-     "text": "Tuesday vs Cleveland, 7:00 PM ET, Peacock. Miami visits Friday to close the preseason."
-    }
-   ],
-   "recap": null,
-   "preview": {
-    "title": "Tuesday vs Cavaliers, 7:00 PM, Peacock",
-    "text": "Third preseason game and the first at Kia Center. Cleveland won Sunday's meeting 119-105. Watch whether Black and Suggs make their preseason debuts and Bane returns from rest.",
-    "line": "No line posted"
-   },
-   "watch": "Home vs Cleveland Tuesday (7:00 PM, Peacock), Miami Friday (7:00 PM), then the Black extension deadline Monday, Oct 19."
   }
  ]
 }
