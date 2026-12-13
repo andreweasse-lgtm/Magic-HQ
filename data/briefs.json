@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "d": "2026-12-12",
+   "createdAt": "2026-12-12T11:14:32Z",
+   "headline": "Magic visit 76ers tonight; Banchero out a 21st straight game",
+   "summary": "Orlando (11-11) opens a home-and-home with first-place Philadelphia tonight at 7:30 PM on TV27, carrying a four-game road win streak. Banchero, Isaac, Penda and Nelson are out again, and two-way guard Alex Morales is questionable with a sprained left thumb. The 76ers (18-7) have lost two straight and will be without Jaylen Brown for a seventh straight game.",
+   "bullets": [
+    {
+     "tag": "Health",
+     "text": "Injury report for tonight: Banchero (right high ankle sprain), Isaac (left knee), Penda (right hamstring) and Nelson (left ankle) are out. Alex Morales is questionable with a sprained left thumb (Orlando Sentinel, RotoWire)."
+    },
+    {
+     "tag": "Next game",
+     "text": "Philadelphia ruled out Jaylen Brown (hamstring) again, per Kyle Neubeck of AllPHLY. Nick Nurse said Friday he keeps hoping Brown \"gets cleared soon.\" Dean Wade (hamstring) is day-to-day."
+    },
+    {
+     "tag": "Odds",
+     "text": "Heritage Sports: PHI -3.5, total 216.5, moneyline PHI -152, ORL +128 (via TheRx, Friday). Most books had the total at 215.5 Saturday morning."
+    },
+    {
+     "tag": "Game",
+     "text": "Jason Beede on Thursday's loss to Chicago: Wagner had three turnovers in the final 90 seconds, Orlando ranks 24th in turnover rate (16.6%), and the Magic are 2-7 when they commit 18 or more (Orlando Sentinel)."
+    },
+    {
+     "tag": "Standings",
+     "text": "Orlando is seventh in the East, one game behind the sixth-place Knicks and 1.5 ahead of eighth-place Toronto. Per Brandon Kravitz (via Heavy), the Magic are the first team in NBA history to win 10 road games before their second home win."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Saturday at 76ers, 7:30 PM, TV27",
+    "text": "Philadelphia (18-7, 10-4 at home) has lost two straight, to Atlanta and Detroit, and will be without Jaylen Brown again; Dean Wade is day-to-day. The 76ers won the first meeting 121-116 in Orlando on Nov 18. Orlando is 10-4 on the road and will be without Banchero, Isaac, Penda and Nelson, with Morales questionable. The teams meet again Monday in Orlando.",
+    "line": "PHI -3.5, total 216.5, ML PHI -152 / ORL +128 (Heritage Sports)"
+   },
+   "watch": "Tonight at Philadelphia, 7:30 PM on TV27 and DAZN. The rematch is Monday in Orlando at 7:00 PM on Peacock, where Brown could return for the 76ers."
+  },
+  {
    "d": "2026-12-11",
    "createdAt": "2026-12-11T11:15:00Z",
    "headline": "Nelson has second ankle surgery; Magic visit 76ers Saturday",
@@ -2220,37 +2255,6 @@
     "line": "No line posted"
    },
    "watch": "Friday finale vs Miami, then the Black extension deadline Monday, Oct 19 and the opener Oct 21."
-  },
-  {
-   "d": "2026-10-13",
-   "createdAt": "2026-10-13T11:10:11Z",
-   "headline": "Magic host Cleveland tonight in third preseason game",
-   "summary": "Quiet morning with no new confirmed news since yesterday's report that no Anthony Black extension is expected by Oct 19. Orlando (1-1) hosts the Cavaliers at 7:00 PM ET at Kia Center. Official injury designations for tonight were not yet available.",
-   "bullets": [
-    {
-     "tag": "Next game",
-     "text": "Tonight vs Cleveland, 7:00 PM ET, Peacock. Miami visits Friday to close the preseason."
-    },
-    {
-     "tag": "Health",
-     "text": "No new confirmed updates. Black (right ankle) and Suggs (illness) sat Sunday; check pregame status. Isaac (personal reasons) and Nelson (left ankle rehab) were also out Sunday."
-    },
-    {
-     "tag": "Contract",
-     "text": "Still no extension reported for Anthony Black ahead of the Oct 19 deadline."
-    },
-    {
-     "tag": "Odds",
-     "text": "Opener vs Atlanta: Magic -2.5, total 233.5; FanDuel win total 43.5 (as posted Monday)."
-    }
-   ],
-   "recap": null,
-   "preview": {
-    "title": "Tonight vs Cavaliers, 7:00 PM, Peacock",
-    "text": "Third preseason game and the first at Kia Center. Cleveland won Sunday's meeting 119-105.",
-    "line": "No line posted"
-   },
-   "watch": "Miami Friday (7:00 PM), then the Black extension deadline Monday, Oct 19."
   }
  ]
 }

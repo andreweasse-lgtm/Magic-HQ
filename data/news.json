@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-12-magic-beat-76ers-118-100-never-trail-in",
+   "d": "2026-12-12",
+   "cat": "Game",
+   "headline": "Magic beat 76ers 118-100, never trail in Philadelphia",
+   "summary": "Jalen Suggs scored a season-high 22, Desmond Bane added 20 and Orlando made 16 threes to win wire to wire and move to 12-11. The Magic are 11-4 on the road, tied with Memphis for the most road wins in the league.",
+   "source": "NBA.com",
+   "url": "https://www.nba.com/magic/news/orlando-magic-never-trail-in-dominant-road-win-over-philadelphia-76ers-20261212",
+   "flag": null,
+   "addedAt": "2026-12-13T11:15:32Z"
+  },
+  {
+   "id": "2026-12-12-wagner-sprains-left-ankle-to-be-re-evalu",
+   "d": "2026-12-12",
+   "cat": "Injury",
+   "headline": "Wagner sprains left ankle, to be re-evaluated in Orlando",
+   "summary": "Franz Wagner rolled his left ankle driving to the basket early in the third quarter and did not return after scoring 18 points in 18 minutes. The team said he will be re-evaluated when it returns to Orlando. He had not missed a game this season.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50766283/magic-forward-franz-wagner-exits-vs-76ers-ankle-injury",
+   "flag": null,
+   "addedAt": "2026-12-13T11:15:32Z"
+  },
+  {
+   "id": "2026-12-12-beede-suggs-sets-the-tone-as-magic-win-t",
+   "d": "2026-12-12",
+   "cat": "Game",
+   "headline": "Beede: Suggs sets the tone as Magic win the glass",
+   "summary": "Suggs scored eight of Orlando's first 12 points, and the Magic outrebounded the 76ers 49-38 with a 21-10 edge in second-chance points. Wagner's sprain is to the same ankle he hurt last season, when he missed 48 games.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/beede-breakdown-magic-down-sixers-032800054.html",
+   "flag": null,
+   "addedAt": "2026-12-13T11:15:32Z"
+  },
+  {
+   "id": "2026-12-12-76ers-barlow-hurts-right-knee-before-mon",
+   "d": "2026-12-12",
+   "cat": "Game",
+   "headline": "76ers' Barlow hurts right knee before Monday rematch",
+   "summary": "Philadelphia forward Dominick Barlow suffered a non-contact right knee injury early in the third quarter and did not return. Nick Nurse said he will be evaluated Sunday. Barlow had started the last three games with Jaylen Brown out.",
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/dominick-barlow-knee-to-be-evaluated-sunday",
+   "flag": null,
+   "addedAt": "2026-12-13T11:15:32Z"
+  },
+  {
    "id": "2026-12-11-morales-questionable-at-philadelphia-wit",
    "d": "2026-12-11",
    "cat": "Injury",
@@ -2727,17 +2771,6 @@
    "flag": null,
    "addedAt": "2026-09-23T00:47:00Z",
    "id": "2026-09-16-stuff-named-2026-nba-mascot-of-the-year"
-  },
-  {
-   "d": "2026-09-13",
-   "cat": "Player",
-   "headline": "Camp's three big stories: shooting, da Silva, Black and Suggs",
-   "summary": "Banchero is a 31.7% career 3-point shooter and Franz 32.4%. Improvement has to come from within.",
-   "source": "Magic On SI",
-   "url": "https://www.si.com/nba/magic/onsi/the-three-stories-that-will-define-orlando-magic-s-training-camp-01m2dswc123t",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-13-camp-s-three-big-stories-shooting-da-sil"
   }
  ]
 }
