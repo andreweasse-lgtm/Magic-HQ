@@ -5,6 +5,11 @@
   "home": "1-7",
   "keyDates": [
    {
+    "d": "2026-12-15",
+    "label": "Summer signees become trade-eligible",
+    "detail": "Vucevic, Jevon Carter and Isaac can be traded; Isaac can veto any trade this season (Hoops Rumors)"
+   },
+   {
     "d": "2026-12-16",
     "label": "David Steele Night",
     "detail": "vs Cleveland, 7:00 PM. Tribute to the retired broadcaster after the first quarter"
@@ -51,7 +56,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 12-11 and sixth in the East; 1-7 at Kia Center, 11-4 on the road. Next: Monday vs Philadelphia, 7:00 PM, Peacock.",
+  "phaseDetail": "Magic 12-11 and sixth in the East; 1-7 at Kia Center, 11-4 on the road. Wagner out 7 to 10 days. Tonight vs Philadelphia, 7:00 PM, Peacock.",
   "record": {
    "w": 12,
    "l": 11
@@ -62,46 +67,46 @@
    "div": 3
   },
   "streak": "W1",
-  "updatedAt": "2026-12-14T02:31:07Z"
+  "updatedAt": "2026-12-14T11:15:00Z"
  },
  "brief": {
-  "d": "2026-12-13",
-  "createdAt": "2026-12-13T11:15:32Z",
-  "headline": "Magic rout 76ers 118-100, but Wagner leaves with left ankle sprain",
-  "summary": "Orlando never trailed in Philadelphia, beating the East-leading 76ers 118-100 to move to 12-11 and sixth in the East. Franz Wagner rolled his left ankle early in the third quarter and did not return; the team will re-evaluate him in Orlando. The teams meet again Monday at Kia Center, where the Magic are 1-7.",
+  "d": "2026-12-14",
+  "createdAt": "2026-12-14T11:15:00Z",
+  "headline": "Wagner out 7 to 10 days with ankle sprain; Magic host 76ers tonight",
+  "summary": "An MRI confirmed a left ankle sprain for Franz Wagner, and the Magic say he will be re-evaluated in 7 to 10 days, so he is expected to miss at least four to six games. Orlando (12-11, sixth in the East) hosts Philadelphia tonight at 7:00 PM on Peacock without Wagner or Paolo Banchero. The Magic are 1-7 at home and 2.5-point underdogs.",
   "bullets": [
    {
-    "tag": "Game",
-    "text": "Jalen Suggs scored a season-high 22 with five threes, Desmond Bane had 20 and Wagner 18 in 18 minutes. Orlando made 16 of 39 threes, outrebounded Philadelphia 49-38 and got 46 points from its bench (NBA.com, Orlando Sentinel)."
+    "tag": "Health",
+    "text": "Wagner's MRI on Sunday confirmed a left ankle sprain; X-rays Saturday were negative. He is out tonight and will be re-evaluated in 7 to 10 days (Magic). Shams Charania (ESPN) reported the MRI showed no major injury. Per the Orlando Sentinel, a re-evaluation next Sunday means at least four missed games; 10 days means at least six."
    },
    {
     "tag": "Health",
-    "text": "Wagner sprained his left ankle driving to the basket with about 9:40 left in the third quarter. It is the same ankle as last season's high ankle sprain, which cost him 48 games. Sweeney: \"He's doing good and he'll be re-evaluated\" (Orlando Sentinel). No status yet for Monday."
-   },
-   {
-    "tag": "Health",
-    "text": "Banchero (right high ankle sprain) missed his 21st straight game. Isaac, Penda, Nelson and Alex Morales (left thumb) also did not play."
-   },
-   {
-    "tag": "Standings",
-    "text": "Orlando moved to sixth in the East at 12-11, percentage points ahead of the Knicks (13-12), who lost at Miami. The Magic are 11-4 on the road, tied with Memphis for the most road wins in the league (NBA.com)."
+    "text": "Banchero (right high ankle sprain, 21 straight games missed), Isaac, Penda and Nelson are also out tonight. Alex Morales (left thumb) is off the injury report, and Goga Bitadze is available in his face mask (Athlon Sports)."
    },
    {
     "tag": "Next game",
-    "text": "Philadelphia (18-8) has lost three straight. Dominick Barlow left Saturday with a non-contact right knee injury and will be evaluated Sunday, per Nick Nurse (NBC Sports). Jaylen Brown (hamstring) remains out."
+    "text": "Philadelphia (18-8) has lost three straight. Jaylen Brown and Dean Wade (hamstrings) are out for an eighth straight game; Dominick Barlow (right knee sprain) is probable. Tyrese Maxey is 10-of-55 from three over his last 10 games (Field Level Media)."
+   },
+   {
+    "tag": "Odds",
+    "text": "FanDuel: PHI -2.5, total 209.5, moneyline PHI -146 / ORL +124."
+   },
+   {
+    "tag": "Standings",
+    "text": "Orlando stays sixth, percentage points ahead of the Knicks (13-12). Boston won its fifth straight Sunday to move to 17-8, a half game behind Philadelphia; Detroit lost and is tied with Atlanta at 15-9."
+   },
+   {
+    "tag": "Roster",
+    "text": "Nikola Vucevic, Jevon Carter and Jonathan Isaac become trade-eligible Tuesday along with other summer signees across the league. Isaac can veto any trade this season (Hoops Rumors)."
    }
   ],
-  "recap": {
-   "title": "Magic 118, 76ers 100",
-   "text": "Orlando made 7 of 14 threes in the first quarter, led 37-25 after one and 68-52 at the half, and never trailed. Philadelphia cut the lead to seven after Wagner left in the third quarter, and Orlando answered with an 8-0 run. Suggs hit a three to make it 109-91 with 5:17 left. The 76ers lost their third straight.",
-   "leaders": "Suggs 22 pts (season high), 5 reb; Bane 20 pts; Wagner 18 pts, 6 ast in 18 min; da Silva 15 pts (5 threes); Porter Jr. 14 pts; Black 10 pts, 8 reb; Maxey 29 for PHI"
-  },
+  "recap": null,
   "preview": {
    "title": "Monday vs 76ers, 7:00 PM, Peacock",
-   "text": "Philadelphia (18-8, 8-3 on the road) has lost three straight and could be without Dominick Barlow (right knee) as well as Jaylen Brown (hamstring). Orlando is 1-7 at home and is waiting on Wagner's re-evaluation; Banchero, Isaac, Penda and Nelson remain out. The 76ers won the first meeting 121-116 in Orlando on Nov 18, so this is the series decider.",
-   "line": "No spread or total from a major sportsbook as of Sunday morning"
+   "text": "Orlando plays its first game without Wagner (24.7 points per game) and is still without Banchero, so Desmond Bane, Jalen Suggs and a bench of Tristan da Silva, Anthony Black and Kevin Porter Jr. carry the load. The Magic won 118-100 in Philadelphia on Saturday and are 11-4 on the road but 1-7 at Kia Center. Philadelphia is without Jaylen Brown and Dean Wade; Barlow is probable. Series tied 1-1 in the third and final meeting.",
+   "line": "PHI -2.5, total 209.5; ML PHI -146 / ORL +124 (FanDuel)"
   },
-  "watch": "Wagner's re-evaluation and Sunday's injury report. Monday vs Philadelphia, 7:00 PM on Peacock; Wednesday vs Cleveland on David Steele Night."
+  "watch": "Tonight vs Philadelphia, 7:00 PM on Peacock. Vucevic, Carter and Isaac become trade-eligible Tuesday; Wednesday vs Cleveland is David Steele Night."
  },
  "schedule": {
   "cup": {
@@ -605,7 +610,7 @@
     "d": "2026-12-14",
     "ha": "H",
     "id": "r20261214",
-    "note": "Philadelphia (18-8, 8-3 on the road) has lost three straight, including 118-100 to Orlando Saturday. Dominick Barlow (non-contact right knee injury) to be evaluated Sunday (NBC Sports); Jaylen Brown (hamstring) has missed seven straight. Wagner (left ankle sprain) to be re-evaluated in Orlando. Third and final meeting; series tied 1-1. No line posted yet as of Sunday morning.",
+    "note": "Philadelphia (18-8, 8-3 on the road) has lost three straight, including 118-100 to Orlando Saturday. Jaylen Brown and Dean Wade (hamstrings) out; Dominick Barlow (right knee sprain) probable. Orlando without Wagner (left ankle sprain), Banchero, Isaac, Penda and Nelson. FanDuel: PHI -2.5, total 209.5, ML PHI -146 / ORL +124. Third and final meeting; series tied 1-1.",
     "opp": "PHI",
     "res": null,
     "t": "7:00 PM",
@@ -1312,7 +1317,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-13T11:15:32Z"
+  "updatedAt": "2026-12-14T11:15:00Z"
  },
  "standings": {
   "division": {
@@ -1407,7 +1412,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "rows": [
     {
      "abbr": "PHI",
@@ -1420,6 +1425,16 @@
      "strk": "L3"
     },
     {
+     "abbr": "BOS",
+     "w": 17,
+     "l": 8,
+     "gb": 0.5,
+     "home": "7-2",
+     "away": "10-6",
+     "l10": "6-4",
+     "strk": "W5"
+    },
+    {
      "abbr": "MIA",
      "w": 16,
      "l": 8,
@@ -1430,26 +1445,6 @@
      "strk": "W2"
     },
     {
-     "abbr": "BOS",
-     "w": 16,
-     "l": 8,
-     "gb": 1.0,
-     "home": "7-2",
-     "away": "9-6",
-     "l10": "5-5",
-     "strk": "W4"
-    },
-    {
-     "abbr": "DET",
-     "w": 15,
-     "l": 8,
-     "gb": 1.5,
-     "home": "6-5",
-     "away": "9-3",
-     "l10": "6-4",
-     "strk": "W1"
-    },
-    {
      "abbr": "ATL",
      "w": 15,
      "l": 9,
@@ -1458,6 +1453,16 @@
      "away": "9-4",
      "l10": "7-3",
      "strk": "W1"
+    },
+    {
+     "abbr": "DET",
+     "w": 15,
+     "l": 9,
+     "gb": 2.0,
+     "home": "6-5",
+     "away": "9-4",
+     "l10": "5-5",
+     "strk": "L1"
     },
     {
      "abbr": "ORL",
@@ -1482,11 +1487,21 @@
     {
      "abbr": "TOR",
      "w": 10,
-     "l": 13,
-     "gb": 6.5,
+     "l": 14,
+     "gb": 7.0,
      "home": "5-7",
-     "away": "5-6",
+     "away": "5-7",
      "l10": "5-5",
+     "strk": "L1"
+    },
+    {
+     "abbr": "CHI",
+     "w": 10,
+     "l": 14,
+     "gb": 7.0,
+     "home": "5-8",
+     "away": "5-6",
+     "l10": "6-4",
      "strk": "W2"
     },
     {
@@ -1500,24 +1515,14 @@
      "strk": "L3"
     },
     {
-     "abbr": "CHI",
-     "w": 9,
-     "l": 14,
-     "gb": 7.5,
-     "home": "4-8",
-     "away": "5-6",
-     "l10": "6-4",
-     "strk": "W1"
-    },
-    {
      "abbr": "IND",
-     "w": 9,
+     "w": 10,
      "l": 15,
-     "gb": 8.0,
-     "home": "4-6",
+     "gb": 7.5,
+     "home": "5-6",
      "away": "5-8",
-     "l10": "4-6",
-     "strk": "L1"
+     "l10": "5-5",
+     "strk": "W1"
     },
     {
      "abbr": "WAS",
@@ -1532,12 +1537,12 @@
     {
      "abbr": "BKN",
      "w": 8,
-     "l": 15,
-     "gb": 8.5,
-     "home": "2-7",
+     "l": 16,
+     "gb": 9.0,
+     "home": "2-8",
      "away": "6-8",
      "l10": "5-5",
-     "strk": "W3"
+     "strk": "L1"
     },
     {
      "abbr": "CHA",
@@ -1658,7 +1663,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-13T11:15:32Z"
+  "updatedAt": "2026-12-14T11:15:00Z"
  },
  "roster": {
   "players": [
@@ -1688,7 +1693,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Missed his 21st straight game Dec 12 at Philadelphia (Orlando Sentinel); no status yet for Monday. Sweeney said Dec 8 he is \"doing a little bit of both, but more on his own\" and \"(we're) seeing him do more and more\"; the focus is \"his health and then his conditioning\" and he returns \"whenever he's ready,\" no timeline (Orlando Sentinel). Told the Sentinel Nov 29 the ankle is \"healing really fast and really well.\""
+    "statusNote": "Ruled out Dec 14 vs Philadelphia; has missed 21 straight games (Orlando Sentinel). No official timeline. Sweeney said Dec 8 he is \"doing a little bit of both, but more on his own\" and \"(we're) seeing him do more and more\"; the focus is \"his health and then his conditioning\" and he returns \"whenever he's ready,\" no timeline (Orlando Sentinel). Told the Sentinel Nov 29 the ankle is \"healing really fast and really well.\""
    },
    {
     "age": 25,
@@ -1715,8 +1720,8 @@
     "note": "Missed 48 games last season with a high ankle sprain, then strained his right calf in the playoffs. Left the preseason finale with right shoulder soreness but practiced fully Oct 20 and is off the injury report. Career-high 15 assists Nov 5 at Phoenix, with 6 turnovers. Tied his career high with 38 points Nov 11 at Utah, his third straight 30-point game. Scored 27 with 11 assists Nov 18 vs Philadelphia, his sixth straight 20-point game. Scored 35 with the game-winning jumper with 2.4 seconds left Nov 20 at Brooklyn, his fifth 30-point game this season. His streak of 20-point games ended at seven Nov 22 at Washington (16 pts on 7-of-18). Scored 31 with 7 rebounds and 7 assists Nov 29 at Detroit. One of five East nominees for Player of the Week for Nov 23-29. One of eight East nominees for Player of the Month for October/November (Hoops Rumors). Scored 37 (21 in the fourth) Dec 6 at Cleveland. Named East Player of the Week for Nov 30-Dec 6 (31.5 pts, 9.5 reb, 6.5 ast), his second career weekly award. Had 18 points and 6 assists in 18 minutes Dec 12 at Philadelphia before the ankle injury; had not missed a game this season (ESPN).",
     "num": "22",
     "pos": "F",
-    "status": "Day-to-day",
-    "statusNote": "Sprained his left ankle driving to the basket with about 9:40 left in the third quarter Dec 12 at Philadelphia and did not return. Will be re-evaluated in Orlando; no status yet for Monday. Sweeney: \"Anytime you go down like that, it's tough. But he's doing good and he'll be re-evaluated\" (Orlando Sentinel). Same ankle as last season's high ankle sprain."
+    "status": "Out",
+    "statusNote": "Out Dec 14 vs Philadelphia. MRI on Dec 13 confirmed a left ankle sprain suffered early in the third quarter Dec 12 at Philadelphia (stepped on Tyrese Maxey's foot); X-rays were negative. Will be re-evaluated in 7 to 10 days (Magic). Shams Charania (ESPN): MRI \"showed no major injury.\" Expected to miss at least four to six games (Orlando Sentinel). Same ankle as last season's high ankle sprain."
    },
    {
     "age": 28,
@@ -1912,7 +1917,7 @@
     "num": "35",
     "pos": "C-F",
     "status": "Healthy",
-    "statusNote": "Began wearing a black face mask at the Dec 10 shootaround, mainly as a preventative measure; was added to that day's injury report and listed available (Orlando Sentinel)."
+    "statusNote": "Wearing a black face mask, mainly as a preventative measure; listed available on the injury report (Orlando Sentinel, Athlon Sports)."
    },
    {
     "age": 28,
@@ -1934,7 +1939,7 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Missed Dec 12 at Philadelphia; no timetable. Did individual shooting drills after practice Dec 4 (Orlando Sentinel). Told the Sentinel Dec 1 a nerve problem in his left knee keeps setting him back, so he is not doing live play; he and Jeff Weltman both expect him to play this season. Has not played since March 3."
+    "statusNote": "Ruled out Dec 14 vs Philadelphia; no timetable. Did individual shooting drills after practice Dec 4 (Orlando Sentinel). Told the Sentinel Dec 1 a nerve problem in his left knee keeps setting him back, so he is not doing live play; he and Jeff Weltman both expect him to play this season. Has not played since March 3."
    },
    {
     "age": 31,
@@ -2068,7 +2073,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Missed Dec 12 at Philadelphia; has missed all 23 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
+    "statusNote": "Ruled out Dec 14 vs Philadelphia; has missed all 23 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
    },
    {
     "age": 26,
@@ -2110,7 +2115,7 @@
     },
     "exp": "1",
     "ht": "6-6",
-    "injury": "Sprained left thumb",
+    "injury": "",
     "kind": "Two-way",
     "last": {
      "ast": 1,
@@ -2123,8 +2128,8 @@
     "note": "Made his first NBA start Nov 11 at Utah (5 pts, 4 reb, 3 ast in 17 min). Set career highs of 7 points and 7 rebounds the night before at Sacramento.",
     "num": "30",
     "pos": "G",
-    "status": "Day-to-day",
-    "statusNote": "Did not play Dec 12 at Philadelphia with a sprained left thumb (non-shooting hand); status for Monday not yet announced."
+    "status": "Healthy",
+    "statusNote": ""
    },
    {
     "age": 22,
@@ -2146,11 +2151,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Missed Dec 12 at Philadelphia. Had a second procedure on his left ankle, reported Dec 10 by Jason Beede of the Orlando Sentinel after Nelson was seen using a scooter before the Bulls game; no return timeline. Sweeney said Dec 10 he is \"still going through the injury return-to-play protocol.\" Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
+    "statusNote": "Ruled out Dec 14 vs Philadelphia. Had a second procedure on his left ankle, reported Dec 10 by Jason Beede of the Orlando Sentinel after Nelson was seen using a scooter before the Bulls game; no return timeline. Sweeney said Dec 10 he is \"still going through the injury return-to-play protocol.\" Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 12)",
-  "updatedAt": "2026-12-13T11:15:32Z"
+  "updatedAt": "2026-12-14T11:15:00Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
@@ -2403,6 +2408,21 @@
    "total": "$220.3M"
   },
   "predictions": [
+   {
+    "outlet": "Bleacher Report (Andy Bailey)",
+    "d": "2026-12-11",
+    "text": "14th, down from 13th, after the home loss to Chicago. Says Orlando \"could use another scorer to relieve some pressure\" and notes that \"when Wagner fails to score 30 points... Orlando is 5-10.\""
+   },
+   {
+    "outlet": "ESPN (Bobby Marks)",
+    "d": "2026-12-09",
+    "text": "15th, up from 17th. Says Orlando is playing its best basketball of the season and asks: \"How will a healthy Paolo Banchero fit in with a team that is now in the top six of the East?\""
+   },
+   {
+    "outlet": "ClutchPoints",
+    "d": "2026-12-07",
+    "text": "12th, up from 15th. Credits a defense that ranks sixth in defensive rating since Nov. 10 and Wagner's 28.5 points per game during the four-game winning streak."
+   },
    {
     "outlet": "Bleacher Report (Andy Bailey)",
     "d": "2026-12-04",

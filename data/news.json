@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-14-vucevic-carter-and-isaac-become-trade-el",
+   "d": "2026-12-14",
+   "cat": "Trade/Rumor",
+   "headline": "Vucevic, Carter and Isaac become trade-eligible Tuesday",
+   "summary": "Players who signed as free agents this summer can be traded starting Dec 15. For Orlando that is Nikola Vucevic, Jevon Carter and Jonathan Isaac, who can veto any trade this season.",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/08/players-who-cant-be-traded-until-december-15-10.html",
+   "flag": null,
+   "addedAt": "2026-12-14T11:15:00Z"
+  },
+  {
+   "id": "2026-12-13-mri-confirms-wagner-ankle-sprain-re-eval",
+   "d": "2026-12-13",
+   "cat": "Injury",
+   "headline": "MRI confirms Wagner ankle sprain, re-evaluation in 7-10 days",
+   "summary": "The Magic said an MRI confirmed a left ankle sprain for Franz Wagner. He will miss Monday's game against Philadelphia and be re-evaluated in 7 to 10 days. Shams Charania of ESPN reported the MRI showed no major injury.",
+   "source": "NBA.com",
+   "url": "https://www.nba.com/magic/news/franz-wagner-injury-update-left-ankle-sprain-20261213",
+   "flag": null,
+   "addedAt": "2026-12-14T11:15:00Z"
+  },
+  {
+   "id": "2026-12-13-beede-wagner-likely-to-miss-at-least-fou",
+   "d": "2026-12-13",
+   "cat": "Injury",
+   "headline": "Beede: Wagner likely to miss at least four to six games",
+   "summary": "Saturday's X-rays were negative and Wagner avoided a serious injury. A re-evaluation next Sunday would mean at least four missed games; 10 days would mean at least six. Orlando's road net rating ranks 10th, its home net rating 26th.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-receive-clarity-franz-wagner-212600946.html",
+   "flag": null,
+   "addedAt": "2026-12-14T11:15:00Z"
+  },
+  {
+   "id": "2026-12-13-eight-out-for-76ers-magic-morales-off-th",
+   "d": "2026-12-13",
+   "cat": "Injury",
+   "headline": "Eight out for 76ers-Magic; Morales off the report",
+   "summary": "Orlando listed Wagner, Banchero, Isaac, Penda and Nelson as out for Monday, with Bitadze available in a face mask and Alex Morales (left thumb) no longer listed. Philadelphia ruled out Jaylen Brown, Dean Wade and Ariel Hukporti; Dominick Barlow (right knee sprain) is probable.",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/orlando-magic/philadelphia-76ers-vs-orlando-magic-injury-report-december-14-2026",
+   "flag": null,
+   "addedAt": "2026-12-14T11:15:00Z"
+  },
+  {
    "id": "2026-12-12-magic-beat-76ers-118-100-never-trail-in",
    "d": "2026-12-12",
    "cat": "Game",
