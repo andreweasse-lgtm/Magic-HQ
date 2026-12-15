@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "id": "2026-12-15-suggs-posts-first-career-20-point-10-reb",
+   "d": "2026-12-15",
+   "cat": "Player",
+   "headline": "Suggs posts first career 20-point, 10-rebound game",
+   "summary": "Jalen Suggs had 26 points, 10 rebounds and 7 assists on 10-of-17 shooting in 31 minutes against Philadelphia, his first career game with at least 20 points and 10 rebounds, according to StatMuse.",
+   "source": "ClutchPoints (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/jalen-suggs-hits-huge-career-044110227.html",
+   "flag": null,
+   "addedAt": "2026-12-15T11:17:04Z"
+  },
+  {
+   "id": "2026-12-15-black-says-film-showed-drive-angles-he-p",
+   "d": "2026-12-15",
+   "cat": "Player",
+   "headline": "Black says film showed drive angles he passed up",
+   "summary": "Anthony Black, who scored 26 on 10-of-13 shooting with eight assists off the bench, said reviewing Saturday's game showed him \"a lot of drive angles I maybe didn't take.\" He called the win \"a good step in the right direction\" rather than a signature victory.",
+   "source": "TalkBasket",
+   "url": "https://www.talkbasket.net/234148-anthony-black-explains-how-he-found-success-against-76ers",
+   "flag": null,
+   "addedAt": "2026-12-15T11:17:04Z"
+  },
+  {
+   "id": "2026-12-15-lebron-magic-beat-the-76ers-but-cannot-w",
+   "d": "2026-12-15",
+   "cat": "Game",
+   "headline": "LeBron: Magic beat the 76ers but cannot win a series",
+   "summary": "After Philadelphia's fourth straight loss, LeBron James said the Magic \"look like they can win an NBA Championship\" against the 76ers, but that judging by their other games he does not think they can win a playoff series. He praised Anthony Black and Jalen Suggs.",
+   "source": "HITC (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/lebron-james-suggests-orlando-magic-051821848.html",
+   "flag": null,
+   "addedAt": "2026-12-15T11:17:04Z"
+  },
+  {
+   "id": "2026-12-15-mcgrady-jokes-magic-should-stay-in-a-hot",
+   "d": "2026-12-15",
+   "cat": "Game",
+   "headline": "McGrady jokes Magic should stay in a hotel at home",
+   "summary": "On NBC's postgame show, Tracy McGrady told Jalen Suggs that if the Magic had lost, \"y'all all stay in a hotel in Orlando,\" a jab at their home record, now 2-7. Suggs laughed and said he had made the same joke that morning.",
+   "source": "ClutchPoints (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/former-magic-tracy-mcgrady-jokes-044954823.html",
+   "flag": null,
+   "addedAt": "2026-12-15T11:17:04Z"
+  },
+  {
+   "id": "2026-12-15-cavaliers-host-spurs-before-visiting-orl",
+   "d": "2026-12-15",
+   "cat": "Game",
+   "headline": "Cavaliers host Spurs before visiting Orlando",
+   "summary": "Cleveland (10-15, 1-4 in its last five) hosts San Antonio Tuesday at 8:00 PM on NBC, then plays at Orlando Wednesday on the second night of a back-to-back. The Cavs list Nae'Qwan Tomlin (low back stress reaction) as out.",
+   "source": "Wire Report",
+   "url": "https://wire.report/article/san-antonio-spurs-at-cleveland-cavaliers-preview-2026-12-15",
+   "flag": null,
+   "addedAt": "2026-12-15T11:17:04Z"
+  },
+  {
    "id": "2026-12-15-magic-rout-76ers-133-101-home-sweep",
    "d": "2026-12-15",
    "cat": "Game",
@@ -10,6 +65,28 @@
    "url": "https://www.nba.com/magic/news/orlando-magic-complete-home-and-home-sweep-of-philadelphia-76ers-20261214",
    "flag": null,
    "addedAt": "2026-12-15T08:50:00Z"
+  },
+  {
+   "id": "2026-12-14-sweeney-banchero-still-doing-non-contact",
+   "d": "2026-12-14",
+   "cat": "Injury",
+   "headline": "Sweeney: Banchero still doing non-contact work",
+   "summary": "Before Monday's game, Sean Sweeney said Paolo Banchero (right high ankle sprain) is continuing his ramp-up but only with non-contact work. Sweeney declined to say whether Banchero is day-to-day or week-to-week, per Jason Beede of the Orlando Sentinel.",
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/sweeney-banchero-ankle-doing-non-contact-work",
+   "flag": null,
+   "addedAt": "2026-12-15T11:17:04Z"
+  },
+  {
+   "id": "2026-12-14-magic-name-mws-official-digital-auction",
+   "d": "2026-12-14",
+   "cat": "Team/Business",
+   "headline": "Magic name MWS official digital auction partner",
+   "summary": "The Magic signed a multiyear deal making MWS, a live auction platform for authenticated game-worn and signed memorabilia, their Official Digital Auction Partner. Fans can bid on game-worn Magic jerseys and memorabilia, and MWS branding will appear at Kia Center.",
+   "source": "NBA.com/magic",
+   "url": "https://nba.com/magic/news/orlando-magic-announce-official-partnership-with-mws-20261214",
+   "flag": null,
+   "addedAt": "2026-12-15T11:17:04Z"
   },
   {
    "id": "2026-12-14-vucevic-carter-and-isaac-become-trade-el",
