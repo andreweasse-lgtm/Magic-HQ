@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "d": "2026-12-14",
+   "createdAt": "2026-12-14T11:15:00Z",
+   "headline": "Wagner out 7 to 10 days with ankle sprain; Magic host 76ers tonight",
+   "summary": "An MRI confirmed a left ankle sprain for Franz Wagner, and the Magic say he will be re-evaluated in 7 to 10 days, so he is expected to miss at least four to six games. Orlando (12-11, sixth in the East) hosts Philadelphia tonight at 7:00 PM on Peacock without Wagner or Paolo Banchero. The Magic are 1-7 at home and 2.5-point underdogs.",
+   "bullets": [
+    {
+     "tag": "Health",
+     "text": "Wagner's MRI on Sunday confirmed a left ankle sprain; X-rays Saturday were negative. He is out tonight and will be re-evaluated in 7 to 10 days (Magic). Shams Charania (ESPN) reported the MRI showed no major injury. Per the Orlando Sentinel, a re-evaluation next Sunday means at least four missed games; 10 days means at least six."
+    },
+    {
+     "tag": "Health",
+     "text": "Banchero (right high ankle sprain, 21 straight games missed), Isaac, Penda and Nelson are also out tonight. Alex Morales (left thumb) is off the injury report, and Goga Bitadze is available in his face mask (Athlon Sports)."
+    },
+    {
+     "tag": "Next game",
+     "text": "Philadelphia (18-8) has lost three straight. Jaylen Brown and Dean Wade (hamstrings) are out for an eighth straight game; Dominick Barlow (right knee sprain) is probable. Tyrese Maxey is 10-of-55 from three over his last 10 games (Field Level Media)."
+    },
+    {
+     "tag": "Odds",
+     "text": "FanDuel: PHI -2.5, total 209.5, moneyline PHI -146 / ORL +124."
+    },
+    {
+     "tag": "Standings",
+     "text": "Orlando stays sixth, percentage points ahead of the Knicks (13-12). Boston won its fifth straight Sunday to move to 17-8, a half game behind Philadelphia; Detroit lost and is tied with Atlanta at 15-9."
+    },
+    {
+     "tag": "Roster",
+     "text": "Nikola Vucevic, Jevon Carter and Jonathan Isaac become trade-eligible Tuesday along with other summer signees across the league. Isaac can veto any trade this season (Hoops Rumors)."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Monday vs 76ers, 7:00 PM, Peacock",
+    "text": "Orlando plays its first game without Wagner (24.7 points per game) and is still without Banchero, so Desmond Bane, Jalen Suggs and a bench of Tristan da Silva, Anthony Black and Kevin Porter Jr. carry the load. The Magic won 118-100 in Philadelphia on Saturday and are 11-4 on the road but 1-7 at Kia Center. Philadelphia is without Jaylen Brown and Dean Wade; Barlow is probable. Series tied 1-1 in the third and final meeting.",
+    "line": "PHI -2.5, total 209.5; ML PHI -146 / ORL +124 (FanDuel)"
+   },
+   "watch": "Tonight vs Philadelphia, 7:00 PM on Peacock. Vucevic, Carter and Isaac become trade-eligible Tuesday; Wednesday vs Cleveland is David Steele Night."
+  },
+  {
    "d": "2026-12-13",
    "createdAt": "2026-12-13T11:15:32Z",
    "headline": "Magic rout 76ers 118-100, but Wagner leaves with left ankle sprain",

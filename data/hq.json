@@ -2,13 +2,8 @@
  "meta": {
   "away": "11-4",
   "coach": "Sean Sweeney",
-  "home": "1-7",
+  "home": "2-7",
   "keyDates": [
-   {
-    "d": "2026-12-15",
-    "label": "Summer signees become trade-eligible",
-    "detail": "Vucevic, Jevon Carter and Isaac can be traded; Isaac can veto any trade this season (Hoops Rumors)"
-   },
    {
     "d": "2026-12-16",
     "label": "David Steele Night",
@@ -42,13 +37,13 @@
   ],
   "l10": "6-4",
   "lastGame": {
-   "d": "2026-12-12",
+   "d": "2026-12-14",
    "opp": "PHI",
-   "ha": "A",
-   "us": 118,
-   "them": 100,
+   "ha": "H",
+   "us": 133,
+   "them": 101,
    "wl": "W",
-   "label": "at 76ers"
+   "label": "vs 76ers"
   },
   "lastSeason": {
    "l": 37,
@@ -56,9 +51,9 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 12-11 and sixth in the East; 1-7 at Kia Center, 11-4 on the road. Wagner out 7 to 10 days. Tonight vs Philadelphia, 7:00 PM, Peacock.",
+  "phaseDetail": "Magic 13-11 and sixth in the East; 2-7 at Kia Center, 11-4 on the road. Wagner out (re-evaluation in 7 to 10 days). Wednesday vs Cleveland, 7:00 PM, TV27.",
   "record": {
-   "w": 12,
+   "w": 13,
    "l": 11
   },
   "season": "2026-27",
@@ -66,47 +61,47 @@
    "conf": 6,
    "div": 3
   },
-  "streak": "W1",
-  "updatedAt": "2026-12-14T20:04:00Z"
+  "streak": "W2",
+  "updatedAt": "2026-12-15T08:50:00Z"
  },
  "brief": {
-  "d": "2026-12-14",
-  "createdAt": "2026-12-14T11:15:00Z",
-  "headline": "Wagner out 7 to 10 days with ankle sprain; Magic host 76ers tonight",
-  "summary": "An MRI confirmed a left ankle sprain for Franz Wagner, and the Magic say he will be re-evaluated in 7 to 10 days, so he is expected to miss at least four to six games. Orlando (12-11, sixth in the East) hosts Philadelphia tonight at 7:00 PM on Peacock without Wagner or Paolo Banchero. The Magic are 1-7 at home and 2.5-point underdogs.",
+  "d": "2026-12-15",
+  "createdAt": "2026-12-15T08:50:00Z",
+  "headline": "Magic rout 76ers 133-101 without Wagner and Banchero",
+  "summary": "Orlando beat Philadelphia 133-101 on Monday for a home-and-home sweep, its second home win of the season, with Jalen Suggs and Anthony Black scoring 26 each. The Magic are 13-11 and host Cleveland on Wednesday, David Steele Night, still without Franz Wagner (left ankle sprain, re-evaluation in 7 to 10 days) and Paolo Banchero (right high ankle sprain).",
   "bullets": [
    {
-    "tag": "Health",
-    "text": "Wagner's MRI on Sunday confirmed a left ankle sprain; X-rays Saturday were negative. He is out tonight and will be re-evaluated in 7 to 10 days (Magic). Shams Charania (ESPN) reported the MRI showed no major injury. Per the Orlando Sentinel, a re-evaluation next Sunday means at least four missed games; 10 days means at least six."
+    "tag": "Game",
+    "text": "Magic 133, 76ers 101 at Kia Center, a season-high point total. Orlando led by as many as 34, outrebounded Philadelphia 49-25 and had 33 assists, with 19 threes (NBA.com, Orlando Sentinel)."
+   },
+   {
+    "tag": "Game",
+    "text": "Suggs had 26 points, 10 rebounds, 7 assists and 3 steals; Black had 26 points and 8 assists off the bench, opening 5-for-5 from three; Bane 18; Bitadze a season-high 16 points and 7 rebounds. Embiid had 26 for Philadelphia (Yahoo/Orlando Sentinel)."
    },
    {
     "tag": "Health",
-    "text": "Banchero (right high ankle sprain, 21 straight games missed), Isaac, Penda and Nelson are also out tonight. Alex Morales (left thumb) is off the injury report, and Goga Bitadze is available in his face mask (Athlon Sports)."
-   },
-   {
-    "tag": "Next game",
-    "text": "Philadelphia (18-8) has lost three straight. Jaylen Brown and Dean Wade (hamstrings) are out for an eighth straight game; Dominick Barlow (right knee sprain) is probable. Tyrese Maxey is 10-of-55 from three over his last 10 games (Field Level Media)."
-   },
-   {
-    "tag": "Odds",
-    "text": "FanDuel: PHI -2.5, total 209.5, moneyline PHI -146 / ORL +124."
+    "text": "Wagner missed his first game with a left ankle sprain and is re-evaluated in 7 to 10 days. Banchero remains out with a right high ankle sprain suffered in the second game of the season."
    },
    {
     "tag": "Standings",
-    "text": "Orlando stays sixth, percentage points ahead of the Knicks (13-12). Boston won its fifth straight Sunday to move to 17-8, a half game behind Philadelphia; Detroit lost and is tied with Atlanta at 15-9."
+    "text": "Orlando is 13-11 and 2-7 at home. The 76ers have lost four straight and fell to 18-9; the Magic won the three-game season series 2-1."
    },
    {
-    "tag": "Roster",
-    "text": "Nikola Vucevic, Jevon Carter and Jonathan Isaac become trade-eligible Tuesday along with other summer signees across the league. Isaac can veto any trade this season (Hoops Rumors)."
+    "tag": "Next game",
+    "text": "Wednesday vs Cleveland, 7:00 PM, TV27. Orlando won 118-105 in Cleveland on Dec 6. Odds not yet confirmed."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Monday vs 76ers, 7:00 PM, Peacock",
-   "text": "Orlando plays its first game without Wagner (24.7 points per game) and is still without Banchero, so Desmond Bane, Jalen Suggs and a bench of Tristan da Silva, Anthony Black and Kevin Porter Jr. carry the load. The Magic won 118-100 in Philadelphia on Saturday and are 11-4 on the road but 1-7 at Kia Center. Philadelphia is without Jaylen Brown and Dean Wade; Barlow is probable. Series tied 1-1 in the third and final meeting.",
-   "line": "PHI -2.5, total 209.5; ML PHI -146 / ORL +124 (FanDuel)"
+  "recap": {
+   "title": "Magic 133, 76ers 101",
+   "text": "Orlando completed the home-and-home sweep, shooting 19 threes and dominating the glass. Coach Sean Sweeney praised the energy from the start, and singled out Wendell Carter Jr. and Suggs for setting the defensive tone.",
+   "leaders": "Suggs 26 pts, 10 reb, 7 ast; Black 26 pts, 8 ast; Bane 18 pts; Bitadze 16 pts, 7 reb"
   },
-  "watch": "Tonight vs Philadelphia, 7:00 PM on Peacock. Vucevic, Carter and Isaac become trade-eligible Tuesday; Wednesday vs Cleveland is David Steele Night."
+  "preview": {
+   "title": "Wednesday vs Cavaliers, 7:00 PM, TV27",
+   "text": "David Steele Night at Kia Center, with a tribute after the first quarter. Orlando is likely without Wagner and Banchero again. Cleveland lost to Orlando 118-105 on Dec 6.",
+   "line": "Line not yet posted"
+  },
+  "watch": "Wednesday vs Cleveland, 7:00 PM, TV27. Wagner re-evaluation due around Dec 19 to 22. Vucevic, Carter and Isaac are now trade-eligible."
  },
  "schedule": {
   "cup": {
@@ -612,7 +607,13 @@
     "id": "r20261214",
     "note": "Philadelphia (18-8, 8-3 on the road) has lost three straight, including 118-100 to Orlando Saturday. Jaylen Brown and Dean Wade (hamstrings) out; Dominick Barlow (right knee sprain) probable. Orlando without Wagner (left ankle sprain), Banchero, Isaac, Penda and Nelson. FanDuel: PHI -2.5, total 209.5, ML PHI -146 / ORL +124. Third and final meeting; series tied 1-1.",
     "opp": "PHI",
-    "res": null,
+    "res": {
+     "us": 133,
+     "them": 101,
+     "wl": "W",
+     "ot": "",
+     "note": "Suggs 26 pts, 10 reb, 7 ast; Black 26 pts, 8 ast; Bane 18; Bitadze season-high 16 pts; 19 threes; led by 34; outrebounded PHI 49-25; Embiid 26 for PHI; Wagner and Banchero out"
+    },
     "t": "7:00 PM",
     "tag": "",
     "tv": "Peacock, NBCSN",
@@ -1412,17 +1413,17 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-15",
    "rows": [
     {
      "abbr": "PHI",
      "w": 18,
-     "l": 8,
+     "l": 9,
      "gb": 0.0,
      "home": "10-5",
-     "away": "8-3",
+     "away": "8-4",
      "l10": "5-5",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "abbr": "BOS",
@@ -1466,13 +1467,13 @@
     },
     {
      "abbr": "ORL",
-     "w": 12,
+     "w": 13,
      "l": 11,
-     "gb": 4.5,
-     "home": "1-7",
+     "gb": 3.5,
+     "home": "2-7",
      "away": "11-4",
      "l10": "6-4",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "abbr": "NYK",
@@ -1663,7 +1664,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-14T11:15:00Z"
+  "updatedAt": "2026-12-15T08:50:00Z"
  },
  "roster": {
   "players": [
@@ -1721,7 +1722,7 @@
     "num": "22",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Dec 14 vs Philadelphia. MRI on Dec 13 confirmed a left ankle sprain suffered early in the third quarter Dec 12 at Philadelphia (stepped on Tyrese Maxey's foot); X-rays were negative. Will be re-evaluated in 7 to 10 days (Magic). Shams Charania (ESPN): MRI \"showed no major injury.\" Expected to miss at least four to six games (Orlando Sentinel). Same ankle as last season's high ankle sprain."
+    "statusNote": "Out vs PHI Dec 14; re-evaluation in 7 to 10 days"
    },
    {
     "age": 28,
@@ -2155,7 +2156,7 @@
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 12)",
-  "updatedAt": "2026-12-14T11:15:00Z"
+  "updatedAt": "2026-12-15T08:50:00Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
