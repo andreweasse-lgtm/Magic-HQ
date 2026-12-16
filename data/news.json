@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "id": "2026-12-15-cavaliers-fall-to-spurs-visit-orlando-on",
+   "d": "2026-12-15",
+   "cat": "Game",
+   "headline": "Cavaliers fall to Spurs, visit Orlando on four-game skid",
+   "summary": "Cleveland lost 117-113 at home to San Antonio on Tuesday as Victor Wembanyama scored 15 of the Spurs' last 16 points. James Harden had 24 and Donovan Mitchell 23 for the Cavaliers (10-16), who have lost eight of nine and play in Orlando on Wednesday on the second night of a back-to-back.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
+   "flag": null,
+   "addedAt": "2026-12-16T11:14:26Z"
+  },
+  {
+   "id": "2026-12-15-banchero-ruled-out-again-for-cavaliers-g",
+   "d": "2026-12-15",
+   "cat": "Injury",
+   "headline": "Banchero ruled out again for Cavaliers game",
+   "summary": "Paolo Banchero (right high ankle sprain) is out Wednesday against Cleveland and is still limited to non-contact work at practice, per Jason Beede of the Orlando Sentinel. Jonathan Isaac and Noah Penda were also ruled out, and Franz Wagner and Izaiyah Nelson remain out.",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/paolo-banchero-injury-still-sidelined-543830",
+   "flag": null,
+   "addedAt": "2026-12-16T11:14:26Z"
+  },
+  {
+   "id": "2026-12-15-magic-add-viprips-as-card-break-partner",
+   "d": "2026-12-15",
+   "cat": "Team/Business",
+   "headline": "Magic add VIPRIPS as card-break partner",
+   "summary": "The Magic signed a multiyear deal with VIPRIPS, a live sports card break and collectibles streamer. It includes exclusivity in live sports card trading, a hobby shop inside Kia Center and live-streamed breaks during Magic games.",
+   "source": "NBA.com/magic",
+   "url": "https://www.nba.com/magic/news/orlando-magic-announce-official-partnership-with-viprips-20261215",
+   "flag": null,
+   "addedAt": "2026-12-16T11:14:26Z"
+  },
+  {
    "id": "2026-12-15-suggs-posts-first-career-20-point-10-reb",
    "d": "2026-12-15",
    "cat": "Player",
@@ -2859,50 +2892,6 @@
    "flag": null,
    "addedAt": "2026-09-23T00:47:00Z",
    "id": "2026-09-18-still-no-anthony-black-extension"
-  },
-  {
-   "d": "2026-09-16",
-   "cat": "Trade/Rumor",
-   "headline": "Banchero and Franz trade talk is speculation, not reporting",
-   "summary": "A Bleacher Report trade idea and a Nets podcast drove the chatter. No insider has reported talks.",
-   "source": "Orlando Magic Daily",
-   "url": "https://orlandomagicdaily.com/sharks-already-circling-orlando-magic-forgetting-one-key-thing",
-   "flag": "rumor",
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-16-banchero-and-franz-trade-talk-is-specula"
-  },
-  {
-   "d": "2026-09-16",
-   "cat": "Player",
-   "headline": "Jokic names Wendell Carter Jr. among his toughest defenders",
-   "summary": "On a Serbian podcast, Jokic listed Jalen Duren and Carter Jr. as smaller centers who are tough to deal with.",
-   "source": "Orlando Magic Daily",
-   "url": "https://orlandomagicdaily.com/wendell-carter-receives-ultimate-compliment-nikola-jokic",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-16-jokic-names-wendell-carter-jr-among-his-"
-  },
-  {
-   "d": "2026-09-16",
-   "cat": "Trade/Rumor",
-   "headline": "Magic reportedly wanted John Konchar before he signed with the Knicks",
-   "summary": "Single-source report with no reporter named. Orlando is keeping its 15th roster spot open.",
-   "source": "Magic On SI",
-   "url": "https://www.si.com/nba/magic/onsi/why-magic-didnt-sign-knicks-john-konchar-despite-interest",
-   "flag": "rumor",
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-16-magic-reportedly-wanted-john-konchar-bef"
-  },
-  {
-   "d": "2026-09-16",
-   "cat": "Team/Business",
-   "headline": "STUFF named 2026 NBA Mascot of the Year",
-   "summary": "His third win, after 2016 and 2017.",
-   "source": "NBA.com",
-   "url": "https://www.nba.com/news/orlando-magic-stuff-2026-mascot-of-the-year",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-16-stuff-named-2026-nba-mascot-of-the-year"
   }
  ]
 }

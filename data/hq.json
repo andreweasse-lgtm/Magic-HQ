@@ -35,7 +35,7 @@
     "label": "Regular season ends"
    }
   ],
-  "l10": "6-4",
+  "l10": "7-3",
   "lastGame": {
    "d": "2026-12-14",
    "opp": "PHI",
@@ -51,7 +51,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 13-11 and sixth in the East, 3.5 games behind Boston and Miami; 2-7 at Kia Center, 11-4 on the road. Wagner and Banchero out. Wednesday vs Cleveland, 7:00 PM, TV27.",
+  "phaseDetail": "Magic 13-11 and sixth in the East, 4 games behind Boston; 2-7 at Kia Center, 11-4 on the road. Wagner and Banchero out. Tonight vs Cleveland, 7:00 PM, TV27.",
   "record": {
    "w": 13,
    "l": 11
@@ -62,46 +62,42 @@
    "div": 3
   },
   "streak": "W2",
-  "updatedAt": "2026-12-16T05:04:40Z"
+  "updatedAt": "2026-12-16T11:14:26Z"
  },
  "brief": {
   "d": "2026-12-16",
-  "createdAt": "2026-12-16T05:04:40Z",
-  "headline": "Magic host Cavaliers tonight on David Steele Night",
-  "summary": "Orlando (13-11) beat Philadelphia 133-101 on Monday to sweep the home-and-home and sits sixth in the East, 3.5 games behind Boston and Miami (both 17-8). Sean Sweeney said Monday that Paolo Banchero (right high ankle sprain) is still limited to non-contact work with no timeline, and Franz Wagner (left ankle sprain) awaits re-evaluation. Cleveland played San Antonio on Tuesday night, then visits Orlando tonight on the second night of a back-to-back.",
+  "createdAt": "2026-12-16T11:14:26Z",
+  "headline": "Magic favored over skidding Cavaliers on David Steele Night",
+  "summary": "Orlando (13-11, sixth in the East) hosts Cleveland tonight at 7:00 PM on TV27, with a tribute to retired broadcaster David Steele after the first quarter. The Cavaliers (10-16) lost 117-113 to San Antonio on Tuesday, their fourth straight loss, and are on the second night of a back-to-back. Banchero, Wagner, Isaac, Penda and Nelson are all out again. DraftKings has the Magic as 3.5-point favorites.",
   "bullets": [
    {
-    "tag": "Game",
-    "text": "Magic 133, 76ers 101: Suggs 26 pts, 10 reb, 7 ast, his first career 20-and-10 game (StatMuse via ClutchPoints); Black 26 pts on 10-of-13 with 8 ast; Bane 18; da Silva 17; Bitadze a season-high 16 on 7-of-8. Orlando made 19 threes and outrebounded Philadelphia 49-25."
+    "tag": "Next game",
+    "text": "Tonight vs Cleveland, 7:00 PM, TV27 and DAZN. The Cavs lost 117-113 at home to the Spurs Tuesday as Victor Wembanyama scored 15 of San Antonio's last 16 points; James Harden had 24 and Donovan Mitchell 23 (ESPN). Cleveland has lost eight of nine and is 3-8 on the road."
    },
    {
-    "tag": "Lineup",
-    "text": "Sweeney started Suggs, Bane, da Silva, Carter Jr. and Bitadze, with da Silva replacing Wagner. Black (26) and Porter Jr. (10) led the bench; Vucevic played 13 minutes."
+    "tag": "Odds",
+    "text": "DraftKings: ORL -3.5, total 217.5, moneyline ORL -161 / CLE +135 (via Covers)."
    },
    {
     "tag": "Health",
-    "text": "Sweeney said before Monday's game that Banchero is continuing his ramp-up with non-contact work, and declined to say whether he is day-to-day or week-to-week (Orlando Sentinel). Wagner's re-evaluation is due around Dec 20 to 23. Isaac, Penda and Nelson remain out."
+    "text": "Banchero (right high ankle sprain), Isaac (left knee) and Penda (right hamstring) were ruled out Tuesday for tonight (RotoWire via ESPN); Banchero is still limited to non-contact work. Wagner (left ankle) stays out until his re-evaluation, due around Dec 20 to 23. Nelson remains out after a second ankle surgery."
+   },
+   {
+    "tag": "Lineup",
+    "text": "Sports Mole projects the same starters as Monday: Suggs, Bane, da Silva, Carter Jr. and Bitadze. Cleveland lists Nae'Qwan Tomlin (back) as out."
    },
    {
     "tag": "Standings",
-    "text": "After Monday: Boston and Miami 17-8, Philadelphia 18-9 (four straight losses), Atlanta 15-9, Detroit 15-10, Orlando 13-11, New York 14-12. The Magic are 2-7 at home and 11-4 on the road."
-   },
-   {
-    "tag": "Next game",
-    "text": "Tonight vs Cleveland, 7:00 PM, TV27, David Steele Night. The Cavs (10-15) are on a back-to-back after hosting the Spurs Tuesday. Line not yet posted."
+    "text": "Boston (18-8) leads the East after beating Washington Monday, with Miami 17-8 and Philadelphia 18-9 a half game back. Atlanta and Detroit are 15-10, Orlando 13-11 is sixth, and New York is 14-12. The Magic are 7-3 in their last 10."
    }
   ],
-  "recap": {
-   "title": "Magic 133, 76ers 101",
-   "text": "Orlando completed the home-and-home sweep without Wagner and Banchero, leading by as many as 34, making 19 threes and winning the boards 49-25. It was the Magic's second home win of the season and clinched the season series 2-1.",
-   "leaders": "Suggs 26 pts, 10 reb, 7 ast; Black 26 pts, 8 ast; Bane 18 pts; da Silva 17 pts; Bitadze 16 pts, 7 reb"
-  },
+  "recap": null,
   "preview": {
    "title": "Wednesday vs Cavaliers, 7:00 PM, TV27",
-   "text": "David Steele Night at Kia Center, with a tribute after the first quarter. Cleveland (10-15, 3-8 on the road) plays the Spurs at home Tuesday night, so Orlando gets the Cavs on the second night of a back-to-back. Orlando won 118-105 in Cleveland on Dec 6 and is likely without Wagner and Banchero again.",
-   "line": "Line not yet posted"
+   "text": "David Steele Night at Kia Center. Cleveland (10-16) lost 117-113 to San Antonio on Tuesday, its fourth straight loss and eighth in nine games, and plays the second night of a back-to-back; it is 3-8 on the road. Orlando won 118-105 in Cleveland on Dec 6 and is 2-7 at home, with Wagner, Banchero, Isaac, Penda and Nelson out.",
+   "line": "ORL -3.5, total 217.5, ML ORL -161 / CLE +135 (DraftKings)"
   },
-  "watch": "Tonight vs Cleveland, 7:00 PM, TV27. Watch the official injury report for Banchero and Wagner."
+  "watch": "Tip at 7:00 PM on TV27. Then a road back-to-back: at Brooklyn Friday, 7:30 PM, and at Atlanta Saturday, 7:00 PM."
  },
  "schedule": {
   "cup": {
@@ -623,12 +619,12 @@
     "d": "2026-12-16",
     "ha": "H",
     "id": "r20261216",
-    "note": "David Steele Night: tribute to the retired Magic broadcaster after the first quarter. Cleveland (10-15, 3-8 on the road) has lost three straight, most recently 116-106 at home to Golden State Dec 12, and hosts San Antonio Tuesday at 8:00 PM (NBC), so this is the second night of a back-to-back. Nae'Qwan Tomlin (low back stress reaction) is out (Wire Report). Orlando won 118-105 in Cleveland Dec 6. Line not yet posted.",
+    "note": "David Steele Night: tribute to the retired Magic broadcaster after the first quarter. Cleveland (10-16, 3-8 on the road) lost 117-113 at home to San Antonio Tuesday, its fourth straight loss and eighth in nine games, so this is the second night of a back-to-back; Harden 24 and Mitchell 23 vs the Spurs. Nae'Qwan Tomlin (low back stress reaction) is out. Orlando without Wagner, Banchero, Isaac, Penda and Nelson. Orlando won 118-105 in Cleveland Dec 6. DraftKings: ORL -3.5, total 217.5, ML ORL -161 / CLE +135.",
     "opp": "CLE",
     "res": null,
     "t": "7:00 PM",
     "tag": "",
-    "tv": "TV27",
+    "tv": "TV27, DAZN",
     "type": "reg"
    },
    {
@@ -1318,7 +1314,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-15T11:17:04Z"
+  "updatedAt": "2026-12-16T11:14:26Z"
  },
  "standings": {
   "division": {
@@ -1413,23 +1409,23 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16",
    "rows": [
     {
      "abbr": "BOS",
-     "w": 17,
+     "w": 18,
      "l": 8,
      "gb": 0.0,
-     "home": "7-2",
+     "home": "8-2",
      "away": "10-6",
-     "l10": "6-4",
-     "strk": "W5"
+     "l10": "7-3",
+     "strk": "W6"
     },
     {
      "abbr": "MIA",
      "w": 17,
      "l": 8,
-     "gb": 0.0,
+     "gb": 0.5,
      "home": "10-3",
      "away": "7-5",
      "l10": "8-2",
@@ -1439,27 +1435,27 @@
      "abbr": "PHI",
      "w": 18,
      "l": 9,
-     "gb": 0.0,
+     "gb": 0.5,
      "home": "10-5",
      "away": "8-4",
-     "l10": "5-5",
+     "l10": "4-6",
      "strk": "L4"
     },
     {
      "abbr": "ATL",
      "w": 15,
-     "l": 9,
-     "gb": 1.5,
+     "l": 10,
+     "gb": 2.5,
      "home": "6-5",
-     "away": "9-4",
-     "l10": "7-3",
-     "strk": "W1"
+     "away": "9-5",
+     "l10": "6-4",
+     "strk": "L1"
     },
     {
      "abbr": "DET",
      "w": 15,
      "l": 10,
-     "gb": 2.0,
+     "gb": 2.5,
      "home": "6-6",
      "away": "9-4",
      "l10": "5-5",
@@ -1469,17 +1465,17 @@
      "abbr": "ORL",
      "w": 13,
      "l": 11,
-     "gb": 3.5,
+     "gb": 4.0,
      "home": "2-7",
      "away": "11-4",
-     "l10": "6-4",
+     "l10": "7-3",
      "strk": "W2"
     },
     {
      "abbr": "NYK",
      "w": 14,
      "l": 12,
-     "gb": 3.5,
+     "gb": 4.0,
      "home": "7-6",
      "away": "7-6",
      "l10": "4-6",
@@ -1488,78 +1484,78 @@
     {
      "abbr": "TOR",
      "w": 10,
-     "l": 14,
-     "gb": 6.5,
+     "l": 15,
+     "gb": 7.5,
      "home": "5-7",
-     "away": "5-7",
+     "away": "5-8",
      "l10": "5-5",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "abbr": "CHI",
      "w": 10,
      "l": 15,
-     "gb": 7.0,
+     "gb": 7.5,
      "home": "5-9",
      "away": "5-6",
      "l10": "6-4",
      "strk": "L1"
     },
     {
-     "abbr": "CLE",
-     "w": 10,
-     "l": 15,
-     "gb": 7.0,
-     "home": "7-7",
-     "away": "3-8",
-     "l10": "2-8",
-     "strk": "L3"
-    },
-    {
      "abbr": "IND",
      "w": 10,
      "l": 15,
-     "gb": 7.0,
+     "gb": 7.5,
      "home": "5-6",
      "away": "5-8",
      "l10": "5-5",
      "strk": "W1"
     },
     {
-     "abbr": "WAS",
-     "w": 9,
+     "abbr": "CLE",
+     "w": 10,
      "l": 16,
      "gb": 8.0,
-     "home": "4-8",
-     "away": "5-8",
-     "l10": "5-5",
-     "strk": "L1"
+     "home": "7-8",
+     "away": "3-8",
+     "l10": "2-8",
+     "strk": "L4"
     },
     {
      "abbr": "BKN",
      "w": 9,
      "l": 16,
-     "gb": 8.0,
+     "gb": 8.5,
      "home": "2-8",
      "away": "7-8",
      "l10": "6-4",
      "strk": "W1"
     },
     {
+     "abbr": "WAS",
+     "w": 9,
+     "l": 17,
+     "gb": 9.0,
+     "home": "4-8",
+     "away": "5-9",
+     "l10": "4-6",
+     "strk": "L2"
+    },
+    {
      "abbr": "CHA",
-     "w": 6,
+     "w": 7,
      "l": 17,
      "gb": 10.0,
-     "home": "4-8",
+     "home": "5-8",
      "away": "2-9",
-     "l10": "2-8",
-     "strk": "W1"
+     "l10": "3-7",
+     "strk": "W2"
     },
     {
      "abbr": "MIL",
      "w": 5,
      "l": 22,
-     "gb": 13.0,
+     "gb": 13.5,
      "home": "4-10",
      "away": "1-12",
      "l10": "4-6",
@@ -1664,7 +1660,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-15T11:17:04Z"
+  "updatedAt": "2026-12-16T11:14:26Z"
  },
  "roster": {
   "players": [
@@ -1694,7 +1690,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Ruled out Dec 14 vs Philadelphia; has missed 21 straight games. Sweeney said before that game that Banchero is continuing his ramp-up but only with non-contact work, and declined to say whether he is day-to-day or week-to-week (Jason Beede, Orlando Sentinel; NBC Sports). Sweeney said Dec 8 he is \"doing a little bit of both, but more on his own\" and returns \"whenever he's ready.\" No official timeline."
+    "statusNote": "Ruled out again Dec 16 vs Cleveland; still limited to non-contact work at practice (Jason Beede, Orlando Sentinel, via RotoWire). Sweeney declined Dec 14 to say whether he is day-to-day or week-to-week. No official timeline."
    },
    {
     "age": 25,
@@ -1722,7 +1718,7 @@
     "num": "22",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Missed Dec 14 vs Philadelphia, his first missed game this season. MRI Dec 13 confirmed the sprain; re-evaluation in 7 to 10 days (NBA.com)."
+    "statusNote": "Out for Dec 16 vs Cleveland after missing Dec 14 vs Philadelphia, his first missed game this season. MRI Dec 13 confirmed the sprain; re-evaluation in 7 to 10 days, around Dec 20 to 23 (NBA.com)."
    },
    {
     "age": 28,
@@ -1940,7 +1936,7 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Ruled out Dec 14 vs Philadelphia; no timetable. Did individual shooting drills after practice Dec 4 (Orlando Sentinel). Told the Sentinel Dec 1 a nerve problem in his left knee keeps setting him back, so he is not doing live play; he and Jeff Weltman both expect him to play this season. Has not played since March 3."
+    "statusNote": "Ruled out Dec 16 vs Cleveland; no timetable. Did individual shooting drills after practice Dec 4 (Orlando Sentinel). Told the Sentinel Dec 1 a nerve problem in his left knee keeps setting him back, so he is not doing live play; he and Jeff Weltman both expect him to play this season. Has not played since March 3."
    },
    {
     "age": 31,
@@ -2074,7 +2070,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Ruled out Dec 14 vs Philadelphia; has missed all 23 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
+    "statusNote": "Ruled out Dec 16 vs Cleveland; has missed all 24 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
    },
    {
     "age": 26,
@@ -2152,11 +2148,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Ruled out Dec 14 vs Philadelphia. Had a second procedure on his left ankle, reported Dec 10 by Jason Beede of the Orlando Sentinel after Nelson was seen using a scooter before the Bulls game; no return timeline. Sweeney said Dec 10 he is \"still going through the injury return-to-play protocol.\" Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
+    "statusNote": "Out Dec 16 vs Cleveland. Had a second procedure on his left ankle, reported Dec 10 by Jason Beede of the Orlando Sentinel; no return timeline. Sweeney said Dec 10 he is \"still going through the injury return-to-play protocol.\" Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 14)",
-  "updatedAt": "2026-12-15T11:17:04Z"
+  "updatedAt": "2026-12-16T11:14:26Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
