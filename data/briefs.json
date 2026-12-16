@@ -1,6 +1,49 @@
 {
  "items": [
   {
+   "d": "2026-12-15",
+   "createdAt": "2026-12-15T11:17:04Z",
+   "headline": "Magic sit sixth after 76ers rout; Cavs visit Wednesday on a back-to-back",
+   "summary": "Orlando (13-11) beat Philadelphia 133-101 on Monday to sweep the home-and-home and sits sixth in the East, 3.5 games behind Boston and Miami (both 17-8). Sean Sweeney said Monday that Paolo Banchero (right high ankle sprain) is still limited to non-contact work with no timeline, and Franz Wagner (left ankle sprain) awaits re-evaluation. Cleveland hosts San Antonio tonight, then plays at Orlando on Wednesday on the second night of a back-to-back.",
+   "bullets": [
+    {
+     "tag": "Game",
+     "text": "Magic 133, 76ers 101: Suggs 26 pts, 10 reb, 7 ast, his first career 20-and-10 game (StatMuse via ClutchPoints); Black 26 pts on 10-of-13 with 8 ast; Bane 18; da Silva 17; Bitadze a season-high 16 on 7-of-8. Orlando made 19 threes and outrebounded Philadelphia 49-25."
+    },
+    {
+     "tag": "Lineup",
+     "text": "Sweeney started Suggs, Bane, da Silva, Carter Jr. and Bitadze, with da Silva replacing Wagner. Black (26) and Porter Jr. (10) led the bench; Vucevic played 13 minutes."
+    },
+    {
+     "tag": "Health",
+     "text": "Sweeney said before Monday's game that Banchero is continuing his ramp-up with non-contact work, and declined to say whether he is day-to-day or week-to-week (Orlando Sentinel). Wagner's re-evaluation is due around Dec 20 to 23. Isaac, Penda and Nelson remain out."
+    },
+    {
+     "tag": "Standings",
+     "text": "After Monday: Boston and Miami 17-8, Philadelphia 18-9 (four straight losses), Atlanta 15-9, Detroit 15-10, Orlando 13-11, New York 14-12. The Magic are 2-7 at home and 11-4 on the road."
+    },
+    {
+     "tag": "Game",
+     "text": "LeBron James said the Magic \"look like they can win an NBA Championship\" against Philadelphia but that he does not think they can win a playoff series (HITC). Black called the win \"a good step in the right direction\" (TalkBasket)."
+    },
+    {
+     "tag": "Next game",
+     "text": "Tonight vs Cleveland, 7:00 PM, TV27, David Steele Night. The Cavs (10-15) are on a back-to-back after hosting the Spurs Tuesday. Line not yet posted."
+    }
+   ],
+   "recap": {
+    "title": "Magic 133, 76ers 101",
+    "text": "Orlando completed the home-and-home sweep without Wagner and Banchero, leading by as many as 34, making 19 threes and winning the boards 49-25. It was the Magic's second home win of the season and clinched the season series 2-1.",
+    "leaders": "Suggs 26 pts, 10 reb, 7 ast; Black 26 pts, 8 ast; Bane 18 pts; da Silva 17 pts; Bitadze 16 pts, 7 reb"
+   },
+   "preview": {
+    "title": "Wednesday vs Cavaliers, 7:00 PM, TV27",
+    "text": "David Steele Night at Kia Center, with a tribute after the first quarter. Cleveland (10-15, 3-8 on the road) plays the Spurs at home Tuesday night, so Orlando gets the Cavs on the second night of a back-to-back. Orlando won 118-105 in Cleveland on Dec 6 and is likely without Wagner and Banchero again.",
+    "line": "Line not yet posted"
+   },
+   "watch": "Wednesday vs Cleveland, 7:00 PM, TV27, then at Brooklyn Friday and at Atlanta Saturday. Wagner re-evaluation due around Dec 20 to 23."
+  },
+  {
    "d": "2026-12-14",
    "createdAt": "2026-12-14T11:15:00Z",
    "headline": "Wagner out 7 to 10 days with ankle sprain; Magic host 76ers tonight",
