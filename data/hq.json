@@ -2,13 +2,8 @@
  "meta": {
   "away": "11-4",
   "coach": "Sean Sweeney",
-  "home": "2-7",
+  "home": "2-8",
   "keyDates": [
-   {
-    "d": "2026-12-16",
-    "label": "David Steele Night",
-    "detail": "vs Cleveland, 7:00 PM. Tribute to the retired broadcaster after the first quarter"
-   },
    {
     "d": "2027-01-07",
     "label": "Kevin Porter Jr. contract guarantee date",
@@ -35,15 +30,15 @@
     "label": "Regular season ends"
    }
   ],
-  "l10": "7-3",
+  "l10": "6-4",
   "lastGame": {
-   "d": "2026-12-14",
-   "opp": "PHI",
+   "d": "2026-12-16",
+   "opp": "CLE",
    "ha": "H",
-   "us": 133,
-   "them": 101,
-   "wl": "W",
-   "label": "vs 76ers"
+   "us": 112,
+   "them": 130,
+   "wl": "L",
+   "label": "vs Cavaliers"
   },
   "lastSeason": {
    "l": 37,
@@ -51,53 +46,53 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 13-11 and sixth in the East, 4 games behind Boston; 2-7 at Kia Center, 11-4 on the road. Wagner and Banchero out. Tonight vs Cleveland, 7:00 PM, TV27.",
+  "phaseDetail": "Magic 13-12 after a 130-112 home loss to Cleveland; 2-8 at Kia Center, 11-4 on the road. Wagner and Banchero out. Friday at Brooklyn, 7:30 PM, TV27.",
   "record": {
    "w": 13,
-   "l": 11
+   "l": 12
   },
   "season": "2026-27",
   "standing": {
    "conf": 6,
    "div": 3
   },
-  "streak": "W2",
-  "updatedAt": "2026-12-17T02:31:15Z"
+  "streak": "L1",
+  "updatedAt": "2026-12-17T10:37:17Z"
  },
  "brief": {
-  "d": "2026-12-16",
-  "createdAt": "2026-12-16T11:14:26Z",
-  "headline": "Magic favored over skidding Cavaliers on David Steele Night",
-  "summary": "Orlando (13-11, sixth in the East) hosts Cleveland tonight at 7:00 PM on TV27, with a tribute to retired broadcaster David Steele after the first quarter. The Cavaliers (10-16) lost 117-113 to San Antonio on Tuesday, their fourth straight loss, and are on the second night of a back-to-back. Banchero, Wagner, Isaac, Penda and Nelson are all out again. DraftKings has the Magic as 3.5-point favorites.",
+  "d": "2026-12-17",
+  "createdAt": "2026-12-17T10:37:17Z",
+  "headline": "Magic fall 130-112 to Cleveland at home, face Brooklyn Friday",
+  "summary": "Orlando (13-12) fell 130-112 to Cleveland on David Steele Night, its eighth home loss and the Cavaliers' first win in five games. Cleveland shot 52% and scored 32 in the first quarter, and the Magic had 15 turnovers that led to 22 points. Banchero (22nd straight game) and Wagner (second straight) were out. Orlando visits Brooklyn Friday at 7:30 PM.",
   "bullets": [
    {
-    "tag": "Next game",
-    "text": "Tonight vs Cleveland, 7:00 PM, TV27 and DAZN. The Cavs lost 117-113 at home to the Spurs Tuesday as Victor Wembanyama scored 15 of San Antonio's last 16 points; James Harden had 24 and Donovan Mitchell 23 (ESPN). Cleveland has lost eight of nine and is 3-8 on the road."
-   },
-   {
-    "tag": "Odds",
-    "text": "DraftKings: ORL -3.5, total 217.5, moneyline ORL -161 / CLE +135 (via Covers)."
+    "tag": "Game",
+    "text": "Cleveland 130, Orlando 112. Bane scored 22 (7-of-11 from three), Porter Jr. had 15 pts and 6 ast, Suggs and Carter Jr. 11 each. Harden led all scorers with 26, Mobley had 24 and 12 reb (NBA.com)."
    },
    {
     "tag": "Health",
-    "text": "Banchero (right high ankle sprain), Isaac (left knee) and Penda (right hamstring) were ruled out Tuesday for tonight (RotoWire via ESPN); Banchero is still limited to non-contact work. Wagner (left ankle) stays out until his re-evaluation, due around Dec 20 to 23. Nelson remains out after a second ankle surgery."
-   },
-   {
-    "tag": "Lineup",
-    "text": "Sports Mole projects the same starters as Monday: Suggs, Bane, da Silva, Carter Jr. and Bitadze. Cleveland lists Nae'Qwan Tomlin (back) as out."
+    "text": "Banchero (right high ankle sprain) missed his 22nd straight game and Wagner (left ankle sprain) his second. No new return dates reported; Wagner's re-evaluation is still expected around Dec 20 to 23."
    },
    {
     "tag": "Standings",
-    "text": "Boston (18-8) leads the East after beating Washington Monday, with Miami 17-8 and Philadelphia 18-9 a half game back. Atlanta and Detroit are 15-10, Orlando 13-11 is sixth, and New York is 14-12. The Magic are 7-3 in their last 10."
+    "text": "Orlando is 13-12, with a 2-8 home record and 11-4 on the road. Bane said after the game the team lacked 'the appropriate edge'."
+   },
+   {
+    "tag": "Next game",
+    "text": "Friday at Brooklyn, 7:30 PM ET, TV27, starting a two-game trip that continues Saturday at Atlanta. Odds not yet confirmed."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Wednesday vs Cavaliers, 7:00 PM, TV27",
-   "text": "David Steele Night at Kia Center. Cleveland (10-16) lost 117-113 to San Antonio on Tuesday, its fourth straight loss and eighth in nine games, and plays the second night of a back-to-back; it is 3-8 on the road. Orlando won 118-105 in Cleveland on Dec 6 and is 2-7 at home, with Wagner, Banchero, Isaac, Penda and Nelson out.",
-   "line": "ORL -3.5, total 217.5, ML ORL -161 / CLE +135 (DraftKings)"
+  "recap": {
+   "title": "Cavaliers 130, Magic 112",
+   "text": "Cleveland scored 32 in the first quarter, shot 52% overall and 51% from three, and ended a four-game losing streak. Orlando turned the ball over 15 times (22 Cleveland points) and scored only 38 in the paint.",
+   "leaders": "Bane 22 pts, 7-of-11 3PT; Porter Jr. 15 pts, 6 ast; Suggs 11; Carter Jr. 11"
   },
-  "watch": "Tip at 7:00 PM on TV27. Then a road back-to-back: at Brooklyn Friday, 7:30 PM, and at Atlanta Saturday, 7:00 PM."
+  "preview": {
+   "title": "Friday at Nets, 7:30 PM, TV27",
+   "text": "First game of a two-game road trip; Orlando is 11-4 away from Kia Center. Banchero and Wagner remain out pending updates.",
+   "line": "Odds not yet posted"
+  },
+  "watch": "Friday at Brooklyn, 7:30 PM, then Saturday at Atlanta, 7:00 PM."
  },
  "schedule": {
   "cup": {
@@ -621,7 +616,13 @@
     "id": "r20261216",
     "note": "David Steele Night: tribute to the retired Magic broadcaster after the first quarter. Cleveland (10-16, 3-8 on the road) lost 117-113 at home to San Antonio Tuesday, its fourth straight loss and eighth in nine games, so this is the second night of a back-to-back; Harden 24 and Mitchell 23 vs the Spurs. Nae'Qwan Tomlin (low back stress reaction) is out. Orlando without Wagner, Banchero, Isaac, Penda and Nelson. Orlando won 118-105 in Cleveland Dec 6. DraftKings: ORL -3.5, total 217.5, ML ORL -161 / CLE +135.",
     "opp": "CLE",
-    "res": null,
+    "res": {
+     "us": 112,
+     "them": 130,
+     "wl": "L",
+     "ot": "",
+     "note": "Bane 22 pts (7-of-11 from three); Porter Jr. 15 pts, 6 ast; Suggs 11; Carter Jr. 11; da Silva 7 pts, 1-of-9 from three; 15 turnovers led to 22 Cleveland points; CLE shot 52% (51% from three), scored 32 in the first quarter; Harden 26, Mobley 24 pts, 12 reb, Mitchell 18, Allen 14; Wagner and Banchero out; ended CLE four-game skid"
+    },
     "t": "7:00 PM",
     "tag": "",
     "tv": "TV27, DAZN",
@@ -1409,7 +1410,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17 (ORL and CLE updated; other rows as of 12-16)",
    "rows": [
     {
      "abbr": "BOS",
@@ -1464,12 +1465,12 @@
     {
      "abbr": "ORL",
      "w": 13,
-     "l": 11,
+     "l": 12,
      "gb": 4.0,
-     "home": "2-7",
+     "home": "2-8",
      "away": "11-4",
-     "l10": "7-3",
-     "strk": "W2"
+     "l10": "6-4",
+     "strk": "L1"
     },
     {
      "abbr": "NYK",
@@ -1513,13 +1514,13 @@
     },
     {
      "abbr": "CLE",
-     "w": 10,
+     "w": 11,
      "l": 16,
      "gb": 8.0,
      "home": "7-8",
-     "away": "3-8",
-     "l10": "2-8",
-     "strk": "L4"
+     "away": "4-8",
+     "l10": "3-7",
+     "strk": "W1"
     },
     {
      "abbr": "BKN",
