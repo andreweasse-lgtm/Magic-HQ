@@ -46,24 +46,24 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 13-12 after a 130-112 home loss to Cleveland; 2-8 at Kia Center, 11-4 on the road. Wagner and Banchero out. Friday at Brooklyn, 7:30 PM, TV27.",
+  "phaseDetail": "Magic 13-12, 7th in the East, after a 130-112 home loss to Cleveland; 2-8 at Kia Center, 11-4 on the road. Wagner and Banchero out. Friday at Brooklyn, 7:30 PM, TV27.",
   "record": {
    "w": 13,
    "l": 12
   },
   "season": "2026-27",
   "standing": {
-   "conf": 6,
+   "conf": 7,
    "div": 3
   },
   "streak": "L1",
-  "updatedAt": "2026-12-17T10:37:17Z"
+  "updatedAt": "2026-12-17T11:12:51Z"
  },
  "brief": {
   "d": "2026-12-17",
-  "createdAt": "2026-12-17T10:37:17Z",
-  "headline": "Magic fall 130-112 to Cleveland at home, face Brooklyn Friday",
-  "summary": "Orlando (13-12) fell 130-112 to Cleveland on David Steele Night, its eighth home loss and the Cavaliers' first win in five games. Cleveland shot 52% and scored 32 in the first quarter, and the Magic had 15 turnovers that led to 22 points. Banchero (22nd straight game) and Wagner (second straight) were out. Orlando visits Brooklyn Friday at 7:30 PM.",
+  "createdAt": "2026-12-17T11:12:51Z",
+  "headline": "Magic fall 130-112 to Cleveland, slip to 7th in the East",
+  "summary": "Orlando (13-12) fell 130-112 to Cleveland on David Steele Night, its eighth home loss, and dropped to 7th in the East, one game behind the Knicks. Cleveland shot 52% and the Magic had 15 turnovers that led to 22 points. Banchero and Wagner were out again, and Carter Jr. briefly left with a left ankle issue before returning. Orlando visits Brooklyn Friday at 7:30 PM.",
   "bullets": [
    {
     "tag": "Game",
@@ -71,15 +71,19 @@
    },
    {
     "tag": "Health",
-    "text": "Banchero (right high ankle sprain) missed his 22nd straight game and Wagner (left ankle sprain) his second. No new return dates reported; Wagner's re-evaluation is still expected around Dec 20 to 23."
+    "text": "Banchero (right high ankle sprain) missed his 22nd straight game and Wagner (left ankle sprain) his second. Wagner's re-evaluation is still expected around Dec 20 to 23. Carter Jr. went to the locker room late in the second quarter holding his left ankle but returned early in the third (Orlando Sentinel)."
    },
    {
     "tag": "Standings",
-    "text": "Orlando is 13-12, with a 2-8 home record and 11-4 on the road. Bane said after the game the team lacked 'the appropriate edge'."
+    "text": "Orlando is 7th in the East at 13-12, one game behind New York (15-12) for 6th and 2.5 games ahead of Chicago and Indiana. Boston (19-8) has won seven straight (ESPN)."
+   },
+   {
+    "tag": "Rumor",
+    "text": "ClutchPoints' Brett Siegel reports Brooklyn views Banchero as a 'dream' trade target. Single-source report; nothing on Orlando's stance."
    },
    {
     "tag": "Next game",
-    "text": "Friday at Brooklyn, 7:30 PM ET, TV27, starting a two-game trip that continues Saturday at Atlanta. Odds not yet confirmed."
+    "text": "Friday at Brooklyn (9-17), 7:30 PM ET, TV27. The Nets lost 124-118 to Dallas Wednesday. Then Saturday at Atlanta, 7:00 PM. Odds not yet posted."
    }
   ],
   "recap": {
@@ -89,7 +93,7 @@
   },
   "preview": {
    "title": "Friday at Nets, 7:30 PM, TV27",
-   "text": "First game of a two-game road trip; Orlando is 11-4 away from Kia Center. Banchero and Wagner remain out pending updates.",
+   "text": "First game of a road back-to-back; Orlando is 11-4 away from Kia Center and won 113-111 in Brooklyn Nov 20. Brooklyn (9-17) is 2-9 at home and lists Moritz Wagner and Nolan Traore out. Banchero and Wagner remain out for Orlando pending updates.",
    "line": "Odds not yet posted"
   },
   "watch": "Friday at Brooklyn, 7:30 PM, then Saturday at Atlanta, 7:00 PM."
@@ -632,12 +636,12 @@
     "d": "2026-12-18",
     "ha": "A",
     "id": "r20261218",
-    "note": "",
+    "note": "Brooklyn (9-17, 2-9 at home) lost 124-118 to Dallas Wednesday, ending a three-game winning streak; Julius Randle 28, Mikel Brown Jr. 21 (AP via ESPN). Moritz Wagner (left knee management) and Nolan Traore (right hamstring) listed out (Hoops Nightly). Orlando won the first meeting 113-111 at Brooklyn Nov 20 on Wagner's fadeaway in NBA Cup play. Odds not yet posted. First of a road back-to-back.",
     "opp": "BKN",
     "res": null,
     "t": "7:30 PM",
     "tag": "",
-    "tv": "TV27",
+    "tv": "TV27, DAZN",
     "type": "reg"
    },
    {
@@ -1315,7 +1319,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-16T11:14:26Z"
+  "updatedAt": "2026-12-17T11:12:51Z"
  },
  "standings": {
   "division": {
@@ -1410,43 +1414,43 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-17 (ORL and CLE updated; other rows as of 12-16)",
+   "asOf": "2026-12-17",
    "rows": [
     {
      "abbr": "BOS",
-     "w": 18,
+     "w": 19,
      "l": 8,
      "gb": 0.0,
-     "home": "8-2",
+     "home": "9-2",
      "away": "10-6",
-     "l10": "7-3",
-     "strk": "W6"
-    },
-    {
-     "abbr": "MIA",
-     "w": 17,
-     "l": 8,
-     "gb": 0.5,
-     "home": "10-3",
-     "away": "7-5",
      "l10": "8-2",
-     "strk": "W3"
+     "strk": "W7"
     },
     {
      "abbr": "PHI",
      "w": 18,
      "l": 9,
-     "gb": 0.5,
+     "gb": 1.0,
      "home": "10-5",
      "away": "8-4",
      "l10": "4-6",
      "strk": "L4"
     },
     {
+     "abbr": "MIA",
+     "w": 17,
+     "l": 9,
+     "gb": 1.5,
+     "home": "10-3",
+     "away": "7-6",
+     "l10": "7-3",
+     "strk": "L1"
+    },
+    {
      "abbr": "ATL",
      "w": 15,
      "l": 10,
-     "gb": 2.5,
+     "gb": 3.0,
      "home": "6-5",
      "away": "9-5",
      "l10": "6-4",
@@ -1455,62 +1459,52 @@
     {
      "abbr": "DET",
      "w": 15,
-     "l": 10,
-     "gb": 2.5,
-     "home": "6-6",
+     "l": 11,
+     "gb": 3.5,
+     "home": "6-7",
      "away": "9-4",
      "l10": "5-5",
-     "strk": "L2"
+     "strk": "L3"
+    },
+    {
+     "abbr": "NYK",
+     "w": 15,
+     "l": 12,
+     "gb": 4.0,
+     "home": "7-6",
+     "away": "8-6",
+     "l10": "4-6",
+     "strk": "W2"
     },
     {
      "abbr": "ORL",
      "w": 13,
      "l": 12,
-     "gb": 4.0,
+     "gb": 5.0,
      "home": "2-8",
      "away": "11-4",
      "l10": "6-4",
      "strk": "L1"
     },
     {
-     "abbr": "NYK",
-     "w": 14,
-     "l": 12,
-     "gb": 4.0,
-     "home": "7-6",
-     "away": "7-6",
-     "l10": "4-6",
-     "strk": "W1"
-    },
-    {
-     "abbr": "TOR",
-     "w": 10,
-     "l": 15,
-     "gb": 7.5,
-     "home": "5-7",
-     "away": "5-8",
-     "l10": "5-5",
-     "strk": "L2"
-    },
-    {
      "abbr": "CHI",
-     "w": 10,
+     "w": 11,
      "l": 15,
      "gb": 7.5,
-     "home": "5-9",
+     "home": "6-9",
      "away": "5-6",
-     "l10": "6-4",
-     "strk": "L1"
+     "l10": "7-3",
+     "strk": "W1"
     },
     {
      "abbr": "IND",
-     "w": 10,
+     "w": 11,
      "l": 15,
      "gb": 7.5,
-     "home": "5-6",
+     "home": "6-6",
      "away": "5-8",
-     "l10": "5-5",
-     "strk": "W1"
+     "l10": "6-4",
+     "strk": "W2"
     },
     {
      "abbr": "CLE",
@@ -1519,48 +1513,58 @@
      "gb": 8.0,
      "home": "7-8",
      "away": "4-8",
-     "l10": "3-7",
+     "l10": "2-8",
      "strk": "W1"
+    },
+    {
+     "abbr": "TOR",
+     "w": 10,
+     "l": 16,
+     "gb": 8.5,
+     "home": "5-8",
+     "away": "5-8",
+     "l10": "4-6",
+     "strk": "L3"
     },
     {
      "abbr": "BKN",
      "w": 9,
-     "l": 16,
-     "gb": 8.5,
-     "home": "2-8",
+     "l": 17,
+     "gb": 9.5,
+     "home": "2-9",
      "away": "7-8",
      "l10": "6-4",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "abbr": "WAS",
      "w": 9,
-     "l": 17,
-     "gb": 9.0,
+     "l": 18,
+     "gb": 10.0,
      "home": "4-8",
-     "away": "5-9",
-     "l10": "4-6",
-     "strk": "L2"
+     "away": "5-10",
+     "l10": "3-7",
+     "strk": "L3"
     },
     {
      "abbr": "CHA",
-     "w": 7,
+     "w": 8,
      "l": 17,
      "gb": 10.0,
-     "home": "5-8",
+     "home": "6-8",
      "away": "2-9",
-     "l10": "3-7",
-     "strk": "W2"
+     "l10": "4-6",
+     "strk": "W3"
     },
     {
      "abbr": "MIL",
      "w": 5,
-     "l": 22,
-     "gb": 13.5,
+     "l": 23,
+     "gb": 14.5,
      "home": "4-10",
-     "away": "1-12",
-     "l10": "4-6",
-     "strk": "L4"
+     "away": "1-13",
+     "l10": "3-7",
+     "strk": "L5"
     }
    ]
   },
@@ -1661,7 +1665,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-16T11:14:26Z"
+  "updatedAt": "2026-12-17T11:12:51Z"
  },
  "roster": {
   "players": [
@@ -1699,7 +1703,7 @@
     "cur": {
      "gp": 23,
      "pts": 24.7,
-     "reb": 6.7,
+     "reb": 6.8,
      "ast": 7.7,
      "fg": 0.476
     },
@@ -1725,11 +1729,11 @@
     "age": 28,
     "contract": "$39.4M. Signed through 2028-29",
     "cur": {
-     "gp": 23,
-     "pts": 18.8,
+     "gp": 24,
+     "pts": 18.9,
      "reb": 3.6,
      "ast": 3.0,
-     "fg": 0.433
+     "fg": 0.438
     },
     "exp": "6",
     "ht": "6-6",
@@ -1753,11 +1757,11 @@
     "age": 25,
     "contract": "$32.4M. Signed through 2029-30",
     "cur": {
-     "gp": 16,
+     "gp": 17,
      "pts": 10.5,
-     "reb": 5.6,
-     "ast": 4.6,
-     "fg": 0.386
+     "reb": 5.4,
+     "ast": 4.7,
+     "fg": 0.371
     },
     "exp": "5",
     "ht": "6-5",
@@ -1781,11 +1785,11 @@
     "age": 22,
     "contract": "$10.1M. Final rookie-scale year. No extension; restricted free agent in 2027",
     "cur": {
-     "gp": 20,
-     "pts": 14.1,
-     "reb": 5.2,
-     "ast": 5.4,
-     "fg": 0.444
+     "gp": 21,
+     "pts": 13.7,
+     "reb": 5.0,
+     "ast": 5.2,
+     "fg": 0.434
     },
     "exp": "3",
     "ht": "6-7",
@@ -1809,11 +1813,11 @@
     "age": 27,
     "contract": "$18.1M. Through 2028-29 (team option in 2028-29)",
     "cur": {
-     "gp": 24,
-     "pts": 12.2,
+     "gp": 25,
+     "pts": 12.1,
      "reb": 8.8,
-     "ast": 1.5,
-     "fg": 0.556
+     "ast": 1.4,
+     "fg": 0.559
     },
     "exp": "8",
     "ht": "6-10",
@@ -1831,17 +1835,17 @@
     "num": "34",
     "pos": "C-F",
     "status": "Healthy",
-    "statusNote": ""
+    "statusNote": "Left late in the second quarter Dec 16 vs Cleveland holding his left ankle, then returned early in the third and finished with 11 pts, 8 reb in 21 min (Orlando Sentinel). No injury designation reported."
    },
    {
     "age": 35,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 21,
-     "pts": 3.8,
+     "gp": 22,
+     "pts": 4.2,
      "reb": 3.6,
      "ast": 1.1,
-     "fg": 0.37
+     "fg": 0.393
     },
     "exp": "15",
     "ht": "6-9",
@@ -1865,11 +1869,11 @@
     "age": 25,
     "contract": "$4.0M. 2027-28 team option ($6.1M) exercised Oct 21; signed through 2027-28",
     "cur": {
-     "gp": 22,
-     "pts": 14.5,
-     "reb": 3.7,
+     "gp": 23,
+     "pts": 14.1,
+     "reb": 3.6,
      "ast": 1.6,
-     "fg": 0.485
+     "fg": 0.476
     },
     "exp": "2",
     "ht": "6-8",
@@ -1893,11 +1897,11 @@
     "age": 27,
     "contract": "$7.6M. Final year, UFA 2027",
     "cur": {
-     "gp": 22,
-     "pts": 5.4,
-     "reb": 5.4,
-     "ast": 1.0,
-     "fg": 0.636
+     "gp": 23,
+     "pts": 5.5,
+     "reb": 5.6,
+     "ast": 0.9,
+     "fg": 0.609
     },
     "exp": "7",
     "ht": "6-11",
@@ -1943,11 +1947,11 @@
     "age": 31,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 19,
-     "pts": 4.6,
+     "gp": 20,
+     "pts": 4.8,
      "reb": 1.1,
-     "ast": 1.5,
-     "fg": 0.4
+     "ast": 1.6,
+     "fg": 0.407
     },
     "exp": "8",
     "ht": "6-0",
@@ -1987,11 +1991,11 @@
      "fg": 0.465
     },
     "cur": {
-     "gp": 5,
-     "pts": 10.6,
+     "gp": 6,
+     "pts": 11.3,
      "reb": 4.0,
-     "ast": 2.0,
-     "fg": 0.471
+     "ast": 2.7,
+     "fg": 0.524
     },
     "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily). Grew up in Seattle with Banchero, who said Nov 29 that teammates have embraced him and \"he loves to play defense\" (Orlando Sentinel). Debuted Dec 2 at Dallas: 0 points on 0-of-5, 5 rebounds, 3 assists in 13 minutes off the bench."
    },
@@ -1999,11 +2003,11 @@
     "age": 27,
     "contract": "$2.6M. Not fully guaranteed until Jan 10",
     "cur": {
-     "gp": 19,
-     "pts": 4.1,
-     "reb": 2.3,
+     "gp": 20,
+     "pts": 3.9,
+     "reb": 2.2,
      "ast": 0.3,
-     "fg": 0.394
+     "fg": 0.388
     },
     "exp": "4",
     "ht": "6-7",
@@ -2027,11 +2031,11 @@
     "age": 20,
     "contract": "$3.1M rookie scale. 2027-28 team option ($3.3M) exercised Oct 21",
     "cur": {
-     "gp": 17,
+     "gp": 18,
      "pts": 4.4,
      "reb": 1.3,
-     "ast": 1.6,
-     "fg": 0.349
+     "ast": 1.7,
+     "fg": 0.364
     },
     "exp": "1",
     "ht": "6-1",
@@ -2077,11 +2081,11 @@
     "age": 26,
     "contract": "Two-way (final year of eligibility)",
     "cur": {
-     "gp": 5,
-     "pts": 1.8,
+     "gp": 6,
+     "pts": 2.0,
      "reb": 1.0,
-     "ast": 0.4,
-     "fg": 0.571
+     "ast": 0.3,
+     "fg": 0.625
     },
     "exp": "3",
     "ht": "6-10",
@@ -2105,11 +2109,11 @@
     "age": 28,
     "contract": "Two-way, year 2",
     "cur": {
-     "gp": 12,
-     "pts": 1.4,
-     "reb": 1.8,
+     "gp": 13,
+     "pts": 1.3,
+     "reb": 1.6,
      "ast": 0.6,
-     "fg": 0.389
+     "fg": 0.368
     },
     "exp": "1",
     "ht": "6-6",
@@ -2152,8 +2156,8 @@
     "statusNote": "Out Dec 16 vs Cleveland. Had a second procedure on his left ankle, reported Dec 10 by Jason Beede of the Orlando Sentinel; no return timeline. Sweeney said Dec 10 he is \"still going through the injury return-to-play protocol.\" Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
    }
   ],
-  "statsLabel": "2026-27 per game (through Dec 14)",
-  "updatedAt": "2026-12-16T11:14:26Z"
+  "statsLabel": "2026-27 per game (through Dec 16)",
+  "updatedAt": "2026-12-17T11:12:51Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
