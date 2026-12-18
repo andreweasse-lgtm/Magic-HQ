@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "d": "2026-12-17",
+   "createdAt": "2026-12-17T11:12:51Z",
+   "headline": "Magic fall 130-112 to Cleveland, slip to 7th in the East",
+   "summary": "Orlando (13-12) fell 130-112 to Cleveland on David Steele Night, its eighth home loss, and dropped to 7th in the East, one game behind the Knicks. Cleveland shot 52% and the Magic had 15 turnovers that led to 22 points. Banchero and Wagner were out again, and Carter Jr. briefly left with a left ankle issue before returning. Orlando visits Brooklyn Friday at 7:30 PM.",
+   "bullets": [
+    {
+     "tag": "Game",
+     "text": "Cleveland 130, Orlando 112. Bane scored 22 (7-of-11 from three), Porter Jr. had 15 pts and 6 ast, Suggs and Carter Jr. 11 each. Harden led all scorers with 26, Mobley had 24 and 12 reb (NBA.com)."
+    },
+    {
+     "tag": "Health",
+     "text": "Banchero (right high ankle sprain) missed his 22nd straight game and Wagner (left ankle sprain) his second. Wagner's re-evaluation is still expected around Dec 20 to 23. Carter Jr. went to the locker room late in the second quarter holding his left ankle but returned early in the third (Orlando Sentinel)."
+    },
+    {
+     "tag": "Standings",
+     "text": "Orlando is 7th in the East at 13-12, one game behind New York (15-12) for 6th and 2.5 games ahead of Chicago and Indiana. Boston (19-8) has won seven straight (ESPN)."
+    },
+    {
+     "tag": "Rumor",
+     "text": "ClutchPoints' Brett Siegel reports Brooklyn views Banchero as a 'dream' trade target. Single-source report; nothing on Orlando's stance."
+    },
+    {
+     "tag": "Next game",
+     "text": "Friday at Brooklyn (9-17), 7:30 PM ET, TV27. The Nets lost 124-118 to Dallas Wednesday. Then Saturday at Atlanta, 7:00 PM. Odds not yet posted."
+    }
+   ],
+   "recap": {
+    "title": "Cavaliers 130, Magic 112",
+    "text": "Cleveland scored 32 in the first quarter, shot 52% overall and 51% from three, and ended a four-game losing streak. Orlando turned the ball over 15 times (22 Cleveland points) and scored only 38 in the paint.",
+    "leaders": "Bane 22 pts, 7-of-11 3PT; Porter Jr. 15 pts, 6 ast; Suggs 11; Carter Jr. 11"
+   },
+   "preview": {
+    "title": "Friday at Nets, 7:30 PM, TV27",
+    "text": "First game of a road back-to-back; Orlando is 11-4 away from Kia Center and won 113-111 in Brooklyn Nov 20. Brooklyn (9-17) is 2-9 at home and lists Moritz Wagner and Nolan Traore out. Banchero and Wagner remain out for Orlando pending updates.",
+    "line": "Odds not yet posted"
+   },
+   "watch": "Friday at Brooklyn, 7:30 PM, then Saturday at Atlanta, 7:00 PM."
+  },
+  {
    "d": "2026-12-16",
    "createdAt": "2026-12-16T11:14:26Z",
    "headline": "Magic favored over skidding Cavaliers on David Steele Night",
