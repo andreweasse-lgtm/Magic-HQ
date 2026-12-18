@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "2026-12-17-magic-visit-nets-to-shake-off-cavs-loss",
+   "d": "2026-12-17",
+   "cat": "Game",
+   "headline": "Magic visit Nets aiming to shake off loss to Cavaliers",
+   "summary": "Kevin Porter Jr. said Orlando came out \"a little too complacent\" in Wednesday's 130-112 loss to Cleveland, and Desmond Bane said \"attitude and our preparation is all we have.\" Suggs and Black shot a combined 3-for-19 in that game; the Magic play at Brooklyn Friday and at Atlanta Saturday.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-visit-nets-try-shake-213700150.html",
+   "flag": null,
+   "addedAt": "2026-12-18T11:12:41Z"
+  },
+  {
    "id": "2026-12-17-cavaliers-beat-magic-130-112-on-steele-night",
    "d": "2026-12-17",
    "cat": "Game",
@@ -2881,50 +2892,6 @@
    "flag": null,
    "addedAt": "2026-09-23T00:47:00Z",
    "id": "2026-09-19-five-position-battles-facing-sweeney"
-  },
-  {
-   "d": "2026-09-18",
-   "cat": "Team/Business",
-   "headline": "Magic drop to 21st in ESPN's three-year outlook",
-   "summary": "They were 7th a year ago. ESPN cites five players earning over $20M, luxury-tax pressure and no playoff series win for the Banchero-Wagner core.",
-   "source": "Magic On SI",
-   "url": "https://www.si.com/nba/magic/onsi/why-magic-plummeted-in-recent-three-year-outlook-rankings-01m2r0kkkb03",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-18-magic-drop-to-21st-in-espn-s-three-year-"
-  },
-  {
-   "d": "2026-09-18",
-   "cat": "G League",
-   "headline": "Osceola Magic hire Ronnie Burrell as head coach",
-   "summary": "The 2023 G League Coach of the Year and former Blazers and Nets assistant replaces Dylan Murphy. Osceola opens Nov 8.",
-   "source": "Orlando Sentinel",
-   "url": "https://sports.yahoo.com/articles/osceola-magic-hire-nba-assistant-145100029.html",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-18-osceola-magic-hire-ronnie-burrell-as-hea"
-  },
-  {
-   "d": "2026-09-18",
-   "cat": "G League",
-   "headline": "Osceola trade for Ricky Council IV's returning-player rights",
-   "summary": "Osceola sent Phillip Wheeler's rights and a 2027 G League first-round pick to Rio Grande Valley.",
-   "source": "Last Word On Sports",
-   "url": "https://lastwordonsports.com/basketball/2026/09/18/magic-ricky-council/",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-18-osceola-trade-for-ricky-council-iv-s-ret"
-  },
-  {
-   "d": "2026-09-18",
-   "cat": "Contract",
-   "headline": "Still no Anthony Black extension",
-   "summary": "The deadline is Oct 19. Keyonte George's 5-year, $157.5M deal is the comparable most cited. Reports conflict on whether a deal is likely.",
-   "source": "Orlando Magic Daily",
-   "url": "https://orlandomagicdaily.com/anthony-black-orlando-magic-watching-extension-market",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-18-still-no-anthony-black-extension"
   }
  ]
 }
