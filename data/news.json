@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "2026-12-19-hawks-rule-out-six-including-jalen-johnson",
+   "d": "2026-12-19",
+   "cat": "Game",
+   "headline": "Hawks rule out six, including Jalen Johnson and McCollum, vs Magic",
+   "summary": "Atlanta listed Jalen Johnson (ankle sprain), CJ McCollum (calf), Aaron Wiggins (Achilles), Mouhamed Gueye (foot), Asa Newell (toe) and Henri Veesaar (ACL) as out for Saturday's game against Orlando.",
+   "source": "HEAVY (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/atlanta-hawks-crowded-injury-report-021727977.html",
+   "flag": null,
+   "addedAt": "2026-12-19T11:13:45Z"
+  },
+  {
+   "id": "2026-12-19-vucevic-makes-first-magic-start-since-2021",
+   "d": "2026-12-19",
+   "cat": "Player",
+   "headline": "Vucevic makes first Magic start since 2021 in win at Brooklyn",
+   "summary": "With Carter Jr. out, Nikola Vucevic started next to Goga Bitadze in a two-big lineup, his first Orlando start since March 24, 2021. Bitadze had his first double-double of the season and the Magic outscored Brooklyn 46-24 in the paint. Suggs was the first Magic player to score 40 since Banchero's 43 in March 2025.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/beede-breakdown-magic-escape-brooklyn-031200994.html",
+   "flag": null,
+   "addedAt": "2026-12-19T11:13:45Z"
+  },
+  {
    "id": "2026-12-19-suggs-scores-45-magic-beat-nets-101-97",
    "d": "2026-12-19",
    "cat": "Game",
@@ -10,6 +32,17 @@
    "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261218_ORL@BKN/",
    "flag": null,
    "addedAt": "2026-12-19T09:40:56Z"
+  },
+  {
+   "id": "2026-12-18-carter-jr-ruled-out-at-brooklyn-with-left",
+   "d": "2026-12-18",
+   "cat": "Injury",
+   "headline": "Carter Jr. ruled out at Brooklyn with left ankle sprain",
+   "summary": "Wendell Carter Jr. was added to the injury report as questionable Friday afternoon and ruled out at 6:15 PM with a left ankle sprain. He joined Banchero, Franz Wagner, Isaac, Penda and Nelson on the sidelines.",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/brooklyn-nets/orlando-magic-vs-brooklyn-nets-injury-report-december-18-2026",
+   "flag": null,
+   "addedAt": "2026-12-19T11:13:45Z"
   },
   {
    "id": "2026-12-17-magic-visit-nets-to-shake-off-cavs-loss",
@@ -2881,28 +2914,6 @@
    "flag": null,
    "addedAt": "2026-09-23T00:47:00Z",
    "id": "2026-09-21-preseason-power-rankings-ringer-15th-yah"
-  },
-  {
-   "d": "2026-09-19",
-   "cat": "Player",
-   "headline": "Banchero details summer work with Kevin Durant",
-   "summary": "Footwork, shotmaking, post-ups and finishing at game speed with trainer Adam Harrington. Banchero called it the hardest he has worked in an offseason.",
-   "source": "Magic On SI",
-   "url": "https://www.si.com/nba/magic/onsi/paolo-banchero-shines-light-on-skills-honed-with-kevin-durant-this-summer-01m2v4nxw3f0",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-19-banchero-details-summer-work-with-kevin-"
-  },
-  {
-   "d": "2026-09-19",
-   "cat": "Coaching",
-   "headline": "Five position battles facing Sweeney",
-   "summary": "Starting center (Carter Jr. vs Vucevic), Penda vs da Silva, Nelson vs Isaac, Jase Richardson vs Jevon Carter, and whether Suggs keeps the starting point guard job over Black.",
-   "source": "Magic On SI",
-   "url": "https://www.si.com/nba/magic/onsi/5-position-battle-questions-the-orlando-magic-still-must-answer-01m2wtzrg52a",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-19-five-position-battles-facing-sweeney"
   }
  ]
 }
