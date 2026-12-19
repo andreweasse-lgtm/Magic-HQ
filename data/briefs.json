@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "d": "2026-12-18",
+   "createdAt": "2026-12-18T11:12:41Z",
+   "headline": "Magic at Brooklyn tonight without Banchero and Wagner",
+   "summary": "Orlando (13-12, 7th in the East) visits Brooklyn (9-17) tonight at 7:30 PM ET on TV27, the first game of a road back-to-back. Banchero (right high ankle sprain) and Franz Wagner (left ankle sprain) are out, along with Isaac, Penda and Nelson. Orlando is about a 2.5- to 3.5-point favorite. Saturday's opponent, Atlanta, won 122-115 at Denver last night.",
+   "bullets": [
+    {
+     "tag": "Health",
+     "text": "Banchero and Franz Wagner are out tonight; injury trackers list Dec 23 as the earliest return for each. Isaac (knee), Penda (hamstring) and Nelson (ankle) are also out."
+    },
+    {
+     "tag": "Next game",
+     "text": "Tonight at Brooklyn, 7:30 PM ET, TV27. Nets center Moritz Wagner is probable (left knee management) per Nets Wire; Nolan Traore (hamstring) is out. Orlando won 113-111 in Brooklyn Nov 20."
+    },
+    {
+     "tag": "Odds",
+     "text": "MyBookie: ORL -2.5, total 214.5, moneyline ORL -148 / BKN +122 (via Capper's Picks). Other previews show ORL -3.5."
+    },
+    {
+     "tag": "Game",
+     "text": "After Wednesday's 130-112 loss to Cleveland, Porter Jr. said the team came out \"a little too complacent\" and Bane said \"attitude and our preparation is all we have\" (Orlando Sentinel)."
+    },
+    {
+     "tag": "Standings",
+     "text": "Philadelphia beat Dallas and Atlanta won at Denver Thursday. Orlando stays 7th, 5 games behind Boston and 2.5 behind 4th-place Atlanta."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Tonight at Nets, 7:30 PM, TV27",
+    "text": "First game of a road back-to-back. Orlando is 11-4 on the road; Brooklyn is 9-17 and 2-9 at home. Projected Magic starters vary by preview with Banchero and Wagner out.",
+    "line": "ORL -2.5, total 214.5, ML -148 (MyBookie)"
+   },
+   "watch": "Tonight at Brooklyn, 7:30 PM, then Saturday at Atlanta (16-10), 7:00 PM. Wagner re-evaluation around Dec 20 to 23."
+  },
+  {
    "d": "2026-12-17",
    "createdAt": "2026-12-17T11:12:51Z",
    "headline": "Magic fall 130-112 to Cleveland, slip to 7th in the East",

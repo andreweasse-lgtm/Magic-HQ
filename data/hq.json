@@ -1,6 +1,6 @@
 {
  "meta": {
-  "away": "11-4",
+  "away": "12-4",
   "coach": "Sean Sweeney",
   "home": "2-8",
   "keyDates": [
@@ -32,13 +32,13 @@
   ],
   "l10": "6-4",
   "lastGame": {
-   "d": "2026-12-16",
-   "opp": "CLE",
-   "ha": "H",
-   "us": 112,
-   "them": 130,
-   "wl": "L",
-   "label": "vs Cavaliers"
+   "d": "2026-12-18",
+   "opp": "BKN",
+   "ha": "A",
+   "us": 101,
+   "them": 97,
+   "wl": "W",
+   "label": "at Nets"
   },
   "lastSeason": {
    "l": 37,
@@ -46,9 +46,9 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 13-12, 7th in the East, after a 130-112 home loss to Cleveland; 2-8 at Kia Center, 11-4 on the road. Wagner and Banchero out. Tonight at Brooklyn, 7:30 PM, TV27.",
+  "phaseDetail": "Magic 14-12 after a 101-97 win at Brooklyn behind Suggs' career-high 45; 2-8 at Kia Center, 12-4 on the road. Banchero and Wagner out. Tonight at Atlanta, 7:00 PM, TV27.",
   "record": {
-   "w": 13,
+   "w": 14,
    "l": 12
   },
   "season": "2026-27",
@@ -56,43 +56,47 @@
    "conf": 7,
    "div": 3
   },
-  "streak": "L1",
-  "updatedAt": "2026-12-19T01:24:02Z"
+  "streak": "W1",
+  "updatedAt": "2026-12-19T09:40:56Z"
  },
  "brief": {
-  "d": "2026-12-18",
-  "createdAt": "2026-12-18T11:12:41Z",
-  "headline": "Magic at Brooklyn tonight without Banchero and Wagner",
-  "summary": "Orlando (13-12, 7th in the East) visits Brooklyn (9-17) tonight at 7:30 PM ET on TV27, the first game of a road back-to-back. Banchero (right high ankle sprain) and Franz Wagner (left ankle sprain) are out, along with Isaac, Penda and Nelson. Orlando is about a 2.5- to 3.5-point favorite. Saturday's opponent, Atlanta, won 122-115 at Denver last night.",
+  "d": "2026-12-19",
+  "createdAt": "2026-12-19T09:40:56Z",
+  "headline": "Suggs scores 45 as Magic beat Nets 101-97; Atlanta tonight",
+  "summary": "Jalen Suggs scored a career-high 45 points and hit the go-ahead jumper in a 101-97 win at Brooklyn Friday, moving Orlando to 14-12. The Magic played without Banchero, Franz Wagner and reportedly Wendell Carter Jr. They finish the road back-to-back tonight at Atlanta (16-10), 7:00 PM ET on TV27.",
   "bullets": [
    {
-    "tag": "Health",
-    "text": "Banchero and Franz Wagner are out tonight; injury trackers list Dec 23 as the earliest return for each. Isaac (knee), Penda (hamstring) and Nelson (ankle) are also out."
-   },
-   {
-    "tag": "Next game",
-    "text": "Tonight at Brooklyn, 7:30 PM ET, TV27. Nets center Moritz Wagner is probable (left knee management) per Nets Wire; Nolan Traore (hamstring) is out. Orlando won 113-111 in Brooklyn Nov 20."
-   },
-   {
-    "tag": "Odds",
-    "text": "MyBookie: ORL -2.5, total 214.5, moneyline ORL -148 / BKN +122 (via Capper's Picks). Other previews show ORL -3.5."
-   },
-   {
     "tag": "Game",
-    "text": "After Wednesday's 130-112 loss to Cleveland, Porter Jr. said the team came out \"a little too complacent\" and Bane said \"attitude and our preparation is all we have\" (Orlando Sentinel)."
+    "text": "Suggs shot 17-of-28 for 45 points with 7 rebounds and 7 assists. With the score tied at 95 he hit a 10-footer off a Bane assist, then sealed it at the line (CBS Sports)."
+   },
+   {
+    "tag": "Health",
+    "text": "Banchero and Franz Wagner (ankle) were out again, and CBS lists Wendell Carter Jr. (ankle) as out Friday. Isaac, Penda and Nelson also remain out. Check tonight's injury report for Carter."
+   },
+   {
+    "tag": "Lineup",
+    "text": "Bane and da Silva added 12 each and Bitadze had 11 points and 12 rebounds. Orlando trailed 56-53 at the half."
    },
    {
     "tag": "Standings",
-    "text": "Philadelphia beat Dallas and Atlanta won at Denver Thursday. Orlando stays 7th, 5 games behind Boston and 2.5 behind 4th-place Atlanta."
+    "text": "Orlando is 14-12 and 12-4 on the road, still 7th in the East. Brooklyn fell to 9-18."
+   },
+   {
+    "tag": "Next game",
+    "text": "Tonight at Atlanta, 7:00 PM ET, TV27. I could not confirm a posted line this morning."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Tonight at Nets, 7:30 PM, TV27",
-   "text": "First game of a road back-to-back. Orlando is 11-4 on the road; Brooklyn is 9-17 and 2-9 at home. Projected Magic starters vary by preview with Banchero and Wagner out.",
-   "line": "ORL -2.5, total 214.5, ML -148 (MyBookie)"
+  "recap": {
+   "title": "Magic 101, Nets 97",
+   "text": "Orlando trailed 56-53 at the half, then won on Suggs' late jumper and free throws. The Magic made 20 free throws to Brooklyn's 14.",
+   "leaders": "Suggs 45 pts, 7 reb, 7 ast; Bane 12 pts; da Silva 12 pts; Bitadze 11 pts, 12 reb"
   },
-  "watch": "Tonight at Brooklyn, 7:30 PM, then Saturday at Atlanta (16-10), 7:00 PM. Wagner re-evaluation around Dec 20 to 23."
+  "preview": {
+   "title": "Tonight at Hawks, 7:00 PM, TV27",
+   "text": "Second night of a road back-to-back. Atlanta is 16-10 and won 122-115 at Denver Thursday.",
+   "line": "Line not yet confirmed"
+  },
+  "watch": "Tonight at Atlanta, 7:00 PM, then Monday vs Sacramento. Banchero and Wagner return window is around Dec 23."
  },
  "schedule": {
   "cup": {
@@ -634,7 +638,13 @@
     "id": "r20261218",
     "note": "Brooklyn (9-17, 2-9 at home) lost 124-118 to Dallas Wednesday, ending a three-game winning streak; Julius Randle 28, Mikel Brown Jr. 21 (AP via ESPN). Moritz Wagner (left knee management) probable per Nets Wire; Nolan Traore (right hamstring) out. Orlando without Banchero, Franz Wagner, Isaac, Penda and Nelson. Orlando won the first meeting 113-111 at Brooklyn Nov 20 on Wagner's fadeaway in NBA Cup play. MyBookie: ORL -2.5, total 214.5, ML ORL -148 / BKN +122. First of a road back-to-back.",
     "opp": "BKN",
-    "res": null,
+    "res": {
+     "us": 101,
+     "them": 97,
+     "wl": "W",
+     "ot": "",
+     "note": "Suggs career-high 45 pts (17-of-28), 7 reb, 7 ast, go-ahead 10-footer off a Bane assist with the game tied at 95 and free throws in the final 30 sec; Bane and da Silva 12 each; Bitadze 11 pts, 12 reb; Randle 24 pts, 9 reb and Brown Jr. 20 for BKN; trailed 56-53 at the half; 20 FTs to 14; Banchero and Franz Wagner out"
+    },
     "t": "7:30 PM",
     "tag": "",
     "tv": "TV27, DAZN",
@@ -1410,7 +1420,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-18",
+   "asOf": "2026-12-19",
    "rows": [
     {
      "abbr": "BOS",
@@ -1474,13 +1484,13 @@
     },
     {
      "abbr": "ORL",
-     "w": 13,
+     "w": 14,
      "l": 12,
      "gb": 5.0,
      "home": "2-8",
-     "away": "11-4",
+     "away": "12-4",
      "l10": "6-4",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "abbr": "CHI",
@@ -1525,12 +1535,12 @@
     {
      "abbr": "BKN",
      "w": 9,
-     "l": 17,
+     "l": 18,
      "gb": 9.5,
      "home": "2-9",
      "away": "7-8",
      "l10": "6-4",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "abbr": "WAS",
@@ -1817,7 +1827,7 @@
     },
     "exp": "8",
     "ht": "6-10",
-    "injury": "",
+    "injury": "Ankle",
     "kind": "Standard",
     "last": {
      "ast": 2,
@@ -1830,8 +1840,8 @@
     "note": "Competing with Vucevic for the starting center spot. Had 27 points and 13 rebounds on 10-of-12 shooting Nov 5 at Phoenix. Had 11 points and 10 rebounds Nov 29 at Detroit.",
     "num": "34",
     "pos": "C-F",
-    "status": "Healthy",
-    "statusNote": "Left late in the second quarter Dec 16 vs Cleveland holding his left ankle, then returned early in the third and finished with 11 pts, 8 reb in 21 min (Orlando Sentinel). No injury designation reported."
+    "status": "Day-to-day",
+    "statusNote": "Reported out for the Dec 18 game at Brooklyn with an ankle injury (CBS Sports recap); status for Atlanta unconfirmed"
    },
    {
     "age": 35,
