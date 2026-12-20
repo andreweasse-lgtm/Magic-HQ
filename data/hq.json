@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 14-13 after a 99-91 loss at Atlanta ended their six-game road win streak (12-5 away, 2-8 home). Next: Monday vs Sacramento, 7:00 PM, TV27. Banchero and Wagner out; Carter Jr. was ejected Saturday.",
+  "phaseDetail": "Magic 14-13, 7th in the East, after a 99-91 loss at Atlanta ended a six-game road win streak (12-5 away, 2-8 home). Next: Monday vs Sacramento, 7:00 PM, TV27. Bitadze (shoulder) has an MRI Sunday; Banchero and Wagner out.",
   "record": {
    "w": 14,
    "l": 13
@@ -57,38 +57,46 @@
    "div": 3
   },
   "streak": "L1",
-  "updatedAt": "2026-12-20T09:50:00Z"
+  "updatedAt": "2026-12-20T11:13:45Z"
  },
  "brief": {
   "d": "2026-12-20",
-  "createdAt": "2026-12-20T09:50:00Z",
-  "headline": "Magic fall 99-91 at Atlanta; Carter Jr. ejected",
-  "summary": "Orlando (14-13) lost 99-91 at Atlanta Saturday, ending a six-game road winning streak. The Magic cut a 12-point deficit to two in the fourth quarter, but Nickeil Alexander-Walker answered, and Wendell Carter Jr. was ejected with 4:54 left. Banchero and Franz Wagner remain out. Sacramento visits Monday at 7:00 PM ET on TV27.",
+  "createdAt": "2026-12-20T11:13:45Z",
+  "headline": "Bitadze hurts shoulder in 99-91 loss at Atlanta; Kings visit Monday",
+  "summary": "Orlando (14-13) lost 99-91 at Atlanta Saturday, ending a six-game road winning streak. Goga Bitadze left in the fourth quarter with a left shoulder strain and is due for an MRI Sunday, per Jason Beede of the Orlando Sentinel. Wendell Carter Jr. was ejected with 4:54 left, and Banchero and Franz Wagner remain out. Sacramento (4-22) visits Monday at 7:00 PM on TV27.",
   "bullets": [
    {
-    "tag": "Game",
-    "text": "Alexander-Walker scored 24 for Atlanta. Bane had 22 for Orlando, and Suggs added 21 points and 9 rebounds a night after his 45 at Brooklyn."
+    "tag": "Health",
+    "text": "Bitadze hurt his left shoulder chasing a loose ball early in the fourth and was ruled out for the rest of the game (4 pts, 12 reb in 23 min). The team said he will be re-evaluated in Orlando; Beede reported an MRI is set for Sunday."
    },
    {
     "tag": "Health",
-    "text": "Carter Jr. got a second technical after a skirmish with Lu Dort and was ejected; he finished with 7 points and 10 rebounds. Banchero and Wagner (ankles) were out; Wagner re-evaluation window is Dec 20 to 23."
+    "text": "Carter Jr. played 35 minutes on his sprained left ankle before a second technical, after a skirmish with Lu Dort, got him ejected (7 pts, 10 reb). Banchero and Wagner (ankles) were out; Wagner's re-evaluation window is Dec 20 to 23."
+   },
+   {
+    "tag": "Game",
+    "text": "Bane 22, Suggs 21 and 9 reb, da Silva 17. Orlando shot 37.9% and 12-of-44 from three with 15 turnovers. Atlanta has won seven straight in the series."
    },
    {
     "tag": "Standings",
-    "text": "Orlando is 14-13 with a 12-5 road record and 2-8 at home."
+    "text": "Orlando is 7th in the East at 14-13, a half game behind the Knicks (15-13) for 6th and 2.5 games ahead of Chicago (12-16)."
    },
    {
     "tag": "Next game",
-    "text": "Monday vs Sacramento, 7:00 PM, TV27. Odds not yet confirmed."
+    "text": "Monday vs Sacramento, 7:00 PM, TV27, the first of four straight home games. Orlando is 2-8 at home. Odds not yet posted."
    }
   ],
   "recap": {
    "title": "Hawks 99, Magic 91",
-   "text": "Orlando trailed by 12 in the fourth and got within two on a Suggs three at 5:22, but Alexander-Walker answered with a three. Carter Jr. and Dort drew technicals after a skirmish and Carter was ejected at 4:54.",
-   "leaders": "Bane 22 pts; Suggs 21 pts, 9 reb; Carter Jr. 7 pts, 10 reb"
+   "text": "Orlando trailed by 12 early in the second half and got within 89-87 in the fourth, but Nickeil Alexander-Walker answered with a three. Bitadze left with a shoulder strain early in the fourth, and Carter Jr. was ejected at 4:54 after a skirmish with Lu Dort. Orlando shot 37.9% and 12-of-44 from three.",
+   "leaders": "Bane 22 pts; Suggs 21 pts, 9 reb; da Silva 17 pts; Carter Jr. 7 pts, 10 reb; Alexander-Walker 24 for ATL"
   },
-  "preview": null,
-  "watch": "Monday vs Sacramento, 7:00 PM, TV27. Watch the Sunday and Monday injury reports for Carter Jr., Banchero and Wagner."
+  "preview": {
+   "title": "Monday vs Kings, 7:00 PM, TV27",
+   "text": "Sacramento (4-22, 2-9 on the road) beat New Orleans 123-112 Friday behind Domantas Sabonis (22 pts, 19 reb) and plays at Miami Sunday, so Monday is the second night of a back-to-back for the Kings. Keegan Murray (left ankle) was ruled out for Sunday. Orlando won the first meeting 107-100 in Sacramento on Nov 10.",
+   "line": "Not yet posted at major sportsbooks"
+  },
+  "watch": "Sunday: Bitadze's MRI result and the first injury report for Monday vs Sacramento (7:00 PM, TV27). Wagner's re-evaluation window runs Dec 20 to 23."
  },
  "schedule": {
   "cup": {
@@ -653,7 +661,7 @@
      "them": 99,
      "wl": "L",
      "ot": "",
-     "note": "Alexander-Walker 24 for Atlanta; Bane 22, Suggs 21 pts and 9 reb for Orlando. Carter Jr. ejected with 4:54 left after a second technical. Orlando had cut a 12-point deficit to two in the fourth. Ended the six-game road winning streak."
+     "note": "Alexander-Walker 24 and Kispert 15 for Atlanta; Bane 22, Suggs 21 pts and 9 reb, da Silva 17 for Orlando. Orlando shot 37.9% and 12-of-44 from three with 15 turnovers. Bitadze left early in the fourth with a left shoulder strain. Carter Jr. ejected with 4:54 left after a second technical. Orlando had cut a 12-point deficit to two in the fourth. Ended the six-game road winning streak; Atlanta has won seven straight in the series."
     },
     "t": "7:00 PM",
     "tag": "",
@@ -664,7 +672,7 @@
     "d": "2026-12-21",
     "ha": "H",
     "id": "r20261221",
-    "note": "",
+    "note": "Sacramento (4-22, 2-9 on the road) beat New Orleans 123-112 Friday (Sabonis 22 pts, 19 reb) and plays at Miami Sunday, so this is the second night of a back-to-back for the Kings. Keegan Murray (left ankle) ruled out for Sunday (RotoWire). Orlando won the first meeting 107-100 in Sacramento Nov 10. First of four straight home games; Orlando is 2-8 at home. Odds not yet posted.",
     "opp": "SAC",
     "res": null,
     "t": "7:00 PM",
@@ -1323,7 +1331,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-19T11:13:45Z"
+  "updatedAt": "2026-12-20T11:13:45Z"
  },
  "standings": {
   "division": {
@@ -1418,23 +1426,23 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-19",
+   "asOf": "2026-12-20",
    "rows": [
     {
      "abbr": "BOS",
-     "w": 19,
+     "w": 20,
      "l": 8,
      "gb": 0.0,
-     "home": "9-2",
+     "home": "10-2",
      "away": "10-6",
      "l10": "8-2",
-     "strk": "W7"
+     "strk": "W8"
     },
     {
      "abbr": "PHI",
      "w": 19,
      "l": 9,
-     "gb": 0.5,
+     "gb": 1.0,
      "home": "11-5",
      "away": "8-4",
      "l10": "5-5",
@@ -1442,133 +1450,133 @@
     },
     {
      "abbr": "MIA",
-     "w": 17,
+     "w": 18,
      "l": 9,
      "gb": 1.5,
-     "home": "10-3",
+     "home": "11-3",
      "away": "7-6",
-     "l10": "7-3",
-     "strk": "L1"
-    },
-    {
-     "abbr": "ATL",
-     "w": 16,
-     "l": 10,
-     "gb": 2.5,
-     "home": "6-5",
-     "away": "10-5",
-     "l10": "6-4",
+     "l10": "8-2",
      "strk": "W1"
     },
     {
+     "abbr": "ATL",
+     "w": 17,
+     "l": 10,
+     "gb": 2.5,
+     "home": "7-5",
+     "away": "10-5",
+     "l10": "6-4",
+     "strk": "W2"
+    },
+    {
      "abbr": "DET",
-     "w": 15,
+     "w": 16,
      "l": 11,
      "gb": 3.5,
-     "home": "6-7",
+     "home": "7-7",
      "away": "9-4",
      "l10": "5-5",
-     "strk": "L3"
+     "strk": "W1"
     },
     {
      "abbr": "NYK",
      "w": 15,
-     "l": 12,
-     "gb": 4.0,
+     "l": 13,
+     "gb": 5.0,
      "home": "7-6",
-     "away": "8-6",
-     "l10": "4-6",
-     "strk": "W2"
+     "away": "8-7",
+     "l10": "3-7",
+     "strk": "L1"
     },
     {
      "abbr": "ORL",
      "w": 14,
-     "l": 12,
-     "gb": 5.0,
+     "l": 13,
+     "gb": 5.5,
      "home": "2-8",
-     "away": "12-4",
-     "l10": "6-4",
-     "strk": "W1"
+     "away": "12-5",
+     "l10": "7-3",
+     "strk": "L1"
     },
     {
      "abbr": "CHI",
-     "w": 11,
-     "l": 15,
-     "gb": 7.5,
-     "home": "6-9",
-     "away": "5-6",
-     "l10": "7-3",
-     "strk": "W1"
-    },
-    {
-     "abbr": "CLE",
-     "w": 11,
+     "w": 12,
      "l": 16,
      "gb": 8.0,
-     "home": "7-8",
-     "away": "4-8",
-     "l10": "2-8",
+     "home": "6-9",
+     "away": "6-7",
+     "l10": "6-4",
+     "strk": "L1"
+    },
+    {
+     "abbr": "TOR",
+     "w": 11,
+     "l": 16,
+     "gb": 8.5,
+     "home": "6-8",
+     "away": "5-8",
+     "l10": "5-5",
      "strk": "W1"
     },
     {
      "abbr": "IND",
      "w": 11,
      "l": 16,
-     "gb": 8.0,
+     "gb": 8.5,
      "home": "6-7",
      "away": "5-8",
      "l10": "6-4",
      "strk": "L1"
     },
     {
-     "abbr": "TOR",
+     "abbr": "CLE",
+     "w": 11,
+     "l": 17,
+     "gb": 9.0,
+     "home": "7-8",
+     "away": "4-9",
+     "l10": "2-8",
+     "strk": "L1"
+    },
+    {
+     "abbr": "WAS",
      "w": 10,
-     "l": 16,
-     "gb": 8.5,
+     "l": 18,
+     "gb": 10.0,
      "home": "5-8",
-     "away": "5-8",
-     "l10": "4-6",
-     "strk": "L3"
+     "away": "5-10",
+     "l10": "3-7",
+     "strk": "W1"
     },
     {
      "abbr": "BKN",
      "w": 9,
      "l": 18,
-     "gb": 9.5,
-     "home": "2-9",
+     "gb": 10.5,
+     "home": "2-10",
      "away": "7-8",
-     "l10": "6-4",
+     "l10": "5-5",
      "strk": "L2"
     },
     {
-     "abbr": "WAS",
+     "abbr": "CHA",
      "w": 9,
      "l": 18,
-     "gb": 10.0,
-     "home": "4-8",
-     "away": "5-10",
-     "l10": "3-7",
-     "strk": "L3"
-    },
-    {
-     "abbr": "CHA",
-     "w": 8,
-     "l": 17,
-     "gb": 10.0,
-     "home": "6-8",
+     "gb": 10.5,
+     "home": "7-9",
      "away": "2-9",
-     "l10": "4-6",
-     "strk": "W3"
+     "l10": "5-5",
+     "strk": "L1"
     },
     {
      "abbr": "MIL",
      "w": 5,
-     "l": 23,
-     "gb": 14.5,
-     "home": "4-10",
+     "l": 24,
+     "gb": 15.5,
+     "home": "4-11",
      "away": "1-13",
      "l10": "3-7",
-     "strk": "L5"
+     "strk": "L6"
     }
    ]
   },
@@ -1669,7 +1677,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-18T11:12:41Z"
+  "updatedAt": "2026-12-20T11:13:45Z"
  },
  "roster": {
   "players": [
@@ -1839,7 +1847,7 @@
     "num": "34",
     "pos": "C-F",
     "status": "Day-to-day",
-    "statusNote": "Played 35 minutes at Atlanta Saturday despite a left ankle sprain listing; ejected with 4:54 left after a second technical. Check Sunday injury report and any league discipline."
+    "statusNote": "Played 35 minutes at Atlanta Saturday after missing Friday with a left ankle sprain; ejected with 4:54 left after a second technical (Orlando Sentinel). Check the Monday injury report and any league discipline."
    },
    {
     "age": 35,
@@ -1909,7 +1917,7 @@
     },
     "exp": "7",
     "ht": "6-11",
-    "injury": "",
+    "injury": "Left shoulder strain",
     "kind": "Standard",
     "last": {
      "ast": 1.3,
@@ -1922,8 +1930,8 @@
     "note": "Scored 23 for Georgia in an Aug 28 World Cup qualifier. Projects as the third center. Made his first start of the season Nov 28 at Washington in place of Black: 4 pts, 11 reb in 33 minutes. Started again Nov 29 at Detroit (4 pts, 8 reb). Has started four straight next to Carter Jr. through Dec 6; Orlando's defensive rating with the two on the floor together is 95.2 (NBA.com). First double-double of the season Dec 18 at Brooklyn: 11 pts, 12 reb.",
     "num": "35",
     "pos": "C-F",
-    "status": "Healthy",
-    "statusNote": "Wearing a black face mask, mainly as a preventative measure; listed available on the injury report (Orlando Sentinel, Athlon Sports)."
+    "status": "Day-to-day",
+    "statusNote": "Left Saturday's loss at Atlanta early in the fourth quarter after grabbing his left shoulder chasing a loose ball; ruled out for the rest of the game and to be re-evaluated in Orlando (Orlando Sentinel). Jason Beede reported he will have an MRI Sunday. Status for Monday vs Sacramento not yet announced."
    },
    {
     "age": 28,
@@ -2161,7 +2169,7 @@
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 16)",
-  "updatedAt": "2026-12-19T11:13:45Z"
+  "updatedAt": "2026-12-20T11:13:45Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
