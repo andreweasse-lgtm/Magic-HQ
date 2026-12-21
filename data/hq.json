@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 14-13, 7th in the East, after a 99-91 loss at Atlanta ended a six-game road win streak (12-5 away, 2-8 home). Next: Monday vs Sacramento, 7:00 PM, TV27. Bitadze (shoulder) has an MRI Sunday; Banchero and Wagner out.",
+  "phaseDetail": "Magic 14-13, 7th in the East, after a 99-91 loss at Atlanta ended a six-game road win streak (12-5 away, 2-8 home). Next: Monday vs Sacramento, 7:00 PM, TV27. Bitadze out for the season (torn left pectoral); Banchero and Wagner out.",
   "record": {
    "w": 14,
    "l": 13
@@ -57,17 +57,17 @@
    "div": 3
   },
   "streak": "L1",
-  "updatedAt": "2026-12-20T20:36:11Z"
+  "updatedAt": "2026-12-21T01:20:14Z"
  },
  "brief": {
   "d": "2026-12-20",
-  "createdAt": "2026-12-20T11:13:45Z",
-  "headline": "Bitadze hurts shoulder in 99-91 loss at Atlanta; Kings visit Monday",
-  "summary": "Orlando (14-13) lost 99-91 at Atlanta Saturday, ending a six-game road winning streak. Goga Bitadze left in the fourth quarter with a left shoulder strain and is due for an MRI Sunday, per Jason Beede of the Orlando Sentinel. Wendell Carter Jr. was ejected with 4:54 left, and Banchero and Franz Wagner remain out. Sacramento (4-22) visits Monday at 7:00 PM on TV27.",
+  "createdAt": "2026-12-21T01:20:14Z",
+  "headline": "Bitadze out for season with torn pectoral; Kings visit Monday",
+  "summary": "Goga Bitadze will miss the rest of the season with a ruptured left pectoral tendon, the Magic announced Sunday, per Orlando Magic Daily. Orlando (14-13) hosts Sacramento (4-22) Monday at 7:00 PM on TV27 without Bitadze, Banchero and Wagner (re-evaluation window Dec 20 to 23).",
   "bullets": [
    {
     "tag": "Health",
-    "text": "Bitadze hurt his left shoulder chasing a loose ball early in the fourth and was ruled out for the rest of the game (4 pts, 12 reb in 23 min). The team said he will be re-evaluated in Orlando; Beede reported an MRI is set for Sunday."
+    "text": "Bitadze has a ruptured left pectoral tendon and is out for the season (Orlando Magic Daily). He averaged 5.5 pts and 5.6 reb in 23 games, so Orlando's center depth behind Carter Jr. is thinner."
    },
    {
     "tag": "Health",
@@ -96,7 +96,7 @@
    "text": "Sacramento (4-22, 2-9 on the road) beat New Orleans 123-112 Friday behind Domantas Sabonis (22 pts, 19 reb) and plays at Miami Sunday, so Monday is the second night of a back-to-back for the Kings. Keegan Murray (left ankle) was ruled out for Sunday. Orlando won the first meeting 107-100 in Sacramento on Nov 10.",
    "line": "Not yet posted at major sportsbooks"
   },
-  "watch": "Sunday: Bitadze's MRI result and the first injury report for Monday vs Sacramento (7:00 PM, TV27). Wagner's re-evaluation window runs Dec 20 to 23."
+  "watch": "Monday: the injury report for Sacramento (7:00 PM, TV27), Wagner's re-evaluation (Dec 20 to 23), and any roster move to replace Bitadze."
  },
  "schedule": {
   "cup": {
@@ -1917,7 +1917,7 @@
     },
     "exp": "7",
     "ht": "6-11",
-    "injury": "Left shoulder strain",
+    "injury": "Ruptured left pectoral tendon",
     "kind": "Standard",
     "last": {
      "ast": 1.3,
@@ -1930,8 +1930,8 @@
     "note": "Scored 23 for Georgia in an Aug 28 World Cup qualifier. Projects as the third center. Made his first start of the season Nov 28 at Washington in place of Black: 4 pts, 11 reb in 33 minutes. Started again Nov 29 at Detroit (4 pts, 8 reb). Has started four straight next to Carter Jr. through Dec 6; Orlando's defensive rating with the two on the floor together is 95.2 (NBA.com). First double-double of the season Dec 18 at Brooklyn: 11 pts, 12 reb.",
     "num": "35",
     "pos": "C-F",
-    "status": "Day-to-day",
-    "statusNote": "Left Saturday's loss at Atlanta early in the fourth quarter after grabbing his left shoulder chasing a loose ball; ruled out for the rest of the game and to be re-evaluated in Orlando (Orlando Sentinel). Jason Beede reported he will have an MRI Sunday. Status for Monday vs Sacramento not yet announced."
+    "status": "Out",
+    "statusNote": "Out for the rest of the season, the Magic announced Dec 20, after he hurt his left arm chasing a loose ball in the fourth quarter Dec 19 at Atlanta (Orlando Magic Daily)."
    },
    {
     "age": 28,
@@ -2169,7 +2169,7 @@
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 16)",
-  "updatedAt": "2026-12-20T11:13:45Z"
+  "updatedAt": "2026-12-21T01:20:14Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
@@ -2590,6 +2590,10 @@
    "Director of pro personnel Becky Bonner left Dec 8 to become general manager of the WNBA's Indiana Fever. She joined the Magic in 2017 (Orlando Sentinel)."
   ],
   "transactions": [
+   {
+    "d": "2026-12-20",
+    "text": "Goga Bitadze ruled out for the season with a ruptured left pectoral tendon (Orlando Magic Daily)."
+   },
    {
     "d": "2026-11-25",
     "text": "Signed free agent guard Kevin Porter Jr. to a two-year minimum contract (about $2.4M prorated this season, $3.45M in 2027-28). Filled the 15th standard roster spot; no corresponding move."
