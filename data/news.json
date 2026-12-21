@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-21-jan-12-game-at-portland-moves-to-nbc-11",
+   "d": "2026-12-21",
+   "cat": "Schedule",
+   "headline": "Jan. 12 game at Portland moves to NBC, 11 p.m. ET tip",
+   "summary": "The Magic's Jan. 12 game at Portland will air nationally on NBC, with the start time moved to 8 p.m. PT (11 p.m. ET).",
+   "source": "Blazer's Edge",
+   "url": "https://www.blazersedge.com/trail-blazers-news/120053/portland-trail-blazers-orlando-magic-nba-national-tv-change-nbc-news",
+   "flag": null,
+   "addedAt": "2026-12-21T11:15:38Z"
+  },
+  {
+   "id": "2026-12-21-magic-open-four-game-homestand-against-4",
+   "d": "2026-12-21",
+   "cat": "Game",
+   "headline": "Magic open four-game homestand against 4-23 Kings",
+   "summary": "Orlando (14-13) hosts Sacramento (4-23, 2-10 on the road) Monday at 7 p.m. Banchero, Isaac, Wagner, Nelson and Penda are out for the Magic; Kings guard Darius Acuff Jr. averages 24.7 points and 7.2 assists.",
+   "source": "Associated Press (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/bane-magic-host-acuff-kings-070247788.html",
+   "flag": null,
+   "addedAt": "2026-12-21T11:15:38Z"
+  },
+  {
+   "id": "2026-12-20-full-roster-apron-limit-complicate-bitad",
+   "d": "2026-12-20",
+   "cat": "Front Office",
+   "headline": "Full roster, apron limit complicate Bitadze replacement",
+   "summary": "Orlando has 15 standard players plus three two-ways and sits less than $60,000 under the second apron after signing Kevin Porter Jr., so a trade may be needed to replace Bitadze. Carter Jr., Vucevic and two-way Colin Castleton are the active centers.",
+   "source": "Spectrum News 13",
+   "url": "https://mynews13.com/fl/orlando/sports/2026/12/20/magic-s-bitadze-out-for-rest-of-season",
+   "flag": null,
+   "addedAt": "2026-12-21T11:15:38Z"
+  },
+  {
+   "id": "2026-12-20-banchero-sprinting-again-eyes-return-in",
+   "d": "2026-12-20",
+   "cat": "Injury",
+   "headline": "Banchero sprinting again, eyes return in \"next couple weeks\"",
+   "summary": "Banchero, out since Oct. 23 with a right high ankle sprain, said he is \"starting to turn a corner\" and hopes to start live play in the next week or two. The Magic still have not given a timeline.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-paolo-banchero-chomping-bit-173000128.html",
+   "flag": null,
+   "addedAt": "2026-12-21T11:15:38Z"
+  },
+  {
    "id": "2026-12-20-bitadze-out-for-season-torn-pectoral",
    "d": "2026-12-20",
    "cat": "Injury",
@@ -2925,28 +2969,6 @@
    "flag": null,
    "addedAt": "2026-09-23T00:47:00Z",
    "id": "2026-09-22-season-preview-getting-franz-and-suggs-h"
-  },
-  {
-   "d": "2026-09-21",
-   "cat": "Team/Business",
-   "headline": "DAZN pricing set for Magic games",
-   "summary": "Standard: $19.99 a month or $119.99 a season. Ultimate: $24.99 a month or $139.99 a season. 7-day free trial in the Magic's territory, 20% off for season-ticket holders.",
-   "source": "Sporting News",
-   "url": "https://sports.yahoo.com/articles/watch-magic-dazn-prices-plans-154017082.html",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-21-dazn-pricing-set-for-magic-games"
-  },
-  {
-   "d": "2026-09-21",
-   "cat": "Player",
-   "headline": "Preseason power rankings: Ringer 15th, Yahoo 19th",
-   "summary": "The Ringer has Orlando 15th overall and 9th in the East. Kevin O'Connor at Yahoo has them 19th and 11th in the East, citing 3-point shooting.",
-   "source": "The Ringer / Yahoo",
-   "url": "https://www.theringer.com/2026/09/21/nba/nba-power-rankings-preseason-30-teams-knicks-thunder-spurs-celtics",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-21-preseason-power-rankings-ringer-15th-yah"
   }
  ]
 }

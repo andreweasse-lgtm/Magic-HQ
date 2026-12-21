@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 14-13, 7th in the East, after a 99-91 loss at Atlanta ended a six-game road win streak (12-5 away, 2-8 home). Next: Monday vs Sacramento, 7:00 PM, TV27. Bitadze out for the season (torn left pectoral); Banchero and Wagner out.",
+  "phaseDetail": "Magic 14-13, 7th in the East, a half game behind the Knicks. A four-game homestand starts Monday vs Sacramento, 7:00 PM, TV27 (Orlando is 2-8 at home). Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
   "record": {
    "w": 14,
    "l": 13
@@ -57,38 +57,50 @@
    "div": 3
   },
   "streak": "L1",
-  "updatedAt": "2026-12-21T11:14:52Z"
+  "updatedAt": "2026-12-21T11:15:38Z"
  },
  "brief": {
   "d": "2026-12-21",
-  "createdAt": "2026-12-21T11:14:52Z",
-  "headline": "Magic host Kings tonight, still without Banchero, Wagner, Bitadze",
-  "summary": "Orlando (14-13) hosts Sacramento (4-22) tonight at 7:00 PM on TV27. Goga Bitadze is out for the season, and Banchero and Wagner remain out with Wagner's re-evaluation window running Dec 20 to 23. No new reporting was found overnight.",
+  "createdAt": "2026-12-21T11:15:38Z",
+  "headline": "Magic host Kings tonight; Banchero hopes to return in a couple weeks",
+  "summary": "Orlando (14-13, 7th in the East) opens a four-game homestand tonight at 7:00 PM on TV27 against Sacramento (4-23), which lost 119-107 at Miami Sunday and is on the second night of a back-to-back. Banchero, Wagner, Isaac, Penda and Nelson are out and Bitadze is done for the season. Banchero told the Orlando Sentinel he is sprinting again and expects to be back in \"the next couple weeks.\"",
   "bullets": [
    {
     "tag": "Health",
-    "text": "Bitadze has a ruptured left pectoral tendon and is out for the season (Orlando Magic Daily). He averaged 5.5 pts and 5.6 reb in 23 games, so Orlando's center depth behind Carter Jr. is thinner."
+    "text": "Banchero (right high ankle sprain) has missed 25 straight games. He is sprinting again, hopes to join full-court scrimmages soon and wants live play \"in the next week or two.\" The team still has not given a timeline (Orlando Sentinel)."
    },
    {
     "tag": "Health",
-    "text": "Carter Jr. played 35 minutes on his sprained left ankle before a second technical, after a skirmish with Lu Dort, got him ejected (7 pts, 10 reb). Banchero and Wagner (ankles) were out; Wagner's re-evaluation window is Dec 20 to 23."
+    "text": "Wagner (left ankle sprain) is out for a fifth straight game; his 7-to-10-day re-evaluation window runs through Wednesday. Carter Jr. is off the injury report after playing 35 minutes on his sprained ankle Saturday."
+   },
+   {
+    "tag": "Roster",
+    "text": "With Bitadze out, Carter Jr., Vucevic and two-way Colin Castleton are the only centers. Orlando has 15 standard players plus three two-ways and is less than $60,000 under the second apron, so replacing Bitadze may take a trade (Spectrum News 13)."
    },
    {
     "tag": "Standings",
-    "text": "Orlando is 7th in the East at 14-13, a half game behind the Knicks (15-13) for 6th and 2.5 games ahead of Chicago (12-16)."
+    "text": "Orlando is 7th at 14-13, a half game behind the Knicks (15-13) and 2.5 games ahead of Toronto, Chicago and Indiana (all 12-16). Boston (21-8) has won nine straight."
    },
    {
     "tag": "Next game",
-    "text": "Tonight vs Sacramento, 7:00 PM, TV27, the first of four straight home games. Orlando is 2-8 at home. Odds not yet found at a named sportsbook."
+    "text": "Tonight vs Sacramento, 7:00 PM, TV27. Market line ORL -10.5, total 218.5 (PredictEm, Bleacher Nation; no book named). Keegan Murray is out for the Kings. Orlando is 2-8 at home."
+   },
+   {
+    "tag": "Odds",
+    "text": "bet365 futures (via Covers): make playoffs -250, Southeast +625, East +2200, title +6500."
+   },
+   {
+    "tag": "Schedule",
+    "text": "The Jan. 12 game at Portland moves to national TV on NBC, with tip moved to 11:00 PM ET (Blazer's Edge)."
    }
   ],
   "recap": null,
   "preview": {
    "title": "Monday vs Kings, 7:00 PM, TV27",
-   "text": "Sacramento (4-22, 2-9 on the road) beat New Orleans 123-112 Friday behind Domantas Sabonis (22 pts, 19 reb) and plays at Miami Sunday, so Monday is the second night of a back-to-back for the Kings. Keegan Murray (left ankle) was ruled out for Sunday. Orlando won the first meeting 107-100 in Sacramento on Nov 10.",
-   "line": "Not yet posted at major sportsbooks"
+   "text": "Sacramento (4-23, 2-10 on the road) lost 119-107 at Miami Sunday (Darius Acuff Jr. 25 pts, 13 ast; Domantas Sabonis 20 pts, 15 reb), so this is the second night of a back-to-back. Keegan Murray (left ankle) and Ben Simmons (Achilles, season) are out. Acuff averages 24.7 points and 7.2 assists (AP). Orlando won the first meeting 107-100 in Sacramento on Nov 10 and opens a four-game homestand at 2-8 at home.",
+   "line": "ORL -10.5, total 218.5, ML about ORL -500 (market line via PredictEm and Bleacher Nation; no book named)"
   },
-  "watch": "Tonight's injury report, Wagner's re-evaluation (Dec 20 to 23), and any roster move to replace Bitadze."
+  "watch": "Tonight vs Sacramento (7:00 PM, TV27), then Wednesday vs Charlotte. Wagner's re-evaluation window closes Wednesday; watch for any trade or roster move to replace Bitadze."
  },
  "schedule": {
   "cup": {
@@ -664,12 +676,12 @@
     "d": "2026-12-21",
     "ha": "H",
     "id": "r20261221",
-    "note": "Sacramento (4-22, 2-9 on the road) beat New Orleans 123-112 Friday (Sabonis 22 pts, 19 reb) and plays at Miami Sunday, so this is the second night of a back-to-back for the Kings. Keegan Murray (left ankle) ruled out for Sunday (RotoWire). Orlando won the first meeting 107-100 in Sacramento Nov 10. First of four straight home games; Orlando is 2-8 at home. Odds not yet posted.",
+    "note": "Sacramento (4-23, 2-10 on the road) lost 119-107 at Miami Sunday (Acuff 25 pts, 13 ast; Sabonis 20 pts, 15 reb), so this is the second night of a back-to-back. Keegan Murray (left ankle) and Ben Simmons (Achilles) are out. Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season). Market line: ORL -10.5, total 218.5 (PredictEm; no book named). Orlando won the first meeting 107-100 in Sacramento Nov 10. First of four straight home games; Orlando is 2-8 at home.",
     "opp": "SAC",
     "res": null,
     "t": "7:00 PM",
     "tag": "",
-    "tv": "TV27",
+    "tv": "TV27, DAZN",
     "type": "reg"
    },
    {
@@ -808,12 +820,12 @@
     "d": "2027-01-12",
     "ha": "A",
     "id": "r20270112",
-    "note": "",
+    "note": "Moved to national TV on NBC with an 8:00 PM PT (11:00 PM ET) tip, Blazer's Edge reported Dec 21.",
     "opp": "POR",
     "res": null,
-    "t": "10:00 PM",
+    "t": "11:00 PM",
     "tag": "",
-    "tv": "TV27",
+    "tv": "NBC",
     "type": "reg"
    },
    {
@@ -1323,7 +1335,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-20T11:13:45Z"
+  "updatedAt": "2026-12-21T11:15:38Z"
  },
  "standings": {
   "division": {
@@ -1418,23 +1430,23 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-21",
    "rows": [
     {
      "abbr": "BOS",
-     "w": 20,
+     "w": 21,
      "l": 8,
      "gb": 0.0,
-     "home": "10-2",
+     "home": "11-2",
      "away": "10-6",
-     "l10": "8-2",
-     "strk": "W8"
+     "l10": "9-1",
+     "strk": "W9"
     },
     {
      "abbr": "PHI",
      "w": 19,
      "l": 9,
-     "gb": 1.0,
+     "gb": 1.5,
      "home": "11-5",
      "away": "8-4",
      "l10": "5-5",
@@ -1442,39 +1454,39 @@
     },
     {
      "abbr": "MIA",
-     "w": 18,
+     "w": 19,
      "l": 9,
      "gb": 1.5,
-     "home": "11-3",
+     "home": "12-3",
      "away": "7-6",
      "l10": "8-2",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "abbr": "ATL",
      "w": 17,
-     "l": 10,
-     "gb": 2.5,
-     "home": "7-5",
+     "l": 11,
+     "gb": 3.5,
+     "home": "7-6",
      "away": "10-5",
-     "l10": "6-4",
-     "strk": "W2"
+     "l10": "5-5",
+     "strk": "L1"
     },
     {
      "abbr": "DET",
      "w": 16,
-     "l": 11,
-     "gb": 3.5,
+     "l": 12,
+     "gb": 4.5,
      "home": "7-7",
-     "away": "9-4",
-     "l10": "5-5",
-     "strk": "W1"
+     "away": "9-5",
+     "l10": "4-6",
+     "strk": "L1"
     },
     {
      "abbr": "NYK",
      "w": 15,
      "l": 13,
-     "gb": 5.0,
+     "gb": 5.5,
      "home": "7-6",
      "away": "8-7",
      "l10": "3-7",
@@ -1484,77 +1496,77 @@
      "abbr": "ORL",
      "w": 14,
      "l": 13,
-     "gb": 5.5,
+     "gb": 6.0,
      "home": "2-8",
      "away": "12-5",
      "l10": "7-3",
      "strk": "L1"
     },
     {
+     "abbr": "TOR",
+     "w": 12,
+     "l": 16,
+     "gb": 8.5,
+     "home": "7-8",
+     "away": "5-8",
+     "l10": "5-5",
+     "strk": "W2"
+    },
+    {
      "abbr": "CHI",
      "w": 12,
      "l": 16,
-     "gb": 8.0,
+     "gb": 8.5,
      "home": "6-9",
      "away": "6-7",
      "l10": "6-4",
      "strk": "L1"
     },
     {
-     "abbr": "TOR",
-     "w": 11,
-     "l": 16,
-     "gb": 8.5,
-     "home": "6-8",
-     "away": "5-8",
-     "l10": "5-5",
-     "strk": "W1"
-    },
-    {
      "abbr": "IND",
-     "w": 11,
+     "w": 12,
      "l": 16,
      "gb": 8.5,
      "home": "6-7",
-     "away": "5-8",
+     "away": "6-8",
      "l10": "6-4",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "abbr": "CLE",
-     "w": 11,
+     "w": 12,
      "l": 17,
      "gb": 9.0,
-     "home": "7-8",
+     "home": "8-8",
      "away": "4-9",
-     "l10": "2-8",
-     "strk": "L1"
-    },
-    {
-     "abbr": "WAS",
-     "w": 10,
-     "l": 18,
-     "gb": 10.0,
-     "home": "5-8",
-     "away": "5-10",
      "l10": "3-7",
      "strk": "W1"
     },
     {
      "abbr": "BKN",
-     "w": 9,
+     "w": 10,
      "l": 18,
      "gb": 10.5,
-     "home": "2-10",
+     "home": "3-10",
      "away": "7-8",
-     "l10": "5-5",
-     "strk": "L2"
+     "l10": "6-4",
+     "strk": "W1"
+    },
+    {
+     "abbr": "WAS",
+     "w": 10,
+     "l": 19,
+     "gb": 11.0,
+     "home": "5-8",
+     "away": "5-11",
+     "l10": "3-7",
+     "strk": "L1"
     },
     {
      "abbr": "CHA",
      "w": 9,
      "l": 18,
-     "gb": 10.5,
+     "gb": 11.0,
      "home": "7-9",
      "away": "2-9",
      "l10": "5-5",
@@ -1563,12 +1575,12 @@
     {
      "abbr": "MIL",
      "w": 5,
-     "l": 24,
-     "gb": 15.5,
-     "home": "4-11",
+     "l": 25,
+     "gb": 16.5,
+     "home": "4-12",
      "away": "1-13",
      "l10": "3-7",
-     "strk": "L6"
+     "strk": "L7"
     }
    ]
   },
@@ -1669,7 +1681,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-20T11:13:45Z"
+  "updatedAt": "2026-12-21T11:15:38Z"
  },
  "roster": {
   "players": [
@@ -1699,7 +1711,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Ruled out again Dec 18 at Brooklyn; still limited to non-contact work at practice (Jason Beede, Orlando Sentinel, via RotoWire). Sweeney declined Dec 14 to say whether he is day-to-day or week-to-week. No official timeline."
+    "statusNote": "Out Monday vs Sacramento; has missed 25 straight games. Told the Orlando Sentinel Dec 20 he is sprinting again and \"starting to turn a corner,\" hopes to join full-court scrimmages with the \"stay ready group\" and wants live play \"in the next week or two,\" saying he will be back \"the next couple weeks.\" Still no official timeline."
    },
    {
     "age": 25,
@@ -1727,17 +1739,17 @@
     "num": "22",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Has missed three straight games (Dec 14, 16 and 18). MRI Dec 13 confirmed the sprain; re-evaluation in 7 to 10 days, around Dec 20 to 23 (NBA.com)."
+    "statusNote": "Out Monday vs Sacramento, his fifth straight missed game. MRI Dec 13 confirmed the sprain; re-evaluation in 7 to 10 days, around Dec 20 to 23 (NBA.com). No update yet."
    },
    {
     "age": 28,
     "contract": "$39.4M. Signed through 2028-29",
     "cur": {
-     "gp": 24,
-     "pts": 18.9,
+     "gp": 26,
+     "pts": 18.8,
      "reb": 3.6,
-     "ast": 3.0,
-     "fg": 0.438
+     "ast": 3.1,
+     "fg": 0.434
     },
     "exp": "6",
     "ht": "6-6",
@@ -1761,11 +1773,11 @@
     "age": 25,
     "contract": "$32.4M. Signed through 2029-30",
     "cur": {
-     "gp": 17,
-     "pts": 10.5,
-     "reb": 5.4,
+     "gp": 19,
+     "pts": 12.9,
+     "reb": 5.7,
      "ast": 4.7,
-     "fg": 0.371
+     "fg": 0.409
     },
     "exp": "5",
     "ht": "6-5",
@@ -1789,11 +1801,11 @@
     "age": 22,
     "contract": "$10.1M. Final rookie-scale year. No extension; restricted free agent in 2027",
     "cur": {
-     "gp": 21,
-     "pts": 13.7,
+     "gp": 23,
+     "pts": 13.1,
      "reb": 5.0,
-     "ast": 5.2,
-     "fg": 0.434
+     "ast": 5.1,
+     "fg": 0.421
     },
     "exp": "3",
     "ht": "6-7",
@@ -1817,15 +1829,15 @@
     "age": 27,
     "contract": "$18.1M. Through 2028-29 (team option in 2028-29)",
     "cur": {
-     "gp": 25,
-     "pts": 12.1,
+     "gp": 26,
+     "pts": 11.9,
      "reb": 8.8,
      "ast": 1.4,
-     "fg": 0.559
+     "fg": 0.546
     },
     "exp": "8",
     "ht": "6-10",
-    "injury": "Left ankle sprain",
+    "injury": "",
     "kind": "Standard",
     "last": {
      "ast": 2,
@@ -1835,21 +1847,21 @@
      "reb": 7.4
     },
     "name": "Wendell Carter Jr.",
-    "note": "Competing with Vucevic for the starting center spot. Had 27 points and 13 rebounds on 10-of-12 shooting Nov 5 at Phoenix. Had 11 points and 10 rebounds Nov 29 at Detroit.",
+    "note": "Competing with Vucevic for the starting center spot. Had 27 points and 13 rebounds on 10-of-12 shooting Nov 5 at Phoenix. Had 11 points and 10 rebounds Nov 29 at Detroit. Missed Dec 18 at Brooklyn with a left ankle sprain, then played 35 minutes Dec 19 at Atlanta (7 pts, 10 reb) before a second technical after a skirmish with Lu Dort got him ejected with 4:54 left. Off the injury report for Dec 21.",
     "num": "34",
     "pos": "C-F",
-    "status": "Day-to-day",
-    "statusNote": "Played 35 minutes at Atlanta Saturday after missing Friday with a left ankle sprain; ejected with 4:54 left after a second technical (Orlando Sentinel). Check the Monday injury report and any league discipline."
+    "status": "Healthy",
+    "statusNote": ""
    },
    {
     "age": 35,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 22,
-     "pts": 4.2,
-     "reb": 3.6,
-     "ast": 1.1,
-     "fg": 0.393
+     "gp": 24,
+     "pts": 4.3,
+     "reb": 4.2,
+     "ast": 1.4,
+     "fg": 0.364
     },
     "exp": "15",
     "ht": "6-9",
@@ -1873,11 +1885,11 @@
     "age": 25,
     "contract": "$4.0M. 2027-28 team option ($6.1M) exercised Oct 21; signed through 2027-28",
     "cur": {
-     "gp": 23,
-     "pts": 14.1,
+     "gp": 25,
+     "pts": 14.2,
      "reb": 3.6,
      "ast": 1.6,
-     "fg": 0.476
+     "fg": 0.467
     },
     "exp": "2",
     "ht": "6-8",
@@ -1901,11 +1913,11 @@
     "age": 27,
     "contract": "$7.6M. Final year, UFA 2027",
     "cur": {
-     "gp": 23,
-     "pts": 5.5,
-     "reb": 5.6,
+     "gp": 25,
+     "pts": 5.7,
+     "reb": 6.1,
      "ast": 0.9,
-     "fg": 0.609
+     "fg": 0.628
     },
     "exp": "7",
     "ht": "6-11",
@@ -1919,11 +1931,11 @@
      "reb": 5
     },
     "name": "Goga Bitadze",
-    "note": "Scored 23 for Georgia in an Aug 28 World Cup qualifier. Projects as the third center. Made his first start of the season Nov 28 at Washington in place of Black: 4 pts, 11 reb in 33 minutes. Started again Nov 29 at Detroit (4 pts, 8 reb). Has started four straight next to Carter Jr. through Dec 6; Orlando's defensive rating with the two on the floor together is 95.2 (NBA.com). First double-double of the season Dec 18 at Brooklyn: 11 pts, 12 reb.",
+    "note": "Scored 23 for Georgia in an Aug 28 World Cup qualifier. Projects as the third center. Made his first start of the season Nov 28 at Washington in place of Black: 4 pts, 11 reb in 33 minutes. Started again Nov 29 at Detroit (4 pts, 8 reb). Has started four straight next to Carter Jr. through Dec 6; Orlando's defensive rating with the two on the floor together is 95.2 (NBA.com). First double-double of the season Dec 18 at Brooklyn: 11 pts, 12 reb. Started the last 10 games before the injury; Orlando went 7-3 in them (Magic On SI).",
     "num": "35",
     "pos": "C-F",
     "status": "Out",
-    "statusNote": "Out for the rest of the season, the Magic announced Dec 20, after he hurt his left arm chasing a loose ball in the fourth quarter Dec 19 at Atlanta (Orlando Magic Daily)."
+    "statusNote": "Out for the rest of the season, the Magic announced Dec 20 after an MRI. He dove for a loose ball with 10:29 left in the fourth quarter Dec 19 at Atlanta and left holding his left shoulder (Spectrum News 13)."
    },
    {
     "age": 28,
@@ -1945,17 +1957,17 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Ruled out Dec 18 at Brooklyn; no timetable. Did individual shooting drills after practice Dec 4 (Orlando Sentinel). Told the Sentinel Dec 1 a nerve problem in his left knee keeps setting him back, so he is not doing live play; he and Jeff Weltman both expect him to play this season. Has not played since March 3."
+    "statusNote": "Out Monday vs Sacramento; no timetable. Did individual shooting drills after practice Dec 4 (Orlando Sentinel). Told the Sentinel Dec 1 a nerve problem in his left knee keeps setting him back, so he is not doing live play; he and Jeff Weltman both expect him to play this season. Has not played since March 3."
    },
    {
     "age": 31,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 20,
-     "pts": 4.8,
-     "reb": 1.1,
+     "gp": 21,
+     "pts": 4.7,
+     "reb": 1.0,
      "ast": 1.6,
-     "fg": 0.407
+     "fg": 0.398
     },
     "exp": "8",
     "ht": "6-0",
@@ -1995,11 +2007,11 @@
      "fg": 0.465
     },
     "cur": {
-     "gp": 6,
-     "pts": 11.3,
-     "reb": 4.0,
-     "ast": 2.7,
-     "fg": 0.524
+     "gp": 8,
+     "pts": 10.6,
+     "reb": 3.6,
+     "ast": 2.3,
+     "fg": 0.422
     },
     "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily). Grew up in Seattle with Banchero, who said Nov 29 that teammates have embraced him and \"he loves to play defense\" (Orlando Sentinel). Debuted Dec 2 at Dallas: 0 points on 0-of-5, 5 rebounds, 3 assists in 13 minutes off the bench."
    },
@@ -2079,7 +2091,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Ruled out Dec 18 at Brooklyn; has missed all 26 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
+    "statusNote": "Out Monday vs Sacramento; has missed all 27 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
    },
    {
     "age": 26,
@@ -2157,11 +2169,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Dec 18 at Brooklyn. Had a second procedure on his left ankle, reported Dec 10 by Jason Beede of the Orlando Sentinel; no return timeline. Sweeney said Dec 10 he is \"still going through the injury return-to-play protocol.\" Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
+    "statusNote": "Out Monday vs Sacramento. Had a second procedure on his left ankle, reported Dec 10 by Jason Beede of the Orlando Sentinel; no return timeline. Sweeney said Dec 10 he is \"still going through the injury return-to-play protocol.\" Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
    }
   ],
-  "statsLabel": "2026-27 per game (through Dec 16)",
-  "updatedAt": "2026-12-21T01:20:14Z"
+  "statsLabel": "2026-27 per game (through Dec 19)",
+  "updatedAt": "2026-12-21T11:15:38Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
@@ -2292,38 +2304,38 @@
    }
   ],
   "futures": {
-   "asOf": "2026-12-07",
-   "book": "FanDuel Sportsbook",
+   "asOf": "2026-12-21",
+   "book": "bet365 (via Covers)",
    "rows": [
     {
      "market": "Win total",
-     "price": "43.5",
-     "detail": "Over +100, Under -130. Was 41.5 (Over -130, Under +100) on Nov 30."
+     "price": "Not listed",
+     "detail": "bet365 has no Magic win total posted. FanDuel had 43.5 (Over +100, Under -130) on Dec 7."
     },
     {
      "market": "Make playoffs",
-     "price": "-185",
-     "detail": "Miss +150. Was -155 on Nov 30. Make the Play-In -160 (was -190)."
+     "price": "-250",
+     "detail": "Play-In market -140. FanDuel had make playoffs -185 on Dec 7."
     },
     {
      "market": "Southeast Division",
-     "price": "+410",
-     "detail": "Was +460 on Nov 30. Finish 2nd +200, 3rd +105."
+     "price": "+625",
+     "detail": "Orlando is 3rd, 4.5 games behind Miami (19-9). FanDuel had +410 on Dec 7."
     },
     {
      "market": "Eastern Conference",
-     "price": "+2500",
-     "detail": "Was +2700 on Nov 30."
+     "price": "+2200",
+     "detail": "FanDuel had +2500 on Dec 7."
     },
     {
      "market": "NBA title",
-     "price": "+7500",
-     "detail": "Was +8000 on Nov 30."
+     "price": "+6500",
+     "detail": "FanDuel had +7500 on Dec 7."
     }
    ],
    "extra": [
-    "FanDuel seed prices (Dec 7): 6th +650, 7th +600, 8th +600; top-six finish +160 (was +210); seed over 7.5 -115 (was -150).",
-    "FanDuel playoff advancement (Dec 7): reach East semifinals +320 (was +380), East finals +1000 (was +1100).",
+    "Earlier FanDuel prices (Dec 7): seed 6th +650, 7th +600, 8th +600; top-six finish +160; seed over 7.5 -115.",
+    "FanDuel playoff advancement (Dec 7): reach East semifinals +320, East finals +1000.",
     "FanDuel win thresholds (Dec 7): 40+ wins -270, 45+ +130, 50+ +500.",
     "Sweeney Coach of the Year +1000, Black Sixth Man +2000 (BetRivers, late September)."
    ]
@@ -2414,6 +2426,16 @@
    "total": "$220.3M"
   },
   "predictions": [
+   {
+    "outlet": "Sports Illustrated (Liam McKeone)",
+    "d": "2026-12-21",
+    "text": "16th in SI's championship power rankings, in the \"Talented but not all the way there\" tier. No write-up for Orlando."
+   },
+   {
+    "outlet": "theScore",
+    "d": "2026-12-16",
+    "text": "15th, up from 17th (13-11). Says Sweeney's team \"remains stagnant at times, ranking 17th in offensive efficiency and 18th in half-court offense,\" and the coaching change \"hasn't completely fixed the offensive woes\" of the Mosley years."
+   },
    {
     "outlet": "Bleacher Report (Andy Bailey)",
     "d": "2026-12-11",
@@ -2667,7 +2689,7 @@
    },
    {
     "k": "National TV",
-    "v": "8 games: Peacock/NBC, ESPN, Prime Video."
+    "v": "9 games: NBC/Peacock, ESPN, Prime Video. The Jan. 12 game at Portland was moved to NBC on Dec 21."
    },
    {
     "k": "Radio",
