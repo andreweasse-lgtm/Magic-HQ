@@ -2,7 +2,7 @@
  "meta": {
   "away": "12-5",
   "coach": "Sean Sweeney",
-  "home": "2-8",
+  "home": "3-8",
   "keyDates": [
    {
     "d": "2027-01-07",
@@ -32,13 +32,13 @@
   ],
   "l10": "7-3",
   "lastGame": {
-   "d": "2026-12-19",
-   "opp": "ATL",
-   "ha": "A",
-   "us": 91,
-   "them": 99,
-   "wl": "L",
-   "label": "at Hawks"
+   "d": "2026-12-21",
+   "opp": "SAC",
+   "ha": "H",
+   "us": 136,
+   "them": 103,
+   "wl": "W",
+   "label": "vs Kings"
   },
   "lastSeason": {
    "l": 37,
@@ -46,9 +46,9 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 14-13, 7th in the East, a half game behind the Knicks. A four-game homestand starts Monday vs Sacramento, 7:00 PM, TV27 (Orlando is 2-8 at home). Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
+  "phaseDetail": "Magic 15-13 after a 136-103 win over Sacramento. Next: Wednesday vs Charlotte, 7:00 PM, TV27. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
   "record": {
-   "w": 14,
+   "w": 15,
    "l": 13
   },
   "season": "2026-27",
@@ -56,51 +56,47 @@
    "conf": 7,
    "div": 3
   },
-  "streak": "L1",
-  "updatedAt": "2026-12-21T20:18:01Z"
+  "streak": "W1",
+  "updatedAt": "2026-12-22T03:22:55Z"
  },
  "brief": {
   "d": "2026-12-21",
-  "createdAt": "2026-12-21T11:15:38Z",
-  "headline": "Magic host Kings tonight; Banchero hopes to return in a couple weeks",
-  "summary": "Orlando (14-13, 7th in the East) opens a four-game homestand tonight at 7:00 PM on TV27 against Sacramento (4-23), which lost 119-107 at Miami Sunday and is on the second night of a back-to-back. Banchero, Wagner, Isaac, Penda and Nelson are out and Bitadze is done for the season. Banchero told the Orlando Sentinel he is sprinting again and expects to be back in \"the next couple weeks.\"",
+  "createdAt": "2026-12-22T03:22:55Z",
+  "headline": "Magic rout Kings 136-103 behind Bane's 30",
+  "summary": "Orlando (15-13) beat Sacramento 136-103 on the second night of the Kings' back-to-back, leading 70-49 at halftime for a season-high first-half total. Banchero, Wagner, Isaac, Penda and Nelson remain out and Bitadze is done for the season. Charlotte visits Wednesday.",
   "bullets": [
    {
-    "tag": "Health",
-    "text": "Banchero (right high ankle sprain) has missed 25 straight games. He is sprinting again, hopes to join full-court scrimmages soon and wants live play \"in the next week or two.\" The team still has not given a timeline (Orlando Sentinel)."
+    "tag": "Game",
+    "text": "Magic 136, Kings 103. Bane scored 30 on 7-of-9 from three, Suggs had 22 points and 11 assists, Vucevic 18 and Carter Jr. 15. It was Orlando's third home win of the season (Orlando Sentinel via Yahoo)."
+   },
+   {
+    "tag": "Lineup",
+    "text": "Starters were Vucevic, Carter Jr., Bane, Suggs and da Silva. Two-way center Colin Castleton got his first real rotation minutes (2 pts, 3 reb, 2 blk in 17 min)."
    },
    {
     "tag": "Health",
-    "text": "Wagner (left ankle sprain) is out for a fifth straight game; his 7-to-10-day re-evaluation window runs through Wednesday. Carter Jr. is off the injury report after playing 35 minutes on his sprained ankle Saturday."
-   },
-   {
-    "tag": "Roster",
-    "text": "With Bitadze out, Carter Jr., Vucevic and two-way Colin Castleton are the only centers. Orlando has 15 standard players plus three two-ways and is less than $60,000 under the second apron, so replacing Bitadze may take a trade (Spectrum News 13)."
+    "text": "Banchero (right high ankle sprain) and Wagner (left ankle sprain) remain out; Wagner's re-evaluation window runs through Wednesday. Banchero said he hopes to return in the next couple weeks."
    },
    {
     "tag": "Standings",
-    "text": "Orlando is 7th at 14-13, a half game behind the Knicks (15-13) and 2.5 games ahead of Toronto, Chicago and Indiana (all 12-16). Boston (21-8) has won nine straight."
+    "text": "Orlando is 15-13 and 3-8 at home, closing in on the Knicks (15-13 earlier Monday) for 6th in the East."
    },
    {
     "tag": "Next game",
-    "text": "Tonight vs Sacramento, 7:00 PM, TV27. Market line ORL -10.5, total 218.5 (PredictEm, Bleacher Nation; no book named). Keegan Murray is out for the Kings. Orlando is 2-8 at home."
-   },
-   {
-    "tag": "Odds",
-    "text": "bet365 futures (via Covers): make playoffs -250, Southeast +625, East +2200, title +6500."
+    "text": "Wednesday vs Charlotte, 7:00 PM, TV27."
    },
    {
     "tag": "Schedule",
-    "text": "The Jan. 12 game at Portland moves to national TV on NBC, with tip moved to 11:00 PM ET (Blazer's Edge)."
+    "text": "The Jan. 12 game at Portland moves to NBC, with tip at 11:00 PM ET (Blazer's Edge)."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Monday vs Kings, 7:00 PM, TV27",
-   "text": "Sacramento (4-23, 2-10 on the road) lost 119-107 at Miami Sunday (Darius Acuff Jr. 25 pts, 13 ast; Domantas Sabonis 20 pts, 15 reb), so this is the second night of a back-to-back. Keegan Murray (left ankle) and Ben Simmons (Achilles, season) are out. Acuff averages 24.7 points and 7.2 assists (AP). Orlando won the first meeting 107-100 in Sacramento on Nov 10 and opens a four-game homestand at 2-8 at home.",
-   "line": "ORL -10.5, total 218.5, ML about ORL -500 (market line via PredictEm and Bleacher Nation; no book named)"
+  "recap": {
+   "title": "Magic 136, Kings 103",
+   "text": "Orlando shot 9-of-15 from three in the first quarter and led 70-49 at halftime, scoring 32 or more in each of the first three quarters. Bane had 14 in the first quarter and added three more triples in the third. Suggs had 16 points and 8 assists before the break. Sacramento, on the second night of a back-to-back under interim coach Mike Woodson, fell to 4-24; Darius Acuff Jr. had 17 points and 6 assists.",
+   "leaders": "Bane 30 pts; Suggs 22 pts, 11 ast; Vucevic 18 pts; Carter Jr. 15 pts"
   },
-  "watch": "Tonight vs Sacramento (7:00 PM, TV27), then Wednesday vs Charlotte. Wagner's re-evaluation window closes Wednesday; watch for any trade or roster move to replace Bitadze."
+  "preview": null,
+  "watch": "Wednesday vs Charlotte (7:00 PM, TV27). Watch Wagner's re-evaluation and any move to replace Bitadze."
  },
  "schedule": {
   "cup": {
@@ -676,9 +672,15 @@
     "d": "2026-12-21",
     "ha": "H",
     "id": "r20261221",
-    "note": "Sacramento (4-23, 2-10 on the road) lost 119-107 at Miami Sunday (Acuff 25 pts, 13 ast; Sabonis 20 pts, 15 reb), so this is the second night of a back-to-back. Keegan Murray (left ankle) and Ben Simmons (Achilles) are out. Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season). Market line: ORL -10.5, total 218.5 (PredictEm; no book named). Orlando won the first meeting 107-100 in Sacramento Nov 10. First of four straight home games; Orlando is 2-8 at home.",
+    "note": "Orlando swept the season series (107-100 at Sacramento Nov 10). First of four straight home games.",
     "opp": "SAC",
-    "res": null,
+    "res": {
+     "us": 136,
+     "them": 103,
+     "wl": "W",
+     "ot": "",
+     "note": "Bane 30 pts (7-of-9 3PT), Suggs 22 pts and 11 ast, Vucevic 18, Carter Jr. 15. Orlando led 70-49 at halftime."
+    },
     "t": "7:00 PM",
     "tag": "",
     "tv": "TV27, DAZN",
@@ -1494,13 +1496,13 @@
     },
     {
      "abbr": "ORL",
-     "w": 14,
+     "w": 15,
      "l": 13,
-     "gb": 6.0,
-     "home": "2-8",
+     "gb": 5.5,
+     "home": "3-8",
      "away": "12-5",
      "l10": "7-3",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "abbr": "TOR",
@@ -1582,7 +1584,8 @@
      "l10": "3-7",
      "strk": "L7"
     }
-   ]
+   ],
+   "note": "Orlando and Sacramento rows updated after Dec. 21; other rows as of earlier Dec. 21 data."
   },
   "projected": {
    "asOf": "2026-09-11",
@@ -2115,7 +2118,7 @@
      "reb": 2
     },
     "name": "Colin Castleton",
-    "note": "Averaged 18.5 and 10.5 for Osceola.",
+    "note": "Averaged 18.5 and 10.5 for Osceola. Played 17 min vs Kings Dec. 21 (2 pts, 3 reb, 2 blk).",
     "num": "14",
     "pos": "C",
     "status": "Healthy",
@@ -2173,7 +2176,7 @@
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 19)",
-  "updatedAt": "2026-12-21T11:15:38Z"
+  "updatedAt": "2026-12-22T03:22:55Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
