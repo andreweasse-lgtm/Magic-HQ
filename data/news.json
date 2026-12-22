@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-22-next-opponent-charlotte-has-won-five-of",
+   "d": "2026-12-22",
+   "cat": "Game",
+   "headline": "Next opponent Charlotte has won five of its last six",
+   "summary": "The Hornets (10-18) beat Philadelphia 107-96 Monday, outrebounding the 76ers 54-26. Grayson Allen scored 22 and Coby White had 18, including eight in the final 1:41; Moussa Diabate left after an elbow to the head. Charlotte plays at Orlando on Wednesday.",
+   "source": "TalkBasket",
+   "url": "https://www.talkbasket.net/235538-coby-white-closes-as-hornets-stun-76ers",
+   "flag": null,
+   "addedAt": "2026-12-22T11:15:10Z"
+  },
+  {
+   "id": "2026-12-21-isaac-progressing-bitadze-likely-headed",
+   "d": "2026-12-21",
+   "cat": "Injury",
+   "headline": "Isaac \"progressing\"; Bitadze likely headed for surgery",
+   "summary": "Sean Sweeney said Jonathan Isaac is progressing from a left knee sprain and doing more on the court, with his return depending on how he responds to treatment. Goga Bitadze said he will \"probably\" have surgery on his ruptured left pectoral tendon.",
+   "source": "Orlando Sentinel (via Hoops Rumors)",
+   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-boozer-wemby-vassell-nets-bitadze-isaac.html",
+   "flag": null,
+   "addedAt": "2026-12-22T11:15:10Z"
+  },
+  {
+   "id": "2026-12-21-suggs-nominated-for-east-player-of-the-w",
+   "d": "2026-12-21",
+   "cat": "Player",
+   "headline": "Suggs nominated for East Player of the Week",
+   "summary": "Jalen Suggs, who scored a career-high 45 at Brooklyn, was among the East nominees for the week of Dec 14-20. Boston's Jayson Tatum won the award.",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/austin-reaves-jayson-tatum-named-players-of-the-week.html",
+   "flag": null,
+   "addedAt": "2026-12-22T11:15:10Z"
+  },
+  {
+   "id": "2026-12-21-bane-ties-franchise-mark-for-seven-three",
+   "d": "2026-12-21",
+   "cat": "Player",
+   "headline": "Bane ties franchise mark for seven-three games",
+   "summary": "Desmond Bane's 7-of-9 night from three against Sacramento tied Dennis Scott and Nick Anderson for the most games with seven or more threes in Magic history. Orlando made 18 threes and outscored the Kings by 30 from deep.",
+   "source": "Magic On SI (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/jalen-suggs-magic-left-kings-025139773.html",
+   "flag": null,
+   "addedAt": "2026-12-22T11:15:10Z"
+  },
+  {
    "id": "2026-12-21-magic-rout-kings-136-103-behind-banes-30",
    "d": "2026-12-21",
    "cat": "Game",
@@ -2936,50 +2980,6 @@
    "url": "https://www.hoopsrumors.com/2026/09/magic-adding-kevin-knox-on-exhibit-10-contract-4-others-signed-waived.html",
    "flag": null,
    "addedAt": "2026-09-24T08:48:08Z"
-  },
-  {
-   "id": "2026-09-22-magic-sign-and-waive-four-to-lock-up-g-lea",
-   "d": "2026-09-22",
-   "cat": "G League",
-   "headline": "Magic sign and waive four to lock up G League rights",
-   "summary": "Orlando signed Ace Baldwin Jr., Ricky Council IV, Jarron Cumberland and Au'Diese Toney to Exhibit 10 deals and waived all four the same day, securing their returning-player rights for Osceola. Baldwin and Cumberland played for Osceola last season; Council and Toney came over in trades for their G League rights.",
-   "source": "Sports Illustrated / RotoWire",
-   "url": "https://www.si.com/nba/magic/onsi/orlando-magic-players-signed-training-camp-contracts",
-   "flag": null,
-   "addedAt": "2026-09-24T01:08:34Z"
-  },
-  {
-   "d": "2026-09-22",
-   "cat": "Player",
-   "headline": "Cain, Penda and Bitadze fighting for their jobs in camp",
-   "summary": "Jamal Cain's $2.6M salary is non-guaranteed. Goga Bitadze projects as the third center behind Carter Jr. and Vucevic. Penda is viewed as the long-term defensive forward off the bench.",
-   "source": "Magic On SI",
-   "url": "https://www.si.com/nba/magic/onsi/3-orlando-magic-players-fighting-for-their-job-this-preseason",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-22-cain-penda-and-bitadze-fighting-for-thei"
-  },
-  {
-   "d": "2026-09-22",
-   "cat": "Team/Business",
-   "headline": "Magic Youth Foundation commits $1.8M for 2026-27",
-   "summary": "The first $775K goes to 21 Central Florida nonprofits, with a second round in Feb 2027. The foundation also launched the OMYF Collective for nonprofit leaders.",
-   "source": "WFTV",
-   "url": "https://www.wftv.com/news/local/orlando-magic-youth-foundation-commits-18-million-central-florida-nonprofits/EJABZPHDA5CZ5FHOWER3IJSS5E/",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-22-magic-youth-foundation-commits-1-8m-for-"
-  },
-  {
-   "d": "2026-09-22",
-   "cat": "Player",
-   "headline": "Season preview: getting Franz and Suggs healthy is priority one",
-   "summary": "Wagner played 34 games last season and Suggs 57. The preview names Anthony Black a breakout candidate and flags 3-point shooting and a defensive slide from 2nd to 13th.",
-   "source": "NBA.com",
-   "url": "https://www.nba.com/news/2026-27-season-preview-orl",
-   "flag": null,
-   "addedAt": "2026-09-23T00:47:00Z",
-   "id": "2026-09-22-season-preview-getting-franz-and-suggs-h"
   }
  ]
 }
