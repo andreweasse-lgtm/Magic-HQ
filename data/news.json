@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-23-magic-3-5-point-favorites-over-hornets-t",
+   "d": "2026-12-23",
+   "cat": "Game",
+   "headline": "Magic 3.5-point favorites over Hornets tonight",
+   "summary": "DraftKings has Orlando -3.5 with a total of 207.5 and a moneyline of ORL -154 / CHA +129 for tonight's 7:00 PM game at Kia Center. Orlando was a 2.5-point favorite Tuesday evening.",
+   "source": "ScoresAndOdds",
+   "url": "https://www.scoresandodds.com/nba/hornets-vs-magic",
+   "flag": null,
+   "addedAt": "2026-12-23T11:13:38Z"
+  },
+  {
+   "id": "2026-12-22-banchero-starts-contact-work-reports-no",
+   "d": "2026-12-22",
+   "cat": "Injury",
+   "headline": "Banchero starts contact work, reports no swelling or pain",
+   "summary": "Paolo Banchero told the Orlando Sentinel Tuesday he is \"starting to bump, starting to sprint\" to stress his right ankle and has had no swelling or pain afterward. He is still out Wednesday and the team has not set a return date.",
+   "source": "Orlando Sentinel (via Heavy, Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-star-paolo-banchero-reveals-043719417.html",
+   "flag": null,
+   "addedAt": "2026-12-23T11:13:38Z"
+  },
+  {
+   "id": "2026-12-22-wagner-ruled-out-vs-hornets-sixth-straig",
+   "d": "2026-12-22",
+   "cat": "Injury",
+   "headline": "Wagner ruled out vs Hornets, sixth straight missed game",
+   "summary": "Franz Wagner (left ankle sprain) is listed out on the official injury report for Wednesday against Charlotte. He has not played since Dec 12, and the Magic have not given an update since his 7-to-10-day re-evaluation window.",
+   "source": "Athlon Sports (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-announce-franz-wagner-news-221223995.html",
+   "flag": null,
+   "addedAt": "2026-12-23T11:13:38Z"
+  },
+  {
+   "id": "2026-12-22-suggs-averaging-24-5-points-over-last-si",
+   "d": "2026-12-22",
+   "cat": "Player",
+   "headline": "Suggs averaging 24.5 points over last six games",
+   "summary": "Jalen Suggs has averaged 24.5 points, 6 rebounds and 6.5 assists over the last six games, and his 22 points and 11 assists Monday made him the first Magic player with 20 and 10 in under 25 minutes. Desmond Bane leads the NBA with 116 made threes.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-guard-jalen-suggs-finds-201200871.html",
+   "flag": null,
+   "addedAt": "2026-12-23T11:13:38Z"
+  },
+  {
    "id": "2026-12-22-next-opponent-charlotte-has-won-five-of",
    "d": "2026-12-22",
    "cat": "Game",
@@ -2969,17 +3013,6 @@
    "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/09/25/all-these-guys-have-shown-different-things-across-the/91941666007/",
    "flag": null,
    "addedAt": "2026-09-26T08:52:15Z"
-  },
-  {
-   "id": "2026-09-23-magic-sign-kevin-knox-ii-to-exhibit-10-dea",
-   "d": "2026-09-23",
-   "cat": "Roster",
-   "headline": "Magic sign Kevin Knox II to Exhibit 10 deal",
-   "summary": "Knox, the No. 9 pick in 2018, joins training camp on an Exhibit 10 deal and will wear No. 24. He averaged 22.7 points, 8.2 rebounds and 2.5 assists for Windy City in the G League last season. Unlike four other Exhibit 10 signees this week, he was not waived same-day; the camp roster stands at 20.",
-   "source": "Hoops Rumors",
-   "url": "https://www.hoopsrumors.com/2026/09/magic-adding-kevin-knox-on-exhibit-10-contract-4-others-signed-waived.html",
-   "flag": null,
-   "addedAt": "2026-09-24T08:48:08Z"
   }
  ]
 }

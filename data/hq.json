@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 15-13 and sixth in the East after a 136-103 win over Sacramento. Next: Wednesday vs Charlotte, 7:00 PM, TV27. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
+  "phaseDetail": "Magic 15-13 and sixth in the East. Tonight vs Charlotte, 7:00 PM, TV27 (ORL -3.5). Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
   "record": {
    "w": 15,
    "l": 13
@@ -57,38 +57,46 @@
    "div": 3
   },
   "streak": "W1",
-  "updatedAt": "2026-12-23T11:05:00Z"
+  "updatedAt": "2026-12-23T11:13:38Z"
  },
  "brief": {
   "d": "2026-12-23",
-  "createdAt": "2026-12-23T11:00:00Z",
-  "headline": "Magic host Charlotte tonight at 7:00 PM, still shorthanded",
-  "summary": "Orlando (15-13, sixth in the East) hosts Charlotte tonight at 7:00 PM on TV27 after a 136-103 win over Sacramento. No new injury news has been confirmed since Monday. Wagner's 7-to-10-day re-evaluation window has closed with no public update found.",
+  "createdAt": "2026-12-23T11:13:38Z",
+  "headline": "Magic host Hornets tonight as 3.5-point favorites; Wagner still out",
+  "summary": "Orlando (15-13, sixth in the East) hosts Charlotte tonight at 7:00 PM on TV27, favored by 3.5 at DraftKings. Franz Wagner is listed out again, his sixth straight missed game, along with Banchero, Isaac, Penda and Nelson. Banchero said Tuesday he has started contact work with no swelling or pain afterward.",
   "bullets": [
    {
     "tag": "Next game",
-    "text": "Tonight vs Charlotte (10-18), 7:00 PM, TV27. The teams meet again Dec 29 in Charlotte."
+    "text": "Tonight vs Charlotte (10-18, 2-9 on the road), 7:00 PM, TV27 and DAZN. The Hornets have won five of six; Moussa Diabate (concussion) and Kon Knueppel (hamstring) are out."
    },
    {
     "tag": "Health",
-    "text": "No confirmed update on Wagner (left ankle sprain, re-evaluation window ended), Banchero, Isaac, Penda or Nelson. Check the official injury report before tip. Bitadze is out for the season."
+    "text": "Wagner (left ankle sprain) is out on the official injury report. He last played Dec 12, and the team has given no update since his 7-to-10-day re-evaluation window closed. Banchero, Isaac, Penda and Nelson are also out; Bitadze is out for the season."
+   },
+   {
+    "tag": "Health",
+    "text": "Banchero told the Orlando Sentinel Tuesday he is \"starting to bump, starting to sprint\" and has had no swelling or pain afterward. Still no official return date."
    },
    {
     "tag": "Odds",
-    "text": "No spread or total confirmed yet for tonight."
+    "text": "DraftKings: ORL -3.5, total 207.5, moneyline ORL -154 / CHA +129. Orlando was a 2.5-point favorite Tuesday evening."
+   },
+   {
+    "tag": "Game",
+    "text": "Suggs has averaged 24.5 points, 6 rebounds and 6.5 assists over the last six games. Bane leads the NBA with 116 made threes (Orlando Sentinel)."
    },
    {
     "tag": "Standings",
-    "text": "Orlando is sixth in the East, a half game ahead of New York."
+    "text": "Sixth in the East, a half game ahead of New York and 1.5 games behind Detroit, which won at Oklahoma City Tuesday."
    }
   ],
   "recap": null,
   "preview": {
    "title": "Wednesday vs Hornets, 7:00 PM, TV27",
-   "text": "Charlotte (10-18) has won five of its last six. Orlando is 3-8 at home and still without several key players.",
-   "line": "Not posted yet"
+   "text": "Charlotte has won five of six and has the second-best defensive rating in the league over that stretch (Orlando is third). The Hornets are without Diabate and Knueppel. Orlando is 3-8 at home and still missing Banchero, Wagner, Isaac, Penda, Nelson and Bitadze.",
+   "line": "ORL -3.5, total 207.5 (DraftKings)"
   },
-  "watch": "Tonight's injury report and Wagner's status."
+  "watch": "Tonight vs Charlotte, then Toronto Saturday and Milwaukee Sunday to close the homestand."
  },
  "schedule": {
   "cup": {
@@ -682,7 +690,7 @@
     "d": "2026-12-23",
     "ha": "H",
     "id": "r20261223",
-    "note": "Charlotte (10-18, 2-9 on the road) has won five of six, including a 107-96 home win over Philadelphia Monday with a 54-26 rebounding edge (Grayson Allen 22, Coby White 18). Kon Knueppel (left hamstring) is out; Moussa Diabate left Monday after an elbow to the head. Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season). Both teams are off Tuesday. Line not posted yet.",
+    "note": "Charlotte (10-18, 2-9 on the road) has won five of six, including a 107-96 home win over Philadelphia Monday (Grayson Allen 22, Coby White 18). Moussa Diabate (concussion) and Kon Knueppel (left hamstring) are out. Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season). DraftKings: ORL -3.5, total 207.5, ML ORL -154 / CHA +129.",
     "opp": "CHA",
     "res": null,
     "t": "7:00 PM",
@@ -1329,7 +1337,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-22T11:15:10Z"
+  "updatedAt": "2026-12-23T11:13:38Z"
  },
  "standings": {
   "division": {
@@ -1424,7 +1432,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "rows": [
     {
      "abbr": "BOS",
@@ -1468,13 +1476,13 @@
     },
     {
      "abbr": "DET",
-     "w": 16,
+     "w": 17,
      "l": 12,
-     "gb": 4.5,
+     "gb": 4.0,
      "home": "7-7",
-     "away": "9-5",
-     "l10": "4-6",
-     "strk": "L1"
+     "away": "10-5",
+     "l10": "5-5",
+     "strk": "W1"
     },
     {
      "abbr": "ORL",
@@ -1509,12 +1517,12 @@
     {
      "abbr": "TOR",
      "w": 12,
-     "l": 16,
-     "gb": 8.5,
+     "l": 17,
+     "gb": 9.0,
      "home": "7-8",
-     "away": "5-8",
-     "l10": "5-5",
-     "strk": "W2"
+     "away": "5-9",
+     "l10": "4-6",
+     "strk": "L1"
     },
     {
      "abbr": "CHI",
@@ -1547,6 +1555,16 @@
      "strk": "W2"
     },
     {
+     "abbr": "WAS",
+     "w": 11,
+     "l": 19,
+     "gb": 10.5,
+     "home": "6-8",
+     "away": "5-11",
+     "l10": "4-6",
+     "strk": "W1"
+    },
+    {
      "abbr": "CHA",
      "w": 10,
      "l": 18,
@@ -1555,16 +1573,6 @@
      "away": "2-9",
      "l10": "6-4",
      "strk": "W1"
-    },
-    {
-     "abbr": "WAS",
-     "w": 10,
-     "l": 19,
-     "gb": 11.0,
-     "home": "5-8",
-     "away": "5-11",
-     "l10": "3-7",
-     "strk": "L1"
     },
     {
      "abbr": "MIL",
@@ -1675,7 +1683,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-22T11:15:10Z"
+  "updatedAt": "2026-12-23T11:13:38Z"
  },
  "roster": {
   "players": [
@@ -1705,7 +1713,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Monday vs Sacramento; has missed 26 straight games. Told the Orlando Sentinel Dec 20 he is sprinting again and \"starting to turn a corner,\" hopes to join full-court scrimmages with the \"stay ready group\" and wants live play \"in the next week or two,\" saying he will be back \"the next couple weeks.\" Still no official timeline."
+    "statusNote": "Out Wednesday vs Charlotte (official injury report). Told the Orlando Sentinel Dec 22 he is \"starting to bump, starting to sprint\" to stress the ankle and has had no swelling or pain afterward: \"I feel great.\" Said Dec 20 he wants live play \"in the next week or two\" and will be back \"the next couple weeks.\" Still no official timeline. Has not played since Oct 23."
    },
    {
     "age": 25,
@@ -1733,7 +1741,7 @@
     "num": "22",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Monday vs Sacramento, his fifth straight missed game. MRI Dec 13 confirmed the sprain; re-evaluation in 7 to 10 days, around Dec 20 to 23 (NBA.com). RotoWire said Dec 21 he is expected to be re-evaluated soon; no team update yet."
+    "statusNote": "Out Wednesday vs Charlotte (official injury report), his sixth straight missed game; last played Dec 12 at Philadelphia. MRI Dec 13 confirmed the sprain with a re-evaluation in 7 to 10 days (NBA.com). That window has passed with no public update from the team."
    },
    {
     "age": 28,
@@ -1951,7 +1959,7 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Monday vs Sacramento; no timetable. Sean Sweeney said Dec 21 he is \"progressing\" and \"doing more on the court, doing more in terms of basketball movements and things to get himself ready to play\"; his return depends on how he responds to treatment (Orlando Sentinel via Hoops Rumors). Told the Sentinel Dec 1 a nerve problem in his left knee kept setting him back. Has not played since March 3."
+    "statusNote": "Out Wednesday vs Charlotte (left knee injury management); no timetable. Sean Sweeney said Dec 21 he is \"progressing\" and \"doing more on the court, doing more in terms of basketball movements and things to get himself ready to play\" (Orlando Sentinel via Hoops Rumors). Told the Sentinel Dec 1 a nerve problem in his left knee kept setting him back. Has not played since March 3."
    },
    {
     "age": 31,
@@ -2085,7 +2093,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Out Monday vs Sacramento; has missed all 28 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
+    "statusNote": "Out Wednesday vs Charlotte; has missed all 28 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
    },
    {
     "age": 26,
@@ -2163,11 +2171,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Monday vs Sacramento. Had a second procedure on his left ankle, reported Dec 10 by Jason Beede of the Orlando Sentinel; no return timeline. Sweeney said Dec 10 he is \"still going through the injury return-to-play protocol.\" Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
+    "statusNote": "Out Wednesday vs Charlotte. Had a second procedure on his left ankle, reported Dec 10 by Jason Beede of the Orlando Sentinel; no return timeline. Sweeney said Dec 10 he is \"still going through the injury return-to-play protocol.\" Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 21)",
-  "updatedAt": "2026-12-22T11:15:10Z"
+  "updatedAt": "2026-12-23T11:13:38Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
