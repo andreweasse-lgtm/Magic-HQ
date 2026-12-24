@@ -2,7 +2,7 @@
  "meta": {
   "away": "12-5",
   "coach": "Sean Sweeney",
-  "home": "3-8",
+  "home": "3-9",
   "keyDates": [
    {
     "d": "2027-01-07",
@@ -30,15 +30,15 @@
     "label": "Regular season ends"
    }
   ],
-  "l10": "7-3",
+  "l10": "6-4",
   "lastGame": {
-   "d": "2026-12-21",
-   "opp": "SAC",
+   "d": "2026-12-23",
+   "opp": "CHA",
    "ha": "H",
-   "us": 136,
-   "them": 103,
-   "wl": "W",
-   "label": "vs Kings"
+   "us": 114,
+   "them": 129,
+   "wl": "L",
+   "label": "vs Hornets"
   },
   "lastSeason": {
    "l": 37,
@@ -46,57 +46,49 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 15-13 and sixth in the East. Tonight vs Charlotte, 7:00 PM, TV27 (ORL -3.5). Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
+  "phaseDetail": "Magic 15-14 after a 129-114 home loss to Charlotte. Next: Saturday vs Toronto. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
   "record": {
    "w": 15,
-   "l": 13
+   "l": 14
   },
   "season": "2026-27",
   "standing": {
    "conf": 6,
    "div": 3
   },
-  "streak": "W1",
-  "updatedAt": "2026-12-23T17:57:21Z"
+  "streak": "L1",
+  "updatedAt": "2026-12-24T02:43:41Z"
  },
  "brief": {
   "d": "2026-12-23",
-  "createdAt": "2026-12-23T11:13:38Z",
-  "headline": "Magic host Hornets tonight as 3.5-point favorites; Wagner still out",
-  "summary": "Orlando (15-13, sixth in the East) hosts Charlotte tonight at 7:00 PM on TV27, favored by 3.5 at DraftKings. Franz Wagner is listed out again, his sixth straight missed game, along with Banchero, Isaac, Penda and Nelson. Banchero said Tuesday he has started contact work with no swelling or pain afterward.",
+  "createdAt": "2026-12-24T02:43:41Z",
+  "headline": "Hornets beat short-handed Magic 129-114 at home",
+  "summary": "Orlando fell to 15-14 and 3-9 at home, losing to Charlotte 129-114 without Banchero, Wagner, Isaac, Penda and Nelson. Charlotte shot 54% and led 99-85 after three; the Magic cut it to seven in the fourth before Dennis Schroder scored five straight. Toronto visits Saturday.",
   "bullets": [
    {
-    "tag": "Next game",
-    "text": "Tonight vs Charlotte (10-18, 2-9 on the road), 7:00 PM, TV27 and DAZN. The Hornets have won five of six; Moussa Diabate (concussion) and Kon Knueppel (hamstring) are out."
-   },
-   {
-    "tag": "Health",
-    "text": "Wagner (left ankle sprain) is out on the official injury report. He last played Dec 12, and the team has given no update since his 7-to-10-day re-evaluation window closed. Banchero, Isaac, Penda and Nelson are also out; Bitadze is out for the season."
-   },
-   {
-    "tag": "Health",
-    "text": "Banchero told the Orlando Sentinel Tuesday he is \"starting to bump, starting to sprint\" and has had no swelling or pain afterward. Still no official return date."
-   },
-   {
-    "tag": "Odds",
-    "text": "DraftKings: ORL -3.5, total 207.5, moneyline ORL -154 / CHA +129. Orlando was a 2.5-point favorite Tuesday evening."
-   },
-   {
     "tag": "Game",
-    "text": "Suggs has averaged 24.5 points, 6 rebounds and 6.5 assists over the last six games. Bane leads the NBA with 116 made threes (Orlando Sentinel)."
+    "text": "Charlotte 129, Orlando 114. Brandon Miller scored 35 for the Hornets; Desmond Bane led Orlando with 28. The Hornets shot 54% (44-82) to Orlando 46%; rebounds were close, 39-37 Orlando."
    },
    {
     "tag": "Standings",
-    "text": "Sixth in the East, a half game ahead of New York and 1.5 games behind Detroit, which won at Oklahoma City Tuesday."
+    "text": "Magic are 15-14 and 3-9 at home. Full East standings were not re-confirmed overnight."
+   },
+   {
+    "tag": "Health",
+    "text": "No new injury news after the game. Banchero, Wagner, Isaac, Penda and Nelson were out; Bitadze is out for the season."
+   },
+   {
+    "tag": "Next game",
+    "text": "Saturday vs Toronto, then Sunday vs Milwaukee to close the homestand."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Wednesday vs Hornets, 7:00 PM, TV27",
-   "text": "Charlotte has won five of six and has the second-best defensive rating in the league over that stretch (Orlando is third). The Hornets are without Diabate and Knueppel. Orlando is 3-8 at home and still missing Banchero, Wagner, Isaac, Penda, Nelson and Bitadze.",
-   "line": "ORL -3.5, total 207.5 (DraftKings)"
+  "recap": {
+   "title": "Hornets 129, Magic 114",
+   "text": "Charlotte led 60-55 at the half and 99-85 after three. Orlando cut it to seven in the fourth, but Schroder hit five straight points and the Hornets pulled away.",
+   "leaders": "Bane 28 pts; Miller 35 pts for CHA"
   },
-  "watch": "Tonight vs Charlotte, then Toronto Saturday and Milwaukee Sunday to close the homestand."
+  "preview": null,
+  "watch": "Saturday vs Toronto, then Milwaukee Sunday."
  },
  "schedule": {
   "cup": {
@@ -692,7 +684,13 @@
     "id": "r20261223",
     "note": "Charlotte (10-18, 2-9 on the road) has won five of six, including a 107-96 home win over Philadelphia Monday (Grayson Allen 22, Coby White 18). Moussa Diabate (concussion) and Kon Knueppel (left hamstring) are out. Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season). DraftKings: ORL -3.5, total 207.5, ML ORL -154 / CHA +129.",
     "opp": "CHA",
-    "res": null,
+    "res": {
+     "us": 114,
+     "them": 129,
+     "wl": "L",
+     "ot": "",
+     "note": "Bane 28 pts; Miller 35 for CHA; Charlotte shot 54% and led 99-85 after three; Schroder scored five straight in the fourth after Orlando cut it to seven"
+    },
     "t": "7:00 PM",
     "tag": "",
     "tv": "TV27, DAZN",
