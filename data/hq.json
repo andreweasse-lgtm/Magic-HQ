@@ -57,38 +57,26 @@
    "div": 3
   },
   "streak": "L1",
-  "updatedAt": "2026-12-24T02:43:41Z"
+  "updatedAt": "2026-12-24T10:57:34Z"
  },
  "brief": {
-  "d": "2026-12-23",
-  "createdAt": "2026-12-24T02:43:41Z",
-  "headline": "Hornets beat short-handed Magic 129-114 at home",
-  "summary": "Orlando fell to 15-14 and 3-9 at home, losing to Charlotte 129-114 without Banchero, Wagner, Isaac, Penda and Nelson. Charlotte shot 54% and led 99-85 after three; the Magic cut it to seven in the fourth before Dennis Schroder scored five straight. Toronto visits Saturday.",
+  "d": "2026-12-24",
+  "createdAt": "2026-12-24T10:57:34Z",
+  "headline": "Quiet Christmas Eve; Magic off until Saturday vs Toronto",
+  "summary": "No Magic game today and no new confirmed injury or roster news since the 129-114 loss to Charlotte. Orlando is 15-14 and hosts Toronto on Saturday, then Milwaukee on Sunday.",
   "bullets": [
    {
-    "tag": "Game",
-    "text": "Charlotte 129, Orlando 114. Brandon Miller scored 35 for the Hornets; Desmond Bane led Orlando with 28. The Hornets shot 54% (44-82) to Orlando 46%; rebounds were close, 39-37 Orlando."
-   },
-   {
-    "tag": "Standings",
-    "text": "Magic are 15-14 and 3-9 at home. Full East standings were not re-confirmed overnight."
-   },
-   {
     "tag": "Health",
-    "text": "No new injury news after the game. Banchero, Wagner, Isaac, Penda and Nelson were out; Bitadze is out for the season."
+    "text": "No confirmed status changes. Banchero, Wagner, Isaac, Penda and Nelson were out against Charlotte; Bitadze is out for the season."
    },
    {
     "tag": "Next game",
-    "text": "Saturday vs Toronto, then Sunday vs Milwaukee to close the homestand."
+    "text": "Saturday vs Toronto, then Sunday vs Milwaukee. Betting lines were not yet confirmed."
    }
   ],
-  "recap": {
-   "title": "Hornets 129, Magic 114",
-   "text": "Charlotte led 60-55 at the half and 99-85 after three. Orlando cut it to seven in the fourth, but Schroder hit five straight points and the Hornets pulled away.",
-   "leaders": "Bane 28 pts; Miller 35 pts for CHA"
-  },
+  "recap": null,
   "preview": null,
-  "watch": "Saturday vs Toronto, then Milwaukee Sunday."
+  "watch": "Saturday vs Toronto; watch the injury report for Banchero and Wagner."
  },
  "schedule": {
   "cup": {
