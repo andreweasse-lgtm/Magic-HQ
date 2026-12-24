@@ -1,13 +1,57 @@
 {
  "items": [
   {
+   "id": "2026-12-23-wagner-expected-back-on-the-practice-cou",
+   "d": "2026-12-23",
+   "cat": "Injury",
+   "headline": "Wagner expected back on the practice court next week",
+   "summary": "The Magic said Franz Wagner is progressing well from his left ankle sprain and is expected to return to the practice court sometime next week. His return to games will depend on how he responds to treatment. He has missed six straight games since Dec 12.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-share-wagner-injury-place-205100374.html",
+   "flag": null,
+   "addedAt": "2026-12-24T11:15:47Z"
+  },
+  {
+   "id": "2026-12-23-jase-richardson-placed-in-concussion-pro",
+   "d": "2026-12-23",
+   "cat": "Injury",
+   "headline": "Jase Richardson placed in concussion protocol",
+   "summary": "Richardson was hit in the head during a Tuesday workout and was ruled out of Wednesday's game against Charlotte. He must clear the NBA's return-to-participation process before playing again.",
+   "source": "Jason Beede, Orlando Sentinel (X)",
+   "url": "https://x.com/therealBeede/status/2135786417787711840",
+   "flag": null,
+   "addedAt": "2026-12-24T11:15:47Z"
+  },
+  {
+   "id": "2026-12-23-next-opponent-toronto-routed-141-104-at",
+   "d": "2026-12-23",
+   "cat": "Game",
+   "headline": "Next opponent Toronto routed 141-104 at Memphis",
+   "summary": "The Grizzlies shot a franchise-record 64.4% against the Raptors, who fell to 12-18 with their fifth loss in seven games. Toronto finishes its road trip Saturday in Orlando.",
+   "source": "Associated Press (via ABC News)",
+   "url": "https://abcnews.com/Sports/wireStory/cedric-coward-scores-24-cam-spencer-adds-21-139161483",
+   "flag": null,
+   "addedAt": "2026-12-24T11:15:47Z"
+  },
+  {
+   "id": "2026-12-23-banchero-vucevic-da-silva-host-holiday-s",
+   "d": "2026-12-23",
+   "cat": "Team/Business",
+   "headline": "Banchero, Vucevic, da Silva host holiday shopping spree",
+   "summary": "About 100 kids from the Boys & Girls Clubs of Central Florida each got $400 in gift cards at Walmart on Tuesday in the 18th annual Magic and PepsiCo event. Banchero said he is ramping up his conditioning.",
+   "source": "WFTV (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/general/articles/orlando-magic-players-treat-100-203739074.html",
+   "flag": null,
+   "addedAt": "2026-12-24T11:15:47Z"
+  },
+  {
    "id": "2026-12-23-hornets-beat-short-handed-magic-129-114",
    "d": "2026-12-23",
    "cat": "Game",
    "headline": "Hornets beat short-handed Magic 129-114",
-   "summary": "Brandon Miller scored 35 and Charlotte shot 54% in a 129-114 win in Orlando. Desmond Bane had 28 for the Magic, who fell to 15-14.",
-   "source": "VAVEL USA",
-   "url": "https://www.vavel.com/en-us/nba/2026/12/23/1285001-hornets-vs-magic-live-score-updates-stats-and-nba-play-by-play.html",
+   "summary": "Brandon Miller scored 35 and Charlotte made 18 of 36 threes in a 129-114 win in Orlando. Desmond Bane had 28, Anthony Black 19 and Nikola Vucevic 16 for the Magic, whose 13 turnovers led to 21 Hornets points. Orlando fell to 15-14 and 3-9 at home.",
+   "source": "NBA.com/Magic (Josh Cohen)",
+   "url": "https://www.nba.com/magic/news/orlando-magic-unable-to-cool-off-charlotte-hornets-20261223",
    "flag": null,
    "addedAt": "2026-12-24T02:43:41Z"
   },
@@ -21,6 +65,17 @@
    "url": "https://www.scoresandodds.com/nba/hornets-vs-magic",
    "flag": null,
    "addedAt": "2026-12-23T11:13:38Z"
+  },
+  {
+   "id": "2026-12-22-banchero-expected-to-end-futures-league",
+   "d": "2026-12-22",
+   "cat": "Player",
+   "headline": "Banchero expected to end Futures League backing",
+   "summary": "Banchero, a team owner in the new under-18 Futures League, is expected to withdraw his support and keep his Nike relationship after Nike voided Kevin Durant's deal, ESPN's Shams Charania reported. LeBron James is also expected to pull out.",
+   "source": "ESPN",
+   "url": "https://www.espn.co.uk/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit",
+   "flag": null,
+   "addedAt": "2026-12-24T11:15:47Z"
   },
   {
    "id": "2026-12-22-banchero-starts-contact-work-reports-no",
@@ -243,17 +298,6 @@
    "addedAt": "2026-12-18T11:12:41Z"
   },
   {
-   "id": "2026-12-17-cavaliers-beat-magic-130-112-on-steele-night",
-   "d": "2026-12-17",
-   "cat": "Game",
-   "headline": "Cavaliers beat Magic 130-112 on David Steele Night",
-   "summary": "Bane scored 22 for Orlando, but Cleveland shot 52% and the Magic turned it over 15 times. Banchero and Wagner remained out; Orlando visits Brooklyn Friday.",
-   "source": "NBA.com/magic",
-   "url": "https://www.nba.com/magic/news/orlando-magics-defense-falters-in-loss-to-cleveland-cavaliers-20261216",
-   "flag": null,
-   "addedAt": "2026-12-17T10:37:17Z"
-  },
-  {
    "id": "2026-12-17-carter-jr-tweaks-left-ankle-returns",
    "d": "2026-12-17",
    "cat": "Injury",
@@ -263,6 +307,17 @@
    "url": "https://sports.yahoo.com/nba/articles/beede-breakdown-slow-start-hurts-023300152.html",
    "flag": null,
    "addedAt": "2026-12-17T11:12:51Z"
+  },
+  {
+   "id": "2026-12-17-cavaliers-beat-magic-130-112-on-steele-night",
+   "d": "2026-12-17",
+   "cat": "Game",
+   "headline": "Cavaliers beat Magic 130-112 on David Steele Night",
+   "summary": "Bane scored 22 for Orlando, but Cleveland shot 52% and the Magic turned it over 15 times. Banchero and Wagner remained out; Orlando visits Brooklyn Friday.",
+   "source": "NBA.com/magic",
+   "url": "https://www.nba.com/magic/news/orlando-magics-defense-falters-in-loss-to-cleveland-cavaliers-20261216",
+   "flag": null,
+   "addedAt": "2026-12-17T10:37:17Z"
   },
   {
    "id": "2026-12-15-nets-see-banchero-as-dream-trade-target",
@@ -2641,6 +2696,17 @@
    "addedAt": "2026-10-26T09:30:00Z"
   },
   {
+   "id": "2026-10-24-osceola-drafts-kasean-pryor-no-3",
+   "d": "2026-10-24",
+   "cat": "G League",
+   "headline": "Osceola drafts Kasean Pryor No. 3 in G League draft",
+   "summary": "The Osceola Magic took Kasean Pryor with the third overall pick in the NBA G League draft on Oct 24 and Emmitt Matthews Jr. with the first pick of the second round. Osceola opens its season Nov 8 against the OKC Blue.",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/10/2026-nba-g-league-draft-results.html",
+   "flag": null,
+   "addedAt": "2026-10-27T11:17:10Z"
+  },
+  {
    "id": "2026-10-24-banchero-will-not-travel-to-new-york",
    "d": "2026-10-24",
    "cat": "Injury",
@@ -2683,17 +2749,6 @@
    "url": "https://clutchpoints.com/nba/orlando-magic/magic-news-sean-sweeney-confirms-paolo-banchero-ankle-injury-vs-timberwolves",
    "flag": null,
    "addedAt": "2026-10-24T08:30:00Z"
-  },
-  {
-   "id": "2026-10-24-osceola-drafts-kasean-pryor-no-3",
-   "d": "2026-10-24",
-   "cat": "G League",
-   "headline": "Osceola drafts Kasean Pryor No. 3 in G League draft",
-   "summary": "The Osceola Magic took Kasean Pryor with the third overall pick in the NBA G League draft on Oct 24 and Emmitt Matthews Jr. with the first pick of the second round. Osceola opens its season Nov 8 against the OKC Blue.",
-   "source": "Hoops Rumors",
-   "url": "https://www.hoopsrumors.com/2026/10/2026-nba-g-league-draft-results.html",
-   "flag": null,
-   "addedAt": "2026-10-27T11:17:10Z"
   },
   {
    "id": "2026-10-23-timberwolves-outrebound-magic-60-43-in-rout",

@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 15-14 after a 129-114 home loss to Charlotte. Next: Saturday vs Toronto. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
+  "phaseDetail": "Magic 15-14, sixth in the East, after a 129-114 home loss to Charlotte. Next: Saturday vs Toronto. Out: Banchero, Wagner, Isaac, Penda, Nelson, Richardson (concussion protocol); Bitadze out for the season.",
   "record": {
    "w": 15,
    "l": 14
@@ -57,26 +57,46 @@
    "div": 3
   },
   "streak": "L1",
-  "updatedAt": "2026-12-24T10:57:34Z"
+  "updatedAt": "2026-12-24T11:15:47Z"
  },
  "brief": {
   "d": "2026-12-24",
-  "createdAt": "2026-12-24T10:57:34Z",
-  "headline": "Quiet Christmas Eve; Magic off until Saturday vs Toronto",
-  "summary": "No Magic game today and no new confirmed injury or roster news since the 129-114 loss to Charlotte. Orlando is 15-14 and hosts Toronto on Saturday, then Milwaukee on Sunday.",
+  "createdAt": "2026-12-24T11:15:47Z",
+  "headline": "Wagner targets practice next week; Richardson in concussion protocol",
+  "summary": "Orlando (15-14, sixth in the East) is off until Saturday's home game against Toronto. The team said Franz Wagner is progressing well from his left ankle sprain and is expected back on the practice court sometime next week. Jase Richardson entered the concussion protocol after being hit in the head during a workout and missed Wednesday's loss to Charlotte.",
   "bullets": [
    {
     "tag": "Health",
-    "text": "No confirmed status changes. Banchero, Wagner, Isaac, Penda and Nelson were out against Charlotte; Bitadze is out for the season."
+    "text": "Franz Wagner (left ankle sprain, out since Dec 12) is \"progressing well\" and expected to return to the practice court sometime next week, per the team. His return to games depends on how he responds to treatment (Orlando Sentinel)."
+   },
+   {
+    "tag": "Health",
+    "text": "Jase Richardson is in the concussion protocol after being hit in the head during a workout Tuesday and missed Wednesday's game. Banchero, Isaac, Penda and Nelson remain out; Bitadze is out for the season."
+   },
+   {
+    "tag": "Game",
+    "text": "Wednesday's 129-114 loss to Charlotte: Bane 28, Black 19 off the bench, Vucevic 16 and 8 rebounds, Suggs 15 and 9 assists. Orlando's 13 turnovers led to 21 Hornets points. Sweeney: \"I thought the on-ball defense tonight wasn't where we needed it to be.\""
+   },
+   {
+    "tag": "Standings",
+    "text": "Orlando is sixth in the East at 15-14, a half game ahead of the Knicks (15-15) and 1.5 games behind Detroit (17-13). The Magic are 3-9 at home and 12-5 on the road."
    },
    {
     "tag": "Next game",
-    "text": "Saturday vs Toronto, then Sunday vs Milwaukee. Betting lines were not yet confirmed."
+    "text": "Toronto (12-18) visits Saturday at 7:00 PM after losing 141-104 at Memphis Wednesday, its fifth loss in seven games. Betting lines are not posted yet."
+   },
+   {
+    "tag": "Community",
+    "text": "Banchero, Vucevic and da Silva took about 100 Boys & Girls Clubs of Central Florida kids on a holiday shopping spree Tuesday, the 18th year of the Magic and PepsiCo event (WFTV)."
    }
   ],
   "recap": null,
-  "preview": null,
-  "watch": "Saturday vs Toronto; watch the injury report for Banchero and Wagner."
+  "preview": {
+   "title": "Saturday vs Raptors, 7:00 PM, TV27",
+   "text": "Toronto (12-18, 5-10 on the road, L2) closes a three-game road trip after a 141-104 loss at Memphis, where the Grizzlies shot a franchise-record 64.4%. Nate Bittle scored 20 and RJ Barrett 19. Scottie Barnes (hyperextended knee) was ruled out for at least a week on Dec 20, and Jakob Poeltl (right oblique) has been sidelined. The teams split two games in Toronto in October.",
+   "line": "Not posted yet"
+  },
+  "watch": "Saturday vs Toronto at 7:00 PM. Watch the injury report for Richardson and any word on Wagner returning to practice."
  },
  "schedule": {
   "cup": {
@@ -677,7 +697,7 @@
      "them": 129,
      "wl": "L",
      "ot": "",
-     "note": "Bane 28 pts; Miller 35 for CHA; Charlotte shot 54% and led 99-85 after three; Schroder scored five straight in the fourth after Orlando cut it to seven"
+     "note": "Bane 28 pts; Black 19 off the bench; Vucevic 16 pts, 8 reb; Suggs 15 pts, 7 reb, 9 ast. Miller 35, Reid 23, Williams 20, Schroder 19 for CHA. Charlotte shot 54% (18-of-36 from three) and led 60-55 at half and 99-85 after three. Orlando's 13 turnovers led to 21 CHA points. Richardson (concussion protocol) also out. Coby White (groin) and Grayson Allen (knee) left early for CHA."
     },
     "t": "7:00 PM",
     "tag": "",
@@ -688,7 +708,7 @@
     "d": "2026-12-26",
     "ha": "H",
     "id": "r20261226",
-    "note": "",
+    "note": "Toronto (12-18, 5-10 on the road) lost 141-104 at Memphis Wednesday, its fifth loss in seven games; Bittle 20, Barrett 19. Final game of a three-game road trip. Scottie Barnes (hyperextended knee) ruled out at least a week on Dec 20 (CP24); Jakob Poeltl (right oblique) also out. Season series 1-1 (L 129-99 Oct 28, W 121-114 Oct 30, both in Toronto). Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season); Richardson in concussion protocol. Lines not yet posted.",
     "opp": "TOR",
     "res": null,
     "t": "7:00 PM",
@@ -1323,7 +1343,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-23T11:13:38Z"
+  "updatedAt": "2026-12-24T11:15:47Z"
  },
  "standings": {
   "division": {
@@ -1418,157 +1438,157 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "rows": [
     {
      "abbr": "BOS",
-     "w": 21,
+     "w": 22,
      "l": 8,
      "gb": 0.0,
-     "home": "11-2",
+     "home": "12-2",
      "away": "10-6",
-     "l10": "9-1",
-     "strk": "W9"
+     "l10": "10-0",
+     "strk": "W10"
     },
     {
      "abbr": "MIA",
      "w": 20,
-     "l": 9,
-     "gb": 1.0,
-     "home": "13-3",
+     "l": 10,
+     "gb": 2.0,
+     "home": "13-4",
      "away": "7-6",
-     "l10": "8-2",
-     "strk": "W3"
+     "l10": "7-3",
+     "strk": "L1"
     },
     {
      "abbr": "PHI",
      "w": 19,
-     "l": 10,
-     "gb": 2.0,
-     "home": "11-5",
-     "away": "8-5",
-     "l10": "4-6",
-     "strk": "L1"
-    },
-    {
-     "abbr": "ATL",
-     "w": 17,
      "l": 11,
-     "gb": 3.5,
-     "home": "7-6",
-     "away": "10-5",
-     "l10": "5-5",
-     "strk": "L1"
-    },
-    {
-     "abbr": "DET",
-     "w": 17,
-     "l": 12,
-     "gb": 4.0,
-     "home": "7-7",
-     "away": "10-5",
-     "l10": "5-5",
-     "strk": "W1"
-    },
-    {
-     "abbr": "ORL",
-     "w": 15,
-     "l": 13,
-     "gb": 5.5,
-     "home": "3-8",
-     "away": "12-5",
-     "l10": "7-3",
-     "strk": "W1"
-    },
-    {
-     "abbr": "NYK",
-     "w": 15,
-     "l": 14,
-     "gb": 6.0,
-     "home": "7-6",
-     "away": "8-8",
+     "gb": 3.0,
+     "home": "11-6",
+     "away": "8-5",
      "l10": "3-7",
      "strk": "L2"
     },
     {
+     "abbr": "ATL",
+     "w": 18,
+     "l": 11,
+     "gb": 3.5,
+     "home": "8-6",
+     "away": "10-5",
+     "l10": "5-5",
+     "strk": "W1"
+    },
+    {
+     "abbr": "DET",
+     "w": 17,
+     "l": 13,
+     "gb": 5.0,
+     "home": "7-7",
+     "away": "10-6",
+     "l10": "4-6",
+     "strk": "L1"
+    },
+    {
+     "abbr": "ORL",
+     "w": 15,
+     "l": 14,
+     "gb": 6.5,
+     "home": "3-9",
+     "away": "12-5",
+     "l10": "6-4",
+     "strk": "L1"
+    },
+    {
+     "abbr": "NYK",
+     "w": 15,
+     "l": 15,
+     "gb": 7.0,
+     "home": "7-7",
+     "away": "8-8",
+     "l10": "3-7",
+     "strk": "L3"
+    },
+    {
      "abbr": "CLE",
-     "w": 13,
+     "w": 14,
      "l": 17,
      "gb": 8.5,
      "home": "9-8",
-     "away": "4-9",
-     "l10": "4-6",
-     "strk": "W2"
+     "away": "5-9",
+     "l10": "5-5",
+     "strk": "W3"
+    },
+    {
+     "abbr": "CHI",
+     "w": 13,
+     "l": 17,
+     "gb": 9.0,
+     "home": "6-9",
+     "away": "7-8",
+     "l10": "5-5",
+     "strk": "W1"
+    },
+    {
+     "abbr": "IND",
+     "w": 13,
+     "l": 17,
+     "gb": 9.0,
+     "home": "6-7",
+     "away": "7-9",
+     "l10": "7-3",
+     "strk": "W1"
     },
     {
      "abbr": "TOR",
      "w": 12,
-     "l": 17,
-     "gb": 9.0,
+     "l": 18,
+     "gb": 10.0,
      "home": "7-8",
-     "away": "5-9",
+     "away": "5-10",
      "l10": "4-6",
-     "strk": "L1"
-    },
-    {
-     "abbr": "CHI",
-     "w": 12,
-     "l": 17,
-     "gb": 9.0,
-     "home": "6-9",
-     "away": "6-8",
-     "l10": "5-5",
      "strk": "L2"
     },
     {
-     "abbr": "IND",
-     "w": 12,
-     "l": 17,
-     "gb": 9.0,
-     "home": "6-7",
-     "away": "6-9",
-     "l10": "6-4",
-     "strk": "L1"
-    },
-    {
-     "abbr": "BKN",
+     "abbr": "CHA",
      "w": 11,
      "l": 18,
-     "gb": 10.0,
-     "home": "4-10",
-     "away": "7-8",
+     "gb": 10.5,
+     "home": "8-9",
+     "away": "3-9",
      "l10": "6-4",
      "strk": "W2"
     },
     {
-     "abbr": "WAS",
+     "abbr": "BKN",
      "w": 11,
      "l": 19,
-     "gb": 10.5,
-     "home": "6-8",
-     "away": "5-11",
-     "l10": "4-6",
-     "strk": "W1"
+     "gb": 11.0,
+     "home": "4-11",
+     "away": "7-8",
+     "l10": "6-4",
+     "strk": "L1"
     },
     {
-     "abbr": "CHA",
-     "w": 10,
-     "l": 18,
-     "gb": 10.5,
-     "home": "8-9",
-     "away": "2-9",
-     "l10": "6-4",
-     "strk": "W1"
+     "abbr": "WAS",
+     "w": 11,
+     "l": 20,
+     "gb": 11.5,
+     "home": "6-9",
+     "away": "5-11",
+     "l10": "4-6",
+     "strk": "L1"
     },
     {
      "abbr": "MIL",
      "w": 5,
-     "l": 26,
-     "gb": 17.0,
-     "home": "4-12",
+     "l": 27,
+     "gb": 18.0,
+     "home": "4-13",
      "away": "1-14",
-     "l10": "2-8",
-     "strk": "L8"
+     "l10": "1-9",
+     "strk": "L9"
     }
    ]
   },
@@ -1669,7 +1689,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-23T11:13:38Z"
+  "updatedAt": "2026-12-24T11:15:47Z"
  },
  "roster": {
   "players": [
@@ -1727,17 +1747,17 @@
     "num": "22",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Wednesday vs Charlotte (official injury report), his sixth straight missed game; last played Dec 12 at Philadelphia. MRI Dec 13 confirmed the sprain with a re-evaluation in 7 to 10 days (NBA.com). That window has passed with no public update from the team."
+    "statusNote": "Missed Wednesday vs Charlotte, his sixth straight game; last played Dec 12 at Philadelphia. The team said Dec 23 he is \"progressing well\" and expected to return to the practice court sometime next week; his return to games depends on how he responds to treatment (Orlando Sentinel). Was seen working out in the weight room without a boot Dec 21."
    },
    {
     "age": 28,
     "contract": "$39.4M. Signed through 2028-29",
     "cur": {
-     "gp": 27,
-     "pts": 19.2,
+     "gp": 28,
+     "pts": 19.5,
      "reb": 3.5,
      "ast": 3.1,
-     "fg": 0.442
+     "fg": 0.444
     },
     "exp": "6",
     "ht": "6-6",
@@ -1761,11 +1781,11 @@
     "age": 25,
     "contract": "$32.4M. Signed through 2029-30",
     "cur": {
-     "gp": 20,
-     "pts": 13.4,
-     "reb": 5.5,
-     "ast": 5.1,
-     "fg": 0.412
+     "gp": 21,
+     "pts": 13.5,
+     "reb": 5.6,
+     "ast": 5.3,
+     "fg": 0.411
     },
     "exp": "5",
     "ht": "6-5",
@@ -1789,10 +1809,10 @@
     "age": 22,
     "contract": "$10.1M. Final rookie-scale year. No extension; restricted free agent in 2027",
     "cur": {
-     "gp": 24,
-     "pts": 13.0,
-     "reb": 5.0,
-     "ast": 5.1,
+     "gp": 25,
+     "pts": 13.2,
+     "reb": 4.9,
+     "ast": 5.0,
      "fg": 0.426
     },
     "exp": "3",
@@ -1817,11 +1837,11 @@
     "age": 27,
     "contract": "$18.1M. Through 2028-29 (team option in 2028-29)",
     "cur": {
-     "gp": 27,
-     "pts": 12.0,
-     "reb": 8.7,
+     "gp": 28,
+     "pts": 11.9,
+     "reb": 8.5,
      "ast": 1.4,
-     "fg": 0.551
+     "fg": 0.545
     },
     "exp": "8",
     "ht": "6-10",
@@ -1845,11 +1865,11 @@
     "age": 35,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 25,
-     "pts": 4.8,
-     "reb": 4.3,
+     "gp": 26,
+     "pts": 5.2,
+     "reb": 4.4,
      "ast": 1.4,
-     "fg": 0.397
+     "fg": 0.408
     },
     "exp": "15",
     "ht": "6-9",
@@ -1873,11 +1893,11 @@
     "age": 25,
     "contract": "$4.0M. 2027-28 team option ($6.1M) exercised Oct 21; signed through 2027-28",
     "cur": {
-     "gp": 26,
-     "pts": 14.1,
-     "reb": 3.7,
+     "gp": 27,
+     "pts": 13.9,
+     "reb": 3.8,
      "ast": 1.6,
-     "fg": 0.463
+     "fg": 0.462
     },
     "exp": "2",
     "ht": "6-8",
@@ -1951,11 +1971,11 @@
     "age": 31,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 22,
-     "pts": 4.5,
+     "gp": 23,
+     "pts": 4.3,
      "reb": 1.1,
      "ast": 1.5,
-     "fg": 0.388
+     "fg": 0.384
     },
     "exp": "8",
     "ht": "6-0",
@@ -1995,11 +2015,11 @@
      "fg": 0.465
     },
     "cur": {
-     "gp": 9,
-     "pts": 10.8,
-     "reb": 3.6,
-     "ast": 2.2,
-     "fg": 0.403
+     "gp": 10,
+     "pts": 10.7,
+     "reb": 3.4,
+     "ast": 2.3,
+     "fg": 0.418
     },
     "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily). Grew up in Seattle with Banchero, who said Nov 29 that teammates have embraced him and \"he loves to play defense\" (Orlando Sentinel). Debuted Dec 2 at Dallas: 0 points on 0-of-5, 5 rebounds, 3 assists in 13 minutes off the bench."
    },
@@ -2007,11 +2027,11 @@
     "age": 27,
     "contract": "$2.6M. Not fully guaranteed until Jan 10",
     "cur": {
-     "gp": 21,
-     "pts": 4.0,
-     "reb": 2.3,
+     "gp": 22,
+     "pts": 3.8,
+     "reb": 2.2,
      "ast": 0.2,
-     "fg": 0.406
+     "fg": 0.4
     },
     "exp": "4",
     "ht": "6-7",
@@ -2043,7 +2063,7 @@
     },
     "exp": "1",
     "ht": "6-1",
-    "injury": "",
+    "injury": "Concussion",
     "kind": "Standard",
     "last": {
      "ast": 1.1,
@@ -2056,8 +2076,8 @@
     "note": "Averaged 18.3 points in Summer League. Made his first NBA start Oct 25 at New York in place of Banchero.",
     "num": "11",
     "pos": "G",
-    "status": "Healthy",
-    "statusNote": ""
+    "status": "Out",
+    "statusNote": "Placed in the concussion protocol Dec 23 after being hit in the head during a workout Dec 22; missed Wednesday vs Charlotte. Must be symptom-free and cleared by a physician and the NBA concussion program before returning (Orlando Sentinel). Had recently fallen out of the rotation."
    },
    {
     "age": 21,
@@ -2085,11 +2105,11 @@
     "age": 26,
     "contract": "Two-way (final year of eligibility)",
     "cur": {
-     "gp": 7,
-     "pts": 2.0,
-     "reb": 1.3,
-     "ast": 0.4,
-     "fg": 0.625
+     "gp": 8,
+     "pts": 2.5,
+     "reb": 1.9,
+     "ast": 0.5,
+     "fg": 0.667
     },
     "exp": "3",
     "ht": "6-10",
@@ -2113,9 +2133,9 @@
     "age": 28,
     "contract": "Two-way, year 2",
     "cur": {
-     "gp": 14,
-     "pts": 1.6,
-     "reb": 1.5,
+     "gp": 15,
+     "pts": 1.5,
+     "reb": 1.4,
      "ast": 0.6,
      "fg": 0.429
     },
@@ -2160,8 +2180,8 @@
     "statusNote": "Out Wednesday vs Charlotte. Had a second procedure on his left ankle, reported Dec 10 by Jason Beede of the Orlando Sentinel; no return timeline. Sweeney said Dec 10 he is \"still going through the injury return-to-play protocol.\" Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
    }
   ],
-  "statsLabel": "2026-27 per game (through Dec 21)",
-  "updatedAt": "2026-12-23T11:13:38Z"
+  "statsLabel": "2026-27 per game (through Dec 23)",
+  "updatedAt": "2026-12-24T11:15:47Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
