@@ -57,14 +57,18 @@
    "div": 3
   },
   "streak": "L1",
-  "updatedAt": "2026-12-25T11:08:41Z"
+  "updatedAt": "2026-12-25T11:10:56Z"
  },
  "brief": {
   "d": "2026-12-25",
-  "createdAt": "2026-12-25T11:08:41Z",
-  "headline": "Quiet Christmas Day; Magic host Toronto Saturday",
-  "summary": "Orlando (15-14, sixth in the East) has no game Friday and returns home Saturday against Toronto at 7:00 PM. No new injury updates were confirmed today: Banchero, Wagner, Isaac, Penda and Nelson remain out, Richardson is in the concussion protocol, and Bitadze is out for the season.",
+  "createdAt": "2026-12-25T11:10:56Z",
+  "headline": "Quiet Christmas; Magic seek Bitadze exception, host Toronto Saturday",
+  "summary": "Orlando (15-14, sixth in the East) is off Friday and hosts Toronto Saturday at 7:00 PM. The Magic have applied for a disabled player exception worth about $3.8 million after Goga Bitadze's season-ending injury. No new injury updates were confirmed: Banchero, Wagner, Isaac, Penda and Nelson remain out, and Richardson is in the concussion protocol.",
   "bullets": [
+   {
+    "tag": "Front office",
+    "text": "Applied for a disabled player exception of about $3.8 million for Bitadze (The Stein Line; confirmed by the Orlando Sentinel). If granted it can be used through March 10 on a free agent, waiver claim or trade, but Orlando would need an open roster spot."
+   },
    {
     "tag": "Health",
     "text": "No new status changes confirmed. Wagner is expected back on the practice court sometime next week; Richardson remains in the concussion protocol."
@@ -2247,6 +2251,11 @@
     "when": "Summer 2027"
    },
    {
+    "title": "Disabled player exception (Bitadze)",
+    "when": "2027-03-10",
+    "text": "Applied for Dec 23; worth about $3.8M if a league doctor rules Bitadze likely out through June 15. Can be used on a free agent, waiver claim or trade by March 10. Orlando's 15 standard spots are full, so using it would require opening one (Hoops Rumors)."
+   },
+   {
     "title": "Kevin Porter Jr. guarantee",
     "when": "2027-01-07",
     "text": "Partially guaranteed for $350K this season; the rest becomes guaranteed if he is not waived by Jan 7. Hoops Rumors (via HoopsHype's Michael Scotto) reports the second year is non-guaranteed with a July 8 trigger date."
@@ -2600,6 +2609,10 @@
    "Director of pro personnel Becky Bonner left Dec 8 to become general manager of the WNBA's Indiana Fever. She joined the Magic in 2017 (Orlando Sentinel)."
   ],
   "transactions": [
+   {
+    "d": "2026-12-23",
+    "text": "Applied to the NBA for a disabled player exception (about $3.8M, half of Goga Bitadze's $7.6M salary) after his season-ending pectoral injury. Reported by Jake Fischer (The Stein Line) and confirmed by Jason Beede of the Orlando Sentinel (Hoops Rumors)."
+   },
    {
     "d": "2026-12-20",
     "text": "Goga Bitadze ruled out for the season with a ruptured left pectoral tendon (Orlando Magic Daily)."
