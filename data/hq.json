@@ -57,38 +57,38 @@
    "div": 3
   },
   "streak": "L1",
-  "updatedAt": "2026-12-26T02:23:48Z"
+  "updatedAt": "2026-12-26T10:39:37Z"
  },
  "brief": {
-  "d": "2026-12-25",
-  "createdAt": "2026-12-25T11:10:56Z",
-  "headline": "Quiet Christmas; Magic seek Bitadze exception, host Toronto Saturday",
-  "summary": "Orlando (15-14, sixth in the East) is off Friday and hosts Toronto Saturday at 7:00 PM. The Magic have applied for a disabled player exception worth about $3.8 million after Goga Bitadze's season-ending injury. No new injury updates were confirmed: Banchero, Wagner, Isaac, Penda and Nelson remain out, and Richardson is in the concussion protocol.",
+  "d": "2026-12-26",
+  "createdAt": "2026-12-26T10:39:37Z",
+  "headline": "Magic host Toronto tonight, short-handed again",
+  "summary": "Orlando (15-14, sixth in the East) hosts Toronto tonight at 7:00 PM on TV27. Banchero, Wagner, Isaac, Penda and Nelson are out, and Richardson is day-to-day with a concussion. The Raptors are also missing Leonard, Barnes and Jackson-Davis.",
   "bullets": [
    {
-    "tag": "Front office",
-    "text": "Applied for a disabled player exception of about $3.8 million for Bitadze (The Stein Line; confirmed by the Orlando Sentinel). If granted it can be used through March 10 on a free agent, waiver claim or trade, but Orlando would need an open roster spot."
-   },
-   {
     "tag": "Health",
-    "text": "No new status changes confirmed. Wagner is expected back on the practice court sometime next week; Richardson remains in the concussion protocol."
-   },
-   {
-    "tag": "Standings",
-    "text": "Orlando is 15-14 and sixth in the East after Wednesday's 129-114 loss to Charlotte."
+    "text": "Out: Banchero (ankle), Wagner (ankle), Isaac (knee), Penda (hamstring), Nelson (ankle), Bitadze (season-ending shoulder). Richardson is day-to-day (concussion). Per the iHeart injury report for Dec 26."
    },
    {
     "tag": "Next game",
-    "text": "Saturday vs Toronto, 7:00 PM, TV27. Betting lines are not posted yet."
+    "text": "Toronto at Orlando, 7:00 PM, TV27. Raptors out: Leonard (knee), Barnes (knee), Jackson-Davis (ankle); Poeltl (oblique) and Battle (ankle) day-to-day."
+   },
+   {
+    "tag": "Odds",
+    "text": "Magic -3.5, total 216.5, moneyline ORL -167 / TOR +140 (as listed by BangTheBook on Dec 26; book not named)."
+   },
+   {
+    "tag": "Standings",
+    "text": "Orlando is 15-14 and sixth in the East."
    }
   ],
   "recap": null,
   "preview": {
-   "title": "Saturday vs Raptors, 7:00 PM, TV27",
-   "text": "Toronto (12-18, 5-10 on the road, L2) closes a three-game road trip after a 141-104 loss at Memphis, where the Grizzlies shot a franchise-record 64.4%. Nate Bittle scored 20 and RJ Barrett 19. Scottie Barnes (hyperextended knee) was ruled out for at least a week on Dec 20, and Jakob Poeltl (right oblique) has been sidelined. The teams split two games in Toronto in October.",
-   "line": "Not posted yet"
+   "title": "Tonight vs Raptors, 7:00 PM, TV27",
+   "text": "Toronto (12-18) is without Leonard, Barnes and Jackson-Davis. Orlando remains without its top forwards.",
+   "line": "ORL -3.5, total 216.5 (BangTheBook listing, book not named)"
   },
-  "watch": "Saturday vs Toronto at 7:00 PM. Watch the injury report for Richardson and any word on Wagner."
+  "watch": "Tonight vs Toronto, then Sunday vs Milwaukee. Watch Richardson and any Wagner practice news."
  },
  "schedule": {
   "cup": {
