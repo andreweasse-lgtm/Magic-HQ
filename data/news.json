@@ -1,6 +1,72 @@
 {
  "items": [
   {
+   "id": "2026-12-25-richardson-upgraded-to-questionable-vs-r",
+   "d": "2026-12-25",
+   "cat": "Injury",
+   "headline": "Richardson upgraded to questionable vs Raptors",
+   "summary": "Jase Richardson, who missed Wednesday in the concussion protocol, is listed as questionable for Saturday vs Toronto on the Dec 25 injury report. Banchero, Wagner, Isaac, Penda and Nelson remain out.",
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-25/jase-richardson-concussion-questionable-vs-tor",
+   "flag": null,
+   "addedAt": "2026-12-26T11:14:22Z"
+  },
+  {
+   "id": "2026-12-25-siegel-magic-expected-to-trade-a-starter",
+   "d": "2026-12-25",
+   "cat": "Trade/Rumor",
+   "headline": "Siegel: Magic expected to trade a starter or Black",
+   "summary": "ClutchPoints' Brett Siegel reports that observers around the league expect Orlando to trade either a starter or Anthony Black before the Feb. 11 deadline. He notes Black will be the top restricted free agent available next summer.",
+   "source": "ClutchPoints",
+   "url": "https://clutchpoints.com/nba/nba-stories/nba-trade-intel-what-im-hearing-anthony-davis-warriors-knicks-nuggets",
+   "flag": "rumor",
+   "addedAt": "2026-12-26T11:14:22Z"
+  },
+  {
+   "id": "2026-12-25-nelson-says-second-ankle-surgery-was-his",
+   "d": "2026-12-25",
+   "cat": "Injury",
+   "headline": "Nelson says second ankle surgery was his call",
+   "summary": "Two-way rookie Izaiyah Nelson told the Orlando Sentinel the second procedure on his left ankle was his own decision and not caused by a setback: \"It's not my timing. It's God's timing.\" He was on crutches and in a boot last week, and there is still no timeline.",
+   "source": "Jason Beede, Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-rookie-izaiyah-nelson-explains-222700778.html",
+   "flag": null,
+   "addedAt": "2026-12-26T11:14:22Z"
+  },
+  {
+   "id": "2026-12-25-raptors-rule-out-barnes-leonard-for-orla",
+   "d": "2026-12-25",
+   "cat": "Game",
+   "headline": "Raptors rule out Barnes, Leonard for Orlando game",
+   "summary": "Toronto listed Scottie Barnes (right knee hyperextension), Kawhi Leonard and Trayce Jackson-Davis as out for Saturday, with Jakob Poeltl and Jamison Battle questionable. Barnes will miss his fifth straight game.",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/toronto-raptors/scottie-barnes-injury-status-raptors-magic-december-26-2026",
+   "flag": null,
+   "addedAt": "2026-12-26T11:14:22Z"
+  },
+  {
+   "id": "2026-12-25-penda-calls-out-online-trolls-over-heat",
+   "d": "2026-12-25",
+   "cat": "Player",
+   "headline": "Penda calls out online trolls over Heat dancer",
+   "summary": "Injured rookie Noah Penda posted on X criticizing people who mocked a Miami Heat dancer who collapsed during a halftime show, calling them \"losers\" and saying he has people close to him with epilepsy.",
+   "source": "ClutchPoints",
+   "url": "https://clutchpoints.com/nba/orlando-magic/magic-news-noah-penda-rips-losers-over-comments-heat-dancers-medical-emergency",
+   "flag": null,
+   "addedAt": "2026-12-26T11:14:22Z"
+  },
+  {
+   "id": "2026-12-24-scotto-magic-checked-on-anthony-davis",
+   "d": "2026-12-24",
+   "cat": "Trade/Rumor",
+   "headline": "Scotto: Magic checked on Anthony Davis",
+   "summary": "HoopsHype's Michael Scotto said on SiriusXM NBA Radio that Orlando checked on Anthony Davis's availability before the season. Matching his $58.5M salary would require sending out major money, possibly a core starter.",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
+   "flag": "rumor",
+   "addedAt": "2026-12-26T11:14:22Z"
+  },
+  {
    "id": "2026-12-23-magic-apply-for-disabled-player-exception",
    "d": "2026-12-23",
    "cat": "Front Office",
@@ -3057,28 +3123,6 @@
    "url": "https://sports.yahoo.com/articles/three-biggest-things-learned-orlando-163414480.html",
    "flag": null,
    "addedAt": "2026-09-27T20:16:06Z"
-  },
-  {
-   "id": "2026-09-27-sweeney-lays-out-identity-competition-conn",
-   "d": "2026-09-26",
-   "cat": "Coaching",
-   "headline": "Sweeney lays out team identity: competition, connectivity, toughness",
-   "summary": "Ahead of Monday's media day, Sean Sweeney said he wants Orlando to be an \"edges every day\" team with elite connectivity and a one-way-in, one-way-out toughness. He also talked about weaponizing screens to help fix a 3-point offense that ranked 27th last season.",
-   "source": "Yahoo Sports / ClutchPoints",
-   "url": "https://sports.yahoo.com/articles/magic-news-sean-sweeney-reveals-174002831.html",
-   "flag": null,
-   "addedAt": "2026-09-27T09:34:53Z"
-  },
-  {
-   "id": "2026-09-26-sweeney-praises-banchero-wagner-work",
-   "d": "2026-09-26",
-   "cat": "Coaching",
-   "headline": "Sweeney praises Banchero and Wagner's summer work ethic",
-   "summary": "Sean Sweeney said Paolo Banchero and Franz Wagner have been enjoyable to be around and praised their exemplary work habits this summer, saying their actions have let their voices resonate with teammates and the coaching staff.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/articles/magic-news-sean-sweeneys-paolo-175428739.html",
-   "flag": null,
-   "addedAt": "2026-09-26T19:57:07Z"
   }
  ]
 }

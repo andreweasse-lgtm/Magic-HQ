@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 15-14, sixth in the East, after a 129-114 home loss to Charlotte. Next: Saturday vs Toronto. Out: Banchero, Wagner, Isaac, Penda, Nelson, Richardson (concussion protocol); Bitadze out for the season.",
+  "phaseDetail": "Magic 15-14, sixth in the East. Tonight vs Toronto, Sunday vs Milwaukee. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season. Richardson questionable (concussion).",
   "record": {
    "w": 15,
    "l": 14
@@ -57,38 +57,46 @@
    "div": 3
   },
   "streak": "L1",
-  "updatedAt": "2026-12-26T10:39:37Z"
+  "updatedAt": "2026-12-26T11:14:22Z"
  },
  "brief": {
   "d": "2026-12-26",
-  "createdAt": "2026-12-26T10:39:37Z",
-  "headline": "Magic host Toronto tonight, short-handed again",
-  "summary": "Orlando (15-14, sixth in the East) hosts Toronto tonight at 7:00 PM on TV27. Banchero, Wagner, Isaac, Penda and Nelson are out, and Richardson is day-to-day with a concussion. The Raptors are also missing Leonard, Barnes and Jackson-Davis.",
+  "createdAt": "2026-12-26T11:14:22Z",
+  "headline": "Magic host Toronto tonight; Richardson upgraded to questionable",
+  "summary": "Orlando (15-14, sixth in the East) hosts Toronto (12-18) tonight at 7:00 PM on TV27, the first half of a home back-to-back before Milwaukee on Sunday. Jase Richardson was upgraded to questionable after missing Wednesday in the concussion protocol; Banchero, Wagner, Isaac, Penda and Nelson remain out. Toronto is without Scottie Barnes, Kawhi Leonard and Trayce Jackson-Davis.",
   "bullets": [
    {
     "tag": "Health",
-    "text": "Out: Banchero (ankle), Wagner (ankle), Isaac (knee), Penda (hamstring), Nelson (ankle), Bitadze (season-ending shoulder). Richardson is day-to-day (concussion). Per the iHeart injury report for Dec 26."
+    "text": "Richardson (concussion) upgraded from out to questionable on the Dec 25 injury report. Out: Banchero (right high ankle sprain), Wagner (left ankle sprain), Isaac (left knee), Penda (right hamstring), Nelson (left ankle) and Bitadze (season, torn left pectoral tendon)."
    },
    {
     "tag": "Next game",
-    "text": "Toronto at Orlando, 7:00 PM, TV27. Raptors out: Leonard (knee), Barnes (knee), Jackson-Davis (ankle); Poeltl (oblique) and Battle (ankle) day-to-day."
+    "text": "Toronto at Orlando, 7:00 PM, TV27. Raptors out: Barnes (right knee hyperextension, fifth straight game), Leonard (knee) and Jackson-Davis (left ankle); Poeltl (right oblique) and Battle (left ankle) are questionable. Toronto lost 141-104 at Memphis Wednesday."
    },
    {
     "tag": "Odds",
-    "text": "Magic -3.5, total 216.5, moneyline ORL -167 / TOR +140 (as listed by BangTheBook on Dec 26; book not named)."
+    "text": "Magic -3.5, total 215.5 to 216.5, moneyline about ORL -152 to -167 across listings (Predictem, Bleacher Nation). No single sportsbook named."
+   },
+   {
+    "tag": "Rumor",
+    "text": "ClutchPoints' Brett Siegel reported Dec 25 that rival teams expect Orlando to trade either a starter or Anthony Black before the Feb. 11 deadline. HoopsHype's Michael Scotto said the Magic checked on Anthony Davis's availability last offseason."
+   },
+   {
+    "tag": "Roster",
+    "text": "Izaiyah Nelson told the Orlando Sentinel his second left ankle surgery was his own decision: \"It's not my timing. It's God's timing.\" He was on crutches and in a boot last week; still no timeline."
    },
    {
     "tag": "Standings",
-    "text": "Orlando is 15-14 and sixth in the East."
+    "text": "Orlando is sixth, one game ahead of New York (15-16), which lost 93-91 to San Antonio on Christmas. Boston (23-8) has won 11 straight after a 131-85 Christmas win over Miami."
    }
   ],
   "recap": null,
   "preview": {
    "title": "Tonight vs Raptors, 7:00 PM, TV27",
-   "text": "Toronto (12-18) is without Leonard, Barnes and Jackson-Davis. Orlando remains without its top forwards.",
-   "line": "ORL -3.5, total 216.5 (BangTheBook listing, book not named)"
+   "text": "Toronto (12-18, 5-10 on the road, L2) ends a three-game trip after a 141-104 loss at Memphis. Barnes, Leonard and Jackson-Davis are out; Poeltl and Battle are questionable. Orlando is 3-9 at home, and the season series is 1-1.",
+   "line": "ORL -3.5, total 216.5 (consensus per Predictem; no single book named)"
   },
-  "watch": "Tonight vs Toronto, then Sunday vs Milwaukee. Watch Richardson and any Wagner practice news."
+  "watch": "Tonight vs Toronto, then Sunday vs Milwaukee (5-27) at 6:00 PM to close the home back-to-back. Wagner is expected back on the practice court this coming week."
  },
  "schedule": {
   "cup": {
@@ -700,7 +708,7 @@
     "d": "2026-12-26",
     "ha": "H",
     "id": "r20261226",
-    "note": "Toronto (12-18, 5-10 on the road) lost 141-104 at Memphis Wednesday, its fifth loss in seven games; Bittle 20, Barrett 19. Final game of a three-game road trip. Scottie Barnes (hyperextended knee) ruled out at least a week on Dec 20 (CP24); Jakob Poeltl (right oblique) also out. Season series 1-1 (L 129-99 Oct 28, W 121-114 Oct 30, both in Toronto). Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season); Richardson in concussion protocol. Lines not yet posted.",
+    "note": "Toronto (12-18, 5-10 on the road) lost 141-104 at Memphis Wednesday, its fifth loss in seven games; final game of a three-game road trip. Out: Scottie Barnes (right knee hyperextension), Kawhi Leonard (knee), Trayce Jackson-Davis (left ankle); Jakob Poeltl (right oblique) and Jamison Battle (left ankle) questionable. Season series 1-1 (L 129-99 Oct 28, W 121-114 Oct 30, both in Toronto). Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season); Richardson questionable (concussion). Consensus line: ORL -3.5, total 215.5 to 216.5 (no single book named). First game of a home back-to-back.",
     "opp": "TOR",
     "res": null,
     "t": "7:00 PM",
@@ -712,7 +720,7 @@
     "d": "2026-12-27",
     "ha": "H",
     "id": "r20261227",
-    "note": "",
+    "note": "Second night of a home back-to-back. Milwaukee (5-27, 1-14 on the road) has lost nine straight.",
     "opp": "MIL",
     "res": null,
     "t": "6:00 PM",
@@ -1335,7 +1343,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-24T11:15:47Z"
+  "updatedAt": "2026-12-26T11:14:22Z"
  },
  "standings": {
   "division": {
@@ -1430,43 +1438,43 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-26",
    "rows": [
     {
      "abbr": "BOS",
-     "w": 22,
+     "w": 23,
      "l": 8,
      "gb": 0.0,
-     "home": "12-2",
+     "home": "13-2",
      "away": "10-6",
      "l10": "10-0",
-     "strk": "W10"
+     "strk": "W11"
+    },
+    {
+     "abbr": "PHI",
+     "w": 20,
+     "l": 11,
+     "gb": 3.0,
+     "home": "11-6",
+     "away": "9-5",
+     "l10": "4-6",
+     "strk": "W1"
     },
     {
      "abbr": "MIA",
      "w": 20,
-     "l": 10,
-     "gb": 2.0,
-     "home": "13-4",
-     "away": "7-6",
-     "l10": "7-3",
-     "strk": "L1"
-    },
-    {
-     "abbr": "PHI",
-     "w": 19,
      "l": 11,
      "gb": 3.0,
-     "home": "11-6",
-     "away": "8-5",
-     "l10": "3-7",
+     "home": "13-4",
+     "away": "7-7",
+     "l10": "6-4",
      "strk": "L2"
     },
     {
      "abbr": "ATL",
      "w": 18,
      "l": 11,
-     "gb": 3.5,
+     "gb": 4.0,
      "home": "8-6",
      "away": "10-5",
      "l10": "5-5",
@@ -1476,7 +1484,7 @@
      "abbr": "DET",
      "w": 17,
      "l": 13,
-     "gb": 5.0,
+     "gb": 5.5,
      "home": "7-7",
      "away": "10-6",
      "l10": "4-6",
@@ -1486,7 +1494,7 @@
      "abbr": "ORL",
      "w": 15,
      "l": 14,
-     "gb": 6.5,
+     "gb": 7.0,
      "home": "3-9",
      "away": "12-5",
      "l10": "6-4",
@@ -1495,18 +1503,18 @@
     {
      "abbr": "NYK",
      "w": 15,
-     "l": 15,
-     "gb": 7.0,
-     "home": "7-7",
+     "l": 16,
+     "gb": 8.0,
+     "home": "7-8",
      "away": "8-8",
      "l10": "3-7",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "abbr": "CLE",
      "w": 14,
      "l": 17,
-     "gb": 8.5,
+     "gb": 9.0,
      "home": "9-8",
      "away": "5-9",
      "l10": "5-5",
@@ -1516,7 +1524,7 @@
      "abbr": "CHI",
      "w": 13,
      "l": 17,
-     "gb": 9.0,
+     "gb": 9.5,
      "home": "6-9",
      "away": "7-8",
      "l10": "5-5",
@@ -1526,7 +1534,7 @@
      "abbr": "IND",
      "w": 13,
      "l": 17,
-     "gb": 9.0,
+     "gb": 9.5,
      "home": "6-7",
      "away": "7-9",
      "l10": "7-3",
@@ -1536,7 +1544,7 @@
      "abbr": "TOR",
      "w": 12,
      "l": 18,
-     "gb": 10.0,
+     "gb": 10.5,
      "home": "7-8",
      "away": "5-10",
      "l10": "4-6",
@@ -1546,7 +1554,7 @@
      "abbr": "CHA",
      "w": 11,
      "l": 18,
-     "gb": 10.5,
+     "gb": 11.0,
      "home": "8-9",
      "away": "3-9",
      "l10": "6-4",
@@ -1556,7 +1564,7 @@
      "abbr": "BKN",
      "w": 11,
      "l": 19,
-     "gb": 11.0,
+     "gb": 11.5,
      "home": "4-11",
      "away": "7-8",
      "l10": "6-4",
@@ -1566,7 +1574,7 @@
      "abbr": "WAS",
      "w": 11,
      "l": 20,
-     "gb": 11.5,
+     "gb": 12.0,
      "home": "6-9",
      "away": "5-11",
      "l10": "4-6",
@@ -1576,7 +1584,7 @@
      "abbr": "MIL",
      "w": 5,
      "l": 27,
-     "gb": 18.0,
+     "gb": 18.5,
      "home": "4-13",
      "away": "1-14",
      "l10": "1-9",
@@ -1681,7 +1689,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-24T11:15:47Z"
+  "updatedAt": "2026-12-26T11:14:22Z"
  },
  "roster": {
   "players": [
@@ -1711,7 +1719,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Wednesday vs Charlotte (official injury report). Told the Orlando Sentinel Dec 22 he is \"starting to bump, starting to sprint\" to stress the ankle and has had no swelling or pain afterward: \"I feel great.\" Said Dec 20 he wants live play \"in the next week or two\" and will be back \"the next couple weeks.\" Still no official timeline. Has not played since Oct 23."
+    "statusNote": "Out Saturday vs Toronto (Dec 25 injury report). Told the Orlando Sentinel Dec 22 he is \"starting to bump, starting to sprint\" to stress the ankle and has had no swelling or pain afterward: \"I feel great.\" Said Dec 20 he wants live play \"in the next week or two\" and will be back \"the next couple weeks.\" Still no official timeline. Has not played since Oct 23."
    },
    {
     "age": 25,
@@ -1739,7 +1747,7 @@
     "num": "22",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Missed Wednesday vs Charlotte, his sixth straight game; last played Dec 12 at Philadelphia. The team said Dec 23 he is \"progressing well\" and expected to return to the practice court sometime next week; his return to games depends on how he responds to treatment (Orlando Sentinel). Was seen working out in the weight room without a boot Dec 21."
+    "statusNote": "Out Saturday vs Toronto; has missed six straight games since last playing Dec 12 at Philadelphia. The team said Dec 23 he is \"progressing well\" and expected to return to the practice court sometime next week; his return to games depends on how he responds to treatment (Orlando Sentinel). Was seen working out in the weight room without a boot Dec 21."
    },
    {
     "age": 28,
@@ -1957,7 +1965,7 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Wednesday vs Charlotte (left knee injury management); no timetable. Sean Sweeney said Dec 21 he is \"progressing\" and \"doing more on the court, doing more in terms of basketball movements and things to get himself ready to play\" (Orlando Sentinel via Hoops Rumors). Told the Sentinel Dec 1 a nerve problem in his left knee kept setting him back. Has not played since March 3."
+    "statusNote": "Out Saturday vs Toronto (left knee injury management); no timetable. Sean Sweeney said Dec 21 he is \"progressing\" and \"doing more on the court, doing more in terms of basketball movements and things to get himself ready to play\" (Orlando Sentinel via Hoops Rumors). Told the Sentinel Dec 1 a nerve problem in his left knee kept setting him back. Has not played since March 3."
    },
    {
     "age": 31,
@@ -2068,8 +2076,8 @@
     "note": "Averaged 18.3 points in Summer League. Made his first NBA start Oct 25 at New York in place of Banchero.",
     "num": "11",
     "pos": "G",
-    "status": "Out",
-    "statusNote": "Placed in the concussion protocol Dec 23 after being hit in the head during a workout Dec 22; missed Wednesday vs Charlotte. Must be symptom-free and cleared by a physician and the NBA concussion program before returning (Orlando Sentinel). Had recently fallen out of the rotation."
+    "status": "Questionable",
+    "statusNote": "Upgraded from out to questionable for Saturday vs Toronto on the Dec 25 injury report (Orlando Sentinel, NBC Sports). Entered the concussion protocol Dec 23 after being hit in the head during a workout Dec 22 and missed Wednesday vs Charlotte. Must be cleared by a physician and the NBA concussion program to play. Had recently fallen out of the rotation."
    },
    {
     "age": 21,
@@ -2091,7 +2099,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Out Wednesday vs Charlotte; has missed all 28 games. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
+    "statusNote": "Out Saturday vs Toronto; has missed all 29 games so far. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
    },
    {
     "age": 26,
@@ -2169,11 +2177,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Wednesday vs Charlotte. Had a second procedure on his left ankle, reported Dec 10 by Jason Beede of the Orlando Sentinel; no return timeline. Sweeney said Dec 10 he is \"still going through the injury return-to-play protocol.\" Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
+    "statusNote": "Out Saturday vs Toronto. Said Dec 25 that his recent second left ankle procedure was his own decision, not forced by a setback: \"It's not my timing. It's God's timing.\" He was on crutches and in a boot the week before; no return timeline (Orlando Sentinel). Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 23)",
-  "updatedAt": "2026-12-24T11:15:47Z"
+  "updatedAt": "2026-12-26T11:14:22Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
