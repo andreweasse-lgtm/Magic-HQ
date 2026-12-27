@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 16-14. Tonight vs Milwaukee (6:00 PM, TV27). Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season. Richardson was questionable (concussion) for Saturday.",
+  "phaseDetail": "Magic 16-14, sixth in the East. Tonight vs Milwaukee (6:00 PM, TV27). Porter Jr. (right hip) questionable, Richardson (concussion) day-to-day. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
   "record": {
    "w": 16,
    "l": 14
@@ -57,42 +57,50 @@
    "div": 3
   },
   "streak": "W1",
-  "updatedAt": "2026-12-27T10:45:07Z"
+  "updatedAt": "2026-12-27T11:16:20Z"
  },
  "brief": {
   "d": "2026-12-27",
-  "createdAt": "2026-12-27T10:45:07Z",
-  "headline": "Magic rally past Toronto 94-84; Milwaukee tonight",
-  "summary": "Orlando erased a 13-point halftime-era deficit to beat Toronto 94-84 Saturday and move to 16-14. Desmond Bane scored 29 and the Magic won the second half 51-31 while Toronto shot 4-of-31 from three. Milwaukee (5-27) visits tonight at 6:00 PM on TV27 to close the home back-to-back; Banchero and Wagner remain out.",
+  "createdAt": "2026-12-27T11:16:20Z",
+  "headline": "Bucks visit tonight; Magic favored by 7.5, Porter Jr. questionable",
+  "summary": "Orlando (16-14, sixth in the East) hosts Milwaukee (5-27, nine straight losses) at 6:00 PM on TV27, the second night of a home back-to-back after Saturday's 94-84 comeback win over Toronto. Kevin Porter Jr. left Saturday's game in the first quarter with right hip soreness and is questionable; Jase Richardson (concussion) is day-to-day after missing Saturday. Paolo Banchero joined part of Saturday's shootaround but remains out with Franz Wagner.",
   "bullets": [
    {
     "tag": "Game",
-    "text": "Magic 94, Raptors 84. Bane 29 pts (8-of-8 FT), Black 18, da Silva 17, Carter Jr. and Vucevic 12 reb each. Orlando trailed 53-43 at the half and held Toronto to 38.9% shooting. Orlando is 4-9 at home."
+    "text": "Magic 94, Raptors 84. Bane 29 pts (8-of-8 FT) and 6 ast; Black 18 pts, 7 reb, 6 ast; da Silva 17; Carter Jr. and Vucevic 12 reb each. Orlando trailed by 13 in the second quarter and 53-43 at the half, then won the second half 51-31 as Toronto made 4 of 31 threes."
    },
    {
     "tag": "Health",
-    "text": "Banchero (right high ankle sprain) and Wagner (left ankle sprain) were out Saturday; Bitadze is out for the season. Isaac, Penda and Nelson were also out. Richardson (concussion) had been questionable; check tonight's injury report for his status."
+    "text": "Porter Jr. left Saturday in the first quarter after five minutes with right hip soreness and did not return; he is questionable for tonight against his former team (RotoWire). Richardson was downgraded to out Saturday and remains in the concussion protocol; listed day-to-day."
+   },
+   {
+    "tag": "Health",
+    "text": "Banchero took part in some of Saturday's shootaround before missing his 28th straight game. Sean Sweeney: \"It's good to see him moving around a little bit more\" (Orlando Sentinel). Wagner (ankle), Isaac, Penda and Nelson remain out; Bitadze is out for the season."
    },
    {
     "tag": "Next game",
-    "text": "Milwaukee at Orlando, 6:00 PM, TV27. The Bucks are 5-27 and had lost nine straight entering the weekend."
+    "text": "Milwaukee last played Dec 23 and comes in rested. Bucks out: Jaime Jaquez Jr. (ankle), Kyle Kuzma (abdominal), Myles Turner (MCL sprain), Ousmane Dieng (finger); Kel'el Ware (hamstring) questionable, Caris LeVert probable. Orlando won the first meeting 107-99 on Nov 13."
    },
    {
-    "tag": "Lineup",
-    "text": "Suggs was 2-of-15 from the field but had four steals; Orlando committed 23 turnovers yet won the rebounding battle 61-54."
+    "tag": "Odds",
+    "text": "DraftKings: ORL -7.5, total 220.5, moneyline ORL -298 / MIL +242 (via OddsCrowd)."
+   },
+   {
+    "tag": "Standings",
+    "text": "Sixth in the East, 1.5 games behind Detroit (18-13) and 1.5 ahead of New York (15-16). Boston (23-8) has won 11 straight."
    }
   ],
   "recap": {
    "title": "Magic 94, Raptors 84",
-   "text": "Orlando trailed 53-43 at halftime, then outscored Toronto 51-31 after the break. The Raptors made just 4 of 31 threes. Orlando blocked 8 shots and forced 17 turnovers.",
-   "leaders": "Bane 29 pts, 6 ast; Black 18 pts; da Silva 17 pts; Carter Jr. 12 reb; Vucevic 12 reb"
+   "text": "Orlando trailed by 13 in the second quarter and 53-43 at halftime, then outscored Toronto 28-13 in the third and 51-31 after the break. The Raptors shot 38.9% and made 4 of 31 threes. Orlando overcame 23 turnovers and won the boards 61-54. Porter Jr. left in the first quarter with right hip soreness.",
+   "leaders": "Bane 29 pts, 6 ast; Black 18 pts, 7 reb, 6 ast; da Silva 17 pts; Carter Jr. 12 reb; Vucevic 12 reb"
   },
   "preview": {
    "title": "Tonight vs Bucks, 6:00 PM, TV27",
-   "text": "Milwaukee (5-27) visits for the second night of Orlando's home back-to-back. Orlando is 16-14.",
-   "line": "Odds not confirmed this morning."
+   "text": "Milwaukee (5-27, 1-14 on the road) has lost nine straight and is rested; Orlando is on the second night of a back-to-back. Bucks out: Jaquez Jr., Kuzma, Turner, Dieng; Ware questionable, LeVert probable. Orlando: Porter Jr. questionable, Richardson day-to-day.",
+   "line": "ORL -7.5, total 220.5, ML ORL -298 (DraftKings)"
   },
-  "watch": "Tonight vs Milwaukee at 6:00 PM, then at home vs Charlotte on Tuesday."
+  "watch": "Tonight vs Milwaukee at 6:00 PM, then at Charlotte on Tuesday at 7:00 PM."
  },
  "schedule": {
   "cup": {
@@ -711,7 +719,7 @@
      "them": 84,
      "wl": "W",
      "ot": "",
-     "note": "Bane 29 pts (8-of-8 FT), 6 ast; Black 18 pts; da Silva 17; Carter Jr. and Vucevic 12 reb each; Suggs 2-of-15 with 4 stl; Barrett 28 for TOR. Trailed 53-43 at half, won the second half 51-31; Toronto shot 4-of-31 from three."
+     "note": "Bane 29 pts (8-of-8 FT), 6 ast; Black 18 pts, 7 reb, 6 ast; da Silva 17; Carter Jr. and Vucevic 12 reb each; Suggs 4 stl; Barrett 28 and Quickley 17 for TOR. Trailed by 13 in the second quarter and 53-43 at half, won the second half 51-31; Toronto shot 4-of-31 from three. Porter Jr. left in the first quarter (right hip soreness); Richardson out (concussion)."
     },
     "t": "7:00 PM",
     "tag": "",
@@ -722,12 +730,12 @@
     "d": "2026-12-27",
     "ha": "H",
     "id": "r20261227",
-    "note": "Second night of a home back-to-back. Milwaukee (5-27, 1-14 on the road) has lost nine straight.",
+    "note": "Second night of a home back-to-back. Milwaukee (5-27, 1-14 on the road) has lost nine straight and last played Dec 23. Bucks out: Jaime Jaquez Jr. (left ankle), Kyle Kuzma (abdominal), Myles Turner (right MCL sprain), Ousmane Dieng (left finger fracture); Kel'el Ware (left hamstring) questionable, Caris LeVert probable; Tyler Herro off the injury report. Orlando won the first meeting 107-99 Nov 13 (NBA Cup). Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season); Porter Jr. (right hip) questionable, Richardson (concussion) day-to-day. DraftKings: ORL -7.5, total 220.5, ML ORL -298 / MIL +242.",
     "opp": "MIL",
     "res": null,
     "t": "6:00 PM",
     "tag": "",
-    "tv": "TV27",
+    "tv": "TV27, DAZN",
     "type": "reg"
    },
    {
@@ -1345,7 +1353,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-26T11:14:22Z"
+  "updatedAt": "2026-12-27T11:16:20Z"
  },
  "standings": {
   "division": {
@@ -1440,7 +1448,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-26",
+   "asOf": "2026-12-27",
    "rows": [
     {
      "abbr": "BOS",
@@ -1475,32 +1483,32 @@
     {
      "abbr": "ATL",
      "w": 18,
-     "l": 11,
-     "gb": 4.0,
-     "home": "8-6",
+     "l": 12,
+     "gb": 4.5,
+     "home": "8-7",
      "away": "10-5",
      "l10": "5-5",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "abbr": "DET",
-     "w": 17,
+     "w": 18,
      "l": 13,
-     "gb": 5.5,
+     "gb": 5.0,
      "home": "7-7",
-     "away": "10-6",
+     "away": "11-6",
      "l10": "4-6",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "abbr": "ORL",
-     "w": 15,
+     "w": 16,
      "l": 14,
-     "gb": 7.0,
-     "home": "3-9",
+     "gb": 6.5,
+     "home": "4-9",
      "away": "12-5",
      "l10": "6-4",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "abbr": "NYK",
@@ -1523,64 +1531,64 @@
      "strk": "W3"
     },
     {
-     "abbr": "CHI",
-     "w": 13,
+     "abbr": "IND",
+     "w": 14,
      "l": 17,
-     "gb": 9.5,
-     "home": "6-9",
-     "away": "7-8",
-     "l10": "5-5",
-     "strk": "W1"
+     "gb": 9.0,
+     "home": "6-7",
+     "away": "8-9",
+     "l10": "7-3",
+     "strk": "W2"
     },
     {
-     "abbr": "IND",
+     "abbr": "CHI",
      "w": 13,
-     "l": 17,
-     "gb": 9.5,
-     "home": "6-7",
-     "away": "7-9",
+     "l": 18,
+     "gb": 10.0,
+     "home": "6-10",
+     "away": "7-8",
+     "l10": "5-5",
+     "strk": "L1"
+    },
+    {
+     "abbr": "CHA",
+     "w": 12,
+     "l": 18,
+     "gb": 10.5,
+     "home": "8-9",
+     "away": "4-9",
      "l10": "7-3",
-     "strk": "W1"
+     "strk": "W3"
     },
     {
      "abbr": "TOR",
      "w": 12,
-     "l": 18,
-     "gb": 10.5,
-     "home": "7-8",
-     "away": "5-10",
-     "l10": "4-6",
-     "strk": "L2"
-    },
-    {
-     "abbr": "CHA",
-     "w": 11,
-     "l": 18,
+     "l": 19,
      "gb": 11.0,
-     "home": "8-9",
-     "away": "3-9",
-     "l10": "6-4",
-     "strk": "W2"
+     "home": "7-8",
+     "away": "5-11",
+     "l10": "4-6",
+     "strk": "L3"
     },
     {
      "abbr": "BKN",
-     "w": 11,
+     "w": 12,
      "l": 19,
-     "gb": 11.5,
-     "home": "4-11",
+     "gb": 11.0,
+     "home": "5-11",
      "away": "7-8",
      "l10": "6-4",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "abbr": "WAS",
-     "w": 11,
+     "w": 12,
      "l": 20,
-     "gb": 12.0,
-     "home": "6-9",
+     "gb": 11.5,
+     "home": "7-9",
      "away": "5-11",
-     "l10": "4-6",
-     "strk": "L1"
+     "l10": "5-5",
+     "strk": "W1"
     },
     {
      "abbr": "MIL",
@@ -1691,7 +1699,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-26T11:14:22Z"
+  "updatedAt": "2026-12-27T11:16:20Z"
  },
  "roster": {
   "players": [
@@ -1721,7 +1729,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Saturday vs Toronto (Dec 25 injury report). Told the Orlando Sentinel Dec 22 he is \"starting to bump, starting to sprint\" to stress the ankle and has had no swelling or pain afterward: \"I feel great.\" Said Dec 20 he wants live play \"in the next week or two\" and will be back \"the next couple weeks.\" Still no official timeline. Has not played since Oct 23."
+    "statusNote": "Out Sunday vs Milwaukee. Took part in some of Saturday's shootaround before missing his 28th straight game; Sean Sweeney said he is still ramping up: \"It's good to see him moving around a little bit more\" (Orlando Sentinel). Told the Sentinel Dec 22 he is \"starting to bump, starting to sprint\" and said he \"definitely will be back the next couple weeks.\" Still no official timeline. Has not played since Oct 23."
    },
    {
     "age": 25,
@@ -1749,7 +1757,7 @@
     "num": "22",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Saturday vs Toronto; has missed six straight games since last playing Dec 12 at Philadelphia. The team said Dec 23 he is \"progressing well\" and expected to return to the practice court sometime next week; his return to games depends on how he responds to treatment (Orlando Sentinel). Was seen working out in the weight room without a boot Dec 21."
+    "statusNote": "Out Sunday vs Milwaukee; missed his seventh straight game Saturday since last playing Dec 12 at Philadelphia. The team said Dec 23 he is \"progressing well\" and expected to return to the practice court this coming week; his return to games depends on how he responds to treatment (Orlando Sentinel)."
    },
    {
     "age": 28,
@@ -1967,7 +1975,7 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Saturday vs Toronto (left knee injury management); no timetable. Sean Sweeney said Dec 21 he is \"progressing\" and \"doing more on the court, doing more in terms of basketball movements and things to get himself ready to play\" (Orlando Sentinel via Hoops Rumors). Told the Sentinel Dec 1 a nerve problem in his left knee kept setting him back. Has not played since March 3."
+    "statusNote": "Out Sunday vs Milwaukee (left knee injury management); no timetable. Sean Sweeney said Dec 21 he is \"progressing\" and \"doing more on the court, doing more in terms of basketball movements and things to get himself ready to play\" (Orlando Sentinel via Hoops Rumors). Told the Sentinel Dec 1 a nerve problem in his left knee kept setting him back. Has not played since March 3."
    },
    {
     "age": 31,
@@ -2006,9 +2014,9 @@
     "exp": "6",
     "kind": "Standard",
     "contract": "Two-year minimum: about $2.4M prorated in 2026-27, $3.45M in 2027-28 (second year is a team option, per the Orlando Sentinel); $350K guaranteed this season, the rest guaranteed if not waived by Jan 7 (Hoops Rumors)",
-    "status": "Healthy",
-    "injury": "",
-    "statusNote": "",
+    "status": "Questionable",
+    "injury": "Right hip soreness",
+    "statusNote": "Left Saturday's win over Toronto in the first quarter after five minutes and did not return. Questionable for Sunday vs Milwaukee, his former team (RotoWire).",
     "last": {
      "gp": 38,
      "pts": 17.4,
@@ -2078,8 +2086,8 @@
     "note": "Averaged 18.3 points in Summer League. Made his first NBA start Oct 25 at New York in place of Banchero.",
     "num": "11",
     "pos": "G",
-    "status": "Questionable",
-    "statusNote": "Upgraded from out to questionable for Saturday vs Toronto on the Dec 25 injury report (Orlando Sentinel, NBC Sports). Entered the concussion protocol Dec 23 after being hit in the head during a workout Dec 22 and missed Wednesday vs Charlotte. Must be cleared by a physician and the NBA concussion program to play. Had recently fallen out of the rotation."
+    "status": "Day-to-day",
+    "statusNote": "Downgraded from questionable to out after shootaround Saturday vs Toronto, his second straight missed game; still in the concussion protocol and rode a stationary bike (Orlando Sentinel). Listed day-to-day for Sunday vs Milwaukee. Entered the protocol Dec 23 after being hit in the head during a workout Dec 22. Must be cleared by a physician and the NBA concussion program to play."
    },
    {
     "age": 21,
@@ -2101,7 +2109,7 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Out Saturday vs Toronto; has missed all 29 games so far. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
+    "statusNote": "Out Sunday vs Milwaukee; has missed all 30 games so far. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
    },
    {
     "age": 26,
@@ -2179,11 +2187,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Saturday vs Toronto. Said Dec 25 that his recent second left ankle procedure was his own decision, not forced by a setback: \"It's not my timing. It's God's timing.\" He was on crutches and in a boot the week before; no return timeline (Orlando Sentinel). Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
+    "statusNote": "Out Sunday vs Milwaukee. Said Dec 25 that his recent second left ankle procedure was his own decision, not forced by a setback: \"It's not my timing. It's God's timing.\" He was on crutches and in a boot the week before; no return timeline (Orlando Sentinel). Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 23)",
-  "updatedAt": "2026-12-26T11:14:22Z"
+  "updatedAt": "2026-12-27T11:16:20Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",

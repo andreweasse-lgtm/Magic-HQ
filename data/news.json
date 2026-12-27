@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "2026-12-27-magic-7-5-point-favorites-vs-bucks-tonig",
+   "d": "2026-12-27",
+   "cat": "Game",
+   "headline": "Magic 7.5-point favorites vs Bucks tonight",
+   "summary": "DraftKings has Orlando -7.5 with a total of 220.5 and a moneyline of -298 for Sunday's 6:00 PM game. Milwaukee (5-27) has lost nine straight; Orlando is on the second night of a back-to-back.",
+   "source": "OddsCrowd",
+   "url": "https://oddscrowd.com/games/milwaukee-bucks-vs-orlando-magic-nba-december-27-2026/5514459/best-odds",
+   "flag": null,
+   "addedAt": "2026-12-27T11:16:20Z"
+  },
+  {
    "id": "2026-12-27-magic-rally-past-raptors-94-84",
    "d": "2026-12-27",
    "cat": "Game",
@@ -10,6 +21,39 @@
    "url": "https://sports.yahoo.com/nba/articles/magic-ferocious-defensive-effort-defeat-033209248.html",
    "flag": null,
    "addedAt": "2026-12-27T10:45:07Z"
+  },
+  {
+   "id": "2026-12-26-porter-jr-leaves-with-hip-soreness-quest",
+   "d": "2026-12-26",
+   "cat": "Injury",
+   "headline": "Porter Jr. leaves with hip soreness, questionable vs Bucks",
+   "summary": "Kevin Porter Jr. left Saturday's win over Toronto in the first quarter with right hip soreness after five minutes and did not return. He is questionable for Sunday against Milwaukee, his former team.",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/kevin-porter-injury-wont-return-saturday-545658",
+   "flag": null,
+   "addedAt": "2026-12-27T11:16:20Z"
+  },
+  {
+   "id": "2026-12-26-banchero-joins-part-of-shootaround-richa",
+   "d": "2026-12-26",
+   "cat": "Injury",
+   "headline": "Banchero joins part of shootaround; Richardson ruled out",
+   "summary": "Paolo Banchero took part in some of Saturday's shootaround but missed his 28th straight game with a right high ankle sprain; Sean Sweeney said it was good to see him moving around more. Jase Richardson was downgraded from questionable to out and remains in the concussion protocol.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/banchero-participates-magic-shootaround-still-203700479.html",
+   "flag": null,
+   "addedAt": "2026-12-27T11:16:20Z"
+  },
+  {
+   "id": "2026-12-26-bucks-rule-out-jaquez-kuzma-turner-for-o",
+   "d": "2026-12-26",
+   "cat": "Game",
+   "headline": "Bucks rule out Jaquez, Kuzma, Turner for Orlando game",
+   "summary": "Milwaukee listed Jaime Jaquez Jr., Kyle Kuzma, Myles Turner and Ousmane Dieng as out for Sunday in Orlando, with Kel'el Ware questionable (left hamstring) and Caris LeVert probable.",
+   "source": "Behind the Buck Pass",
+   "url": "https://behindthebuckpass.com/bucks-magic-injury-report-milwaukees-frontcourt-rotation-strange",
+   "flag": null,
+   "addedAt": "2026-12-27T11:16:20Z"
   },
   {
    "id": "2026-12-25-richardson-upgraded-to-questionable-vs-r",
@@ -3112,28 +3156,6 @@
    "url": "https://sports.betmgm.com/en/blog/team/orlando-magic/",
    "flag": null,
    "addedAt": "2026-09-28T10:14:26Z"
-  },
-  {
-   "id": "2026-09-27-wagner-says-hes-fully-healthy-heading-in",
-   "d": "2026-09-27",
-   "cat": "Injury",
-   "headline": "Wagner says he's fully healthy heading into camp",
-   "summary": "Franz Wagner told Orlando Magic Daily he feels rejuvenated and has nothing holding him back after an offseason spent rehabbing the ankle sprain and calf strain that limited him to 34 games last season. He took about six weeks before running fully, then resumed group workouts and pickup runs in Los Angeles in August. He remains officially questionable for the start of the season on the team's injury designations.",
-   "source": "Orlando Magic Daily",
-   "url": "https://orlandomagicdaily.com/franz-wagner-returns-rejuvenated-excited-orlando-magics-changes",
-   "flag": null,
-   "addedAt": "2026-09-28T10:14:26Z"
-  },
-  {
-   "id": "2026-09-27-weltman-bets-on-core-as-sweeney-faces-h",
-   "d": "2026-09-27",
-   "cat": "Front Office",
-   "headline": "Weltman bets on core as Sweeney faces high expectations",
-   "summary": "A Yahoo Sports preview says GM Jeff Weltman avoided blockbuster moves this offseason, banking on the existing roster (Nikola Vucevic was the only notable addition) rather than a shakeup. The piece frames Sean Sweeney's hire as management wanting immediate improvement, not a developmental period, and notes the East got tougher with the Knicks, 76ers, Celtics and Pacers all seen as improved.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/articles/three-biggest-things-learned-orlando-163414480.html",
-   "flag": null,
-   "addedAt": "2026-09-27T20:16:06Z"
   }
  ]
 }
