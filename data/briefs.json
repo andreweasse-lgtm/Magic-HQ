@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "d": "2026-12-26",
+   "createdAt": "2026-12-26T11:14:22Z",
+   "headline": "Magic host Toronto tonight; Richardson upgraded to questionable",
+   "summary": "Orlando (15-14, sixth in the East) hosts Toronto (12-18) tonight at 7:00 PM on TV27, the first half of a home back-to-back before Milwaukee on Sunday. Jase Richardson was upgraded to questionable after missing Wednesday in the concussion protocol; Banchero, Wagner, Isaac, Penda and Nelson remain out. Toronto is without Scottie Barnes, Kawhi Leonard and Trayce Jackson-Davis.",
+   "bullets": [
+    {
+     "tag": "Health",
+     "text": "Richardson (concussion) upgraded from out to questionable on the Dec 25 injury report. Out: Banchero (right high ankle sprain), Wagner (left ankle sprain), Isaac (left knee), Penda (right hamstring), Nelson (left ankle) and Bitadze (season, torn left pectoral tendon)."
+    },
+    {
+     "tag": "Next game",
+     "text": "Toronto at Orlando, 7:00 PM, TV27. Raptors out: Barnes (right knee hyperextension, fifth straight game), Leonard (knee) and Jackson-Davis (left ankle); Poeltl (right oblique) and Battle (left ankle) are questionable. Toronto lost 141-104 at Memphis Wednesday."
+    },
+    {
+     "tag": "Odds",
+     "text": "Magic -3.5, total 215.5 to 216.5, moneyline about ORL -152 to -167 across listings (Predictem, Bleacher Nation). No single sportsbook named."
+    },
+    {
+     "tag": "Rumor",
+     "text": "ClutchPoints' Brett Siegel reported Dec 25 that rival teams expect Orlando to trade either a starter or Anthony Black before the Feb. 11 deadline. HoopsHype's Michael Scotto said the Magic checked on Anthony Davis's availability last offseason."
+    },
+    {
+     "tag": "Roster",
+     "text": "Izaiyah Nelson told the Orlando Sentinel his second left ankle surgery was his own decision: \"It's not my timing. It's God's timing.\" He was on crutches and in a boot last week; still no timeline."
+    },
+    {
+     "tag": "Standings",
+     "text": "Orlando is sixth, one game ahead of New York (15-16), which lost 93-91 to San Antonio on Christmas. Boston (23-8) has won 11 straight after a 131-85 Christmas win over Miami."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Tonight vs Raptors, 7:00 PM, TV27",
+    "text": "Toronto (12-18, 5-10 on the road, L2) ends a three-game trip after a 141-104 loss at Memphis. Barnes, Leonard and Jackson-Davis are out; Poeltl and Battle are questionable. Orlando is 3-9 at home, and the season series is 1-1.",
+    "line": "ORL -3.5, total 216.5 (consensus per Predictem; no single book named)"
+   },
+   "watch": "Tonight vs Toronto, then Sunday vs Milwaukee (5-27) at 6:00 PM to close the home back-to-back. Wagner is expected back on the practice court this coming week."
+  },
+  {
    "d": "2026-12-25",
    "createdAt": "2026-12-25T11:10:56Z",
    "headline": "Quiet Christmas; Magic seek Bitadze exception, host Toronto Saturday",

@@ -2,7 +2,7 @@
  "meta": {
   "away": "12-5",
   "coach": "Sean Sweeney",
-  "home": "3-9",
+  "home": "4-9",
   "keyDates": [
    {
     "d": "2027-01-07",
@@ -32,13 +32,13 @@
   ],
   "l10": "6-4",
   "lastGame": {
-   "d": "2026-12-23",
-   "opp": "CHA",
+   "d": "2026-12-26",
+   "opp": "TOR",
    "ha": "H",
-   "us": 114,
-   "them": 129,
-   "wl": "L",
-   "label": "vs Hornets"
+   "us": 94,
+   "them": 84,
+   "wl": "W",
+   "label": "vs Raptors"
   },
   "lastSeason": {
    "l": 37,
@@ -46,9 +46,9 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 15-14, sixth in the East. Tonight vs Toronto, Sunday vs Milwaukee. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season. Richardson questionable (concussion).",
+  "phaseDetail": "Magic 16-14. Tonight vs Milwaukee (6:00 PM, TV27). Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season. Richardson was questionable (concussion) for Saturday.",
   "record": {
-   "w": 15,
+   "w": 16,
    "l": 14
   },
   "season": "2026-27",
@@ -56,47 +56,43 @@
    "conf": 6,
    "div": 3
   },
-  "streak": "L1",
-  "updatedAt": "2026-12-27T01:39:54Z"
+  "streak": "W1",
+  "updatedAt": "2026-12-27T10:45:07Z"
  },
  "brief": {
-  "d": "2026-12-26",
-  "createdAt": "2026-12-26T11:14:22Z",
-  "headline": "Magic host Toronto tonight; Richardson upgraded to questionable",
-  "summary": "Orlando (15-14, sixth in the East) hosts Toronto (12-18) tonight at 7:00 PM on TV27, the first half of a home back-to-back before Milwaukee on Sunday. Jase Richardson was upgraded to questionable after missing Wednesday in the concussion protocol; Banchero, Wagner, Isaac, Penda and Nelson remain out. Toronto is without Scottie Barnes, Kawhi Leonard and Trayce Jackson-Davis.",
+  "d": "2026-12-27",
+  "createdAt": "2026-12-27T10:45:07Z",
+  "headline": "Magic rally past Toronto 94-84; Milwaukee tonight",
+  "summary": "Orlando erased a 13-point halftime-era deficit to beat Toronto 94-84 Saturday and move to 16-14. Desmond Bane scored 29 and the Magic won the second half 51-31 while Toronto shot 4-of-31 from three. Milwaukee (5-27) visits tonight at 6:00 PM on TV27 to close the home back-to-back; Banchero and Wagner remain out.",
   "bullets": [
    {
+    "tag": "Game",
+    "text": "Magic 94, Raptors 84. Bane 29 pts (8-of-8 FT), Black 18, da Silva 17, Carter Jr. and Vucevic 12 reb each. Orlando trailed 53-43 at the half and held Toronto to 38.9% shooting. Orlando is 4-9 at home."
+   },
+   {
     "tag": "Health",
-    "text": "Richardson (concussion) upgraded from out to questionable on the Dec 25 injury report. Out: Banchero (right high ankle sprain), Wagner (left ankle sprain), Isaac (left knee), Penda (right hamstring), Nelson (left ankle) and Bitadze (season, torn left pectoral tendon)."
+    "text": "Banchero (right high ankle sprain) and Wagner (left ankle sprain) were out Saturday; Bitadze is out for the season. Isaac, Penda and Nelson were also out. Richardson (concussion) had been questionable; check tonight's injury report for his status."
    },
    {
     "tag": "Next game",
-    "text": "Toronto at Orlando, 7:00 PM, TV27. Raptors out: Barnes (right knee hyperextension, fifth straight game), Leonard (knee) and Jackson-Davis (left ankle); Poeltl (right oblique) and Battle (left ankle) are questionable. Toronto lost 141-104 at Memphis Wednesday."
+    "text": "Milwaukee at Orlando, 6:00 PM, TV27. The Bucks are 5-27 and had lost nine straight entering the weekend."
    },
    {
-    "tag": "Odds",
-    "text": "Magic -3.5, total 215.5 to 216.5, moneyline about ORL -152 to -167 across listings (Predictem, Bleacher Nation). No single sportsbook named."
-   },
-   {
-    "tag": "Rumor",
-    "text": "ClutchPoints' Brett Siegel reported Dec 25 that rival teams expect Orlando to trade either a starter or Anthony Black before the Feb. 11 deadline. HoopsHype's Michael Scotto said the Magic checked on Anthony Davis's availability last offseason."
-   },
-   {
-    "tag": "Roster",
-    "text": "Izaiyah Nelson told the Orlando Sentinel his second left ankle surgery was his own decision: \"It's not my timing. It's God's timing.\" He was on crutches and in a boot last week; still no timeline."
-   },
-   {
-    "tag": "Standings",
-    "text": "Orlando is sixth, one game ahead of New York (15-16), which lost 93-91 to San Antonio on Christmas. Boston (23-8) has won 11 straight after a 131-85 Christmas win over Miami."
+    "tag": "Lineup",
+    "text": "Suggs was 2-of-15 from the field but had four steals; Orlando committed 23 turnovers yet won the rebounding battle 61-54."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Tonight vs Raptors, 7:00 PM, TV27",
-   "text": "Toronto (12-18, 5-10 on the road, L2) ends a three-game trip after a 141-104 loss at Memphis. Barnes, Leonard and Jackson-Davis are out; Poeltl and Battle are questionable. Orlando is 3-9 at home, and the season series is 1-1.",
-   "line": "ORL -3.5, total 216.5 (consensus per Predictem; no single book named)"
+  "recap": {
+   "title": "Magic 94, Raptors 84",
+   "text": "Orlando trailed 53-43 at halftime, then outscored Toronto 51-31 after the break. The Raptors made just 4 of 31 threes. Orlando blocked 8 shots and forced 17 turnovers.",
+   "leaders": "Bane 29 pts, 6 ast; Black 18 pts; da Silva 17 pts; Carter Jr. 12 reb; Vucevic 12 reb"
   },
-  "watch": "Tonight vs Toronto, then Sunday vs Milwaukee (5-27) at 6:00 PM to close the home back-to-back. Wagner is expected back on the practice court this coming week."
+  "preview": {
+   "title": "Tonight vs Bucks, 6:00 PM, TV27",
+   "text": "Milwaukee (5-27) visits for the second night of Orlando's home back-to-back. Orlando is 16-14.",
+   "line": "Odds not confirmed this morning."
+  },
+  "watch": "Tonight vs Milwaukee at 6:00 PM, then at home vs Charlotte on Tuesday."
  },
  "schedule": {
   "cup": {
@@ -710,7 +706,13 @@
     "id": "r20261226",
     "note": "Toronto (12-18, 5-10 on the road) lost 141-104 at Memphis Wednesday, its fifth loss in seven games; final game of a three-game road trip. Out: Scottie Barnes (right knee hyperextension), Kawhi Leonard (knee), Trayce Jackson-Davis (left ankle); Jakob Poeltl (right oblique) and Jamison Battle (left ankle) questionable. Season series 1-1 (L 129-99 Oct 28, W 121-114 Oct 30, both in Toronto). Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season); Richardson questionable (concussion). Consensus line: ORL -3.5, total 215.5 to 216.5 (no single book named). First game of a home back-to-back.",
     "opp": "TOR",
-    "res": null,
+    "res": {
+     "us": 94,
+     "them": 84,
+     "wl": "W",
+     "ot": "",
+     "note": "Bane 29 pts (8-of-8 FT), 6 ast; Black 18 pts; da Silva 17; Carter Jr. and Vucevic 12 reb each; Suggs 2-of-15 with 4 stl; Barrett 28 for TOR. Trailed 53-43 at half, won the second half 51-31; Toronto shot 4-of-31 from three."
+    },
     "t": "7:00 PM",
     "tag": "",
     "tv": "TV27",
