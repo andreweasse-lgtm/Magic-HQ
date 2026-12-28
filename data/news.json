@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-28-magic-open-three-game-trip-at-red-hot-ho",
+   "d": "2026-12-28",
+   "cat": "Game",
+   "headline": "Magic open three-game trip at red-hot Hornets",
+   "summary": "Orlando (17-14) plays at Charlotte (13-18) Tuesday at 7 p.m. The Hornets have won four straight and beat the Magic 129-114 on Dec 23. White, Diabate and Reid are day-to-day for Charlotte and Knueppel is out; Richardson is day-to-day for Orlando.",
+   "source": "Associated Press (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/charlotte-takes-orlando-looks-5th-070358900.html",
+   "flag": null,
+   "addedAt": "2026-12-28T11:18:08Z"
+  },
+  {
+   "id": "2026-12-27-next-opponent-charlotte-rallies-from-22",
+   "d": "2026-12-27",
+   "cat": "Game",
+   "headline": "Next opponent Charlotte rallies from 22 down to win at Miami",
+   "summary": "Brandon Miller scored 33 and Grayson Allen 24 as the Hornets beat the Heat 129-123 Sunday for their fourth straight win. Miami has lost three in a row.",
+   "source": "Associated Press (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/hornets-rally-22-down-beat-043828354.html",
+   "flag": null,
+   "addedAt": "2026-12-28T11:18:08Z"
+  },
+  {
+   "id": "2026-12-27-magic-15-7-since-nov-10-third-best-in-th",
+   "d": "2026-12-27",
+   "cat": "Game",
+   "headline": "Magic 15-7 since Nov. 10, third-best in the East",
+   "summary": "Sunday's win was the seventh time Orlando held an opponent under 100 points; it is 6-1 in those games. Porter Jr. has scored in double figures in eight of 12 games since signing Nov. 25.",
+   "source": "NBA.com/Magic (Josh Cohen)",
+   "url": "https://www.nba.com/magic/news/orlando-magic-wrap-up-homestand-with-dominant-win-over-milwaukee-bucks-20261227",
+   "flag": null,
+   "addedAt": "2026-12-28T11:18:08Z"
+  },
+  {
+   "id": "2026-12-27-black-on-his-play-a-difficult-stretch-of",
+   "d": "2026-12-27",
+   "cat": "Player",
+   "headline": "Black on his play: \"a difficult stretch of basketball\"",
+   "summary": "After Saturday's win over Toronto, Anthony Black acknowledged a rough stretch and said he \"drove with better intent in the second half.\" He had 18 points, 7 rebounds and 6 assists with a team-high 7 turnovers, then scored 20 Sunday.",
+   "source": "Orlando Magic On SI (Jeremy Brener)",
+   "url": "https://www.si.com/nba/magic/onsi/anthony-black-admits-his-flaws-but-can-still-help-magic-win",
+   "flag": null,
+   "addedAt": "2026-12-28T11:18:08Z"
+  },
+  {
    "id": "2026-12-27-magic-beat-bucks-113-92",
    "d": "2026-12-27",
    "cat": "Game",
@@ -67,6 +111,17 @@
    "addedAt": "2026-12-27T11:16:20Z"
   },
   {
+   "id": "2026-12-25-bleacher-report-keeps-magic-16th-holiday",
+   "d": "2026-12-25",
+   "cat": "Team/Business",
+   "headline": "Bleacher Report keeps Magic 16th; holiday wish is health",
+   "summary": "Andy Bailey says Orlando has never had enough time with Banchero, Wagner and Suggs healthy together and could look like a deep-run East team with a few months of that trio.",
+   "source": "Bleacher Report",
+   "url": "https://bleacherreport.com/articles/25548418-nba-power-rankings-knicks-and-76ers-sliding-plus-christmas-wish-every-team",
+   "flag": null,
+   "addedAt": "2026-12-28T11:18:08Z"
+  },
+  {
    "id": "2026-12-25-richardson-upgraded-to-questionable-vs-r",
    "d": "2026-12-25",
    "cat": "Injury",
@@ -131,6 +186,17 @@
    "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
    "flag": "rumor",
    "addedAt": "2026-12-26T11:14:22Z"
+  },
+  {
+   "id": "2026-12-23-espn-ranks-magic-16th-banchero-and-wagne",
+   "d": "2026-12-23",
+   "cat": "Team/Business",
+   "headline": "ESPN ranks Magic 16th; Banchero and Wagner have shared 83 possessions",
+   "summary": "Bobby Marks lists Orlando's holiday wish as Banchero and Wagner sharing the court, noting they have played together for 83 of the team's 2,520 possessions this season.",
+   "source": "ESPN",
+   "url": "https://espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+   "flag": null,
+   "addedAt": "2026-12-28T11:18:08Z"
   },
   {
    "id": "2026-12-23-magic-apply-for-disabled-player-exception",
@@ -263,6 +329,17 @@
    "url": "https://www.talkbasket.net/235538-coby-white-closes-as-hornets-stun-76ers",
    "flag": null,
    "addedAt": "2026-12-22T11:15:10Z"
+  },
+  {
+   "id": "2026-12-21-nbc-sports-moves-magic-up-to-10th-in-pow",
+   "d": "2026-12-21",
+   "cat": "Team/Business",
+   "headline": "NBC Sports moves Magic up to 10th in power rankings",
+   "summary": "Kurt Helin notes Orlando's +7.3 net rating and second-best defense over its previous 10 games.",
+   "source": "NBC Sports (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-power-rankings-135319421.html",
+   "flag": null,
+   "addedAt": "2026-12-28T11:18:08Z"
   },
   {
    "id": "2026-12-21-isaac-progressing-bitadze-likely-headed",
@@ -3145,28 +3222,6 @@
    "url": "https://orlandomagicdaily.com/orlando-magic-hit-ground-running-open-training-camp",
    "flag": null,
    "addedAt": "2026-09-29T21:26:59Z"
-  },
-  {
-   "id": "2026-09-28-magic-media-day-roles-banchero-nelson",
-   "d": "2026-09-28",
-   "cat": "Team/Business",
-   "headline": "Magic media day: roles set, Banchero slimmer, Nelson out to start",
-   "summary": "Sean Sweeney's staff defined player roles before media day. Banchero looked slimmer and stronger, Izaiyah Nelson will miss the season start with an ankle injury, and Jonathan Isaac hopes to be ready for the opener.",
-   "source": "Magic On SI",
-   "url": "https://www.si.com/nba/magic/onsi/3-biggest-takeaways-orlando-magic-media-day",
-   "flag": null,
-   "addedAt": "2026-09-29T02:03:18Z"
-  },
-  {
-   "id": "2026-09-28-betmgm-posts-line-for-magic-hawks-seaso",
-   "d": "2026-09-28",
-   "cat": "Schedule",
-   "headline": "BetMGM posts line for Magic-Hawks season opener",
-   "summary": "BetMGM has Orlando as a 2.5-point favorite (-110) at home against Atlanta on Oct 21, with a moneyline of -135. Season-long futures (division, conference, title) are unchanged from earlier in September.",
-   "source": "BetMGM",
-   "url": "https://sports.betmgm.com/en/blog/team/orlando-magic/",
-   "flag": null,
-   "addedAt": "2026-09-28T10:14:26Z"
   }
  ]
 }

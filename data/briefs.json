@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "d": "2026-12-27",
+   "createdAt": "2026-12-28T02:13:16Z",
+   "headline": "Magic beat Bucks 113-92; Porter Jr. scores 27",
+   "summary": "Orlando (17-14) beat Milwaukee 113-92 on Sunday, leading by 22 after three quarters. Kevin Porter Jr. played despite hip soreness and led with 27 points. Banchero and Wagner remain out, and Richardson missed the game in the concussion protocol. Next is Tuesday at Charlotte.",
+   "bullets": [
+    {
+     "tag": "Game",
+     "text": "Magic 113, Bucks 92. Porter Jr. 27 pts, 8 reb; Black 20 pts, 7 reb, 5 ast; Bane 19; da Silva 16; Carter Jr. 13 pts, 8 reb, 6 ast. Orlando shot 49%."
+    },
+    {
+     "tag": "Health",
+     "text": "Porter Jr. was questionable but played. Banchero, Wagner and Richardson (concussion) were out."
+    },
+    {
+     "tag": "Standings",
+     "text": "Orlando improves to 17-14 and has won two straight. Milwaukee falls to 5-28."
+    },
+    {
+     "tag": "Next game",
+     "text": "At Charlotte Tuesday, 7:00 PM ET, TV27. Lines not yet posted."
+    }
+   ],
+   "recap": {
+    "title": "Magic 113, Bucks 92",
+    "text": "Orlando led 31-24 after one quarter, 54-47 at the half and 88-66 after three, then held off a short Milwaukee run in the fourth. Orlando shot 49% to Milwaukee 39%.",
+    "leaders": "Porter Jr. 27 pts, 8 reb; Black 20 pts, 7 reb, 5 ast; Bane 19 pts"
+   },
+   "preview": null,
+   "watch": "Tuesday at Charlotte, 7:00 PM, TV27."
+  },
+  {
    "d": "2026-12-26",
    "createdAt": "2026-12-26T11:14:22Z",
    "headline": "Magic host Toronto tonight; Richardson upgraded to questionable",
@@ -2260,41 +2291,6 @@
     "line": "TOR -3.5, total 226.5 (early AP line via Fox Sports; book not named)"
    },
    "watch": "Friday at Toronto, 7:30 PM, TV27 (NBA Cup). Watch for a posted line from the major books. Then home against Boston Sunday at 3:30 PM."
-  },
-  {
-   "d": "2026-10-28",
-   "createdAt": "2026-10-28T11:20:54Z",
-   "headline": "Magic at Toronto tonight; Raptors favored by 4.5 without Leonard",
-   "summary": "Orlando (1-2, 10th in the East) plays at Toronto tonight at 7:30 PM on TV27. The Magic are still without Paolo Banchero, Jalen Suggs, Jonathan Isaac, Noah Penda and Izaiyah Nelson, while Toronto is without Kawhi Leonard (left knee swelling). DraftKings has the Raptors as 4.5-point favorites.",
-   "bullets": [
-    {
-     "tag": "Next game",
-     "text": "At Toronto tonight, 7:30 PM, TV27. The Raptors are 2-1 and lost 117-94 at Minnesota on Sunday. The teams meet again Friday in Toronto in an NBA Cup group game."
-    },
-    {
-     "tag": "Health",
-     "text": "Banchero (ankle), Suggs (knee), Isaac (knee), Penda (hamstring) and Nelson (ankle) are all out tonight. Isaac still has not made his season debut."
-    },
-    {
-     "tag": "Health",
-     "text": "Kawhi Leonard is out for Toronto. An MRI showed no structural damage; the Raptors will re-evaluate him in a week, and Covers reports he is expected to miss the next four games, which includes Friday."
-    },
-    {
-     "tag": "Odds",
-     "text": "DraftKings: Toronto -4.5, total 223.5, Orlando +145 on the moneyline."
-    },
-    {
-     "tag": "Standings",
-     "text": "Orlando stays 10th. On Tuesday, Boston beat Brooklyn 125-124 in overtime on a Jayson Tatum buzzer-beater, and New York handed Detroit its first loss, 111-97."
-    }
-   ],
-   "recap": null,
-   "preview": {
-    "title": "Tonight at Raptors, 7:30 PM, TV27",
-    "text": "Both teams are short-handed: Orlando without Banchero and Suggs, Toronto without Leonard. Toronto shot 38.5 percent in its loss at Minnesota on Sunday.",
-    "line": "TOR -4.5, total 223.5, ORL +145 (DraftKings)"
-   },
-   "watch": "At Toronto tonight, 7:30 PM, TV27, then again Friday in Toronto (NBA Cup)."
   }
  ]
 }

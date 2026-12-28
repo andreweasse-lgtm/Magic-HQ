@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 17-14. Next: at Charlotte Tuesday (7:00 PM, TV27). Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season. Richardson (concussion) out Sunday.",
+  "phaseDetail": "Magic 17-14, 6th in the East. Next: at Charlotte Tuesday (7:00 PM, TV27). Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season. Richardson (concussion) day-to-day.",
   "record": {
    "w": 17,
    "l": 14
@@ -57,38 +57,42 @@
    "div": 3
   },
   "streak": "W2",
-  "updatedAt": "2026-12-28T02:13:16Z"
+  "updatedAt": "2026-12-28T11:18:08Z"
  },
  "brief": {
-  "d": "2026-12-27",
-  "createdAt": "2026-12-28T02:13:16Z",
-  "headline": "Magic beat Bucks 113-92; Porter Jr. scores 27",
-  "summary": "Orlando (17-14) beat Milwaukee 113-92 on Sunday, leading by 22 after three quarters. Kevin Porter Jr. played despite hip soreness and led with 27 points. Banchero and Wagner remain out, and Richardson missed the game in the concussion protocol. Next is Tuesday at Charlotte.",
+  "d": "2026-12-28",
+  "createdAt": "2026-12-28T11:18:08Z",
+  "headline": "Quiet Monday; Magic open road trip Tuesday at surging Charlotte",
+  "summary": "No new injury or roster news overnight after Sunday's 113-92 win over Milwaukee. Orlando (17-14) is sixth in the East and 15-7 since Nov. 10. A three-game road trip starts Tuesday at Charlotte, which has won four straight and beat the Magic on Dec 23. Banchero and Wagner remain out with no return dates, and Richardson is still in the concussion protocol.",
   "bullets": [
    {
-    "tag": "Game",
-    "text": "Magic 113, Bucks 92. Porter Jr. 27 pts, 8 reb; Black 20 pts, 7 reb, 5 ast; Bane 19; da Silva 16; Carter Jr. 13 pts, 8 reb, 6 ast. Orlando shot 49%."
+    "tag": "Next game",
+    "text": "At Charlotte Tuesday, 7:00 PM, TV27. The Hornets (13-18) rallied from 22 down to win 129-123 at Miami on Sunday (Miller 33, Allen 24) and are 8-1 in their last nine. They beat Orlando 129-114 in Orlando on Dec 23."
    },
    {
     "tag": "Health",
-    "text": "Porter Jr. was questionable but played. Banchero, Wagner and Richardson (concussion) were out."
+    "text": "Banchero (29 straight games missed), Wagner (eight straight), Isaac, Penda and Nelson are listed out for Tuesday; Richardson (concussion) is day-to-day (AP). Porter Jr. played through right hip soreness Sunday."
    },
    {
     "tag": "Standings",
-    "text": "Orlando improves to 17-14 and has won two straight. Milwaukee falls to 5-28."
+    "text": "Sixth in the East, one game behind Atlanta (18-13) and 1.5 behind Detroit (19-13), 1.5 games ahead of seventh-place New York (16-16). Third in the Southeast."
    },
    {
-    "tag": "Next game",
-    "text": "At Charlotte Tuesday, 7:00 PM ET, TV27. Lines not yet posted."
+    "tag": "Game",
+    "text": "Orlando is 15-7 since Nov. 10, the third-best record in the East in that span, and 6-1 when holding opponents under 100 (NBA.com). Porter Jr. has reached double figures in eight of 12 games since signing."
+   },
+   {
+    "tag": "Odds",
+    "text": "DraftKings has Orlando +2000 to win the East and +6500 for the title. Tuesday's lines are not posted yet."
    }
   ],
-  "recap": {
-   "title": "Magic 113, Bucks 92",
-   "text": "Orlando led 31-24 after one quarter, 54-47 at the half and 88-66 after three, then held off a short Milwaukee run in the fourth. Orlando shot 49% to Milwaukee 39%.",
-   "leaders": "Porter Jr. 27 pts, 8 reb; Black 20 pts, 7 reb, 5 ast; Bane 19 pts"
+  "recap": null,
+  "preview": {
+   "title": "Tuesday at Hornets, 7:00 PM, TV27",
+   "text": "Charlotte (13-18, 8-9 at home) has won four straight and eight of nine, including a 129-114 win in Orlando on Dec 23 when Brandon Miller scored 35. Coby White (groin), Moussa Diabate (concussion) and Naz Reid (knee) are day-to-day and Kon Knueppel (hamstring) is out (AP). Orlando is 12-5 on the road. First of three straight road games.",
+   "line": "Not posted yet"
   },
-  "preview": null,
-  "watch": "Tuesday at Charlotte, 7:00 PM, TV27."
+  "watch": "Tuesday at Charlotte, 7:00 PM, TV27. Then Thursday at Indiana (3:00 PM) and Friday at Detroit (7:30 PM)."
  },
  "schedule": {
   "cup": {
@@ -736,7 +740,7 @@
     "d": "2026-12-29",
     "ha": "A",
     "id": "r20261229",
-    "note": "",
+    "note": "First of three straight road games. Charlotte (13-18) has won four straight, including 129-114 in Orlando Dec 23 (Miller 35) and a 129-123 comeback from 22 down at Miami Dec 27 (Miller 33, Allen 24). Hornets: Knueppel (hamstring) out; White (groin), Diabate (concussion) and Reid (knee) day-to-day (AP). Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season); Richardson (concussion) day-to-day. Lines not posted yet.",
     "opp": "CHA",
     "res": null,
     "t": "7:00 PM",
@@ -1347,7 +1351,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-27T11:16:20Z"
+  "updatedAt": "2026-12-28T11:18:08Z"
  },
  "standings": {
   "division": {
@@ -1442,7 +1446,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "rows": [
     {
      "abbr": "BOS",
@@ -1456,49 +1460,49 @@
     },
     {
      "abbr": "PHI",
-     "w": 20,
+     "w": 21,
      "l": 11,
-     "gb": 3.0,
+     "gb": 2.5,
      "home": "11-6",
-     "away": "9-5",
+     "away": "10-5",
      "l10": "4-6",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "abbr": "MIA",
      "w": 20,
-     "l": 11,
-     "gb": 3.0,
-     "home": "13-4",
+     "l": 12,
+     "gb": 3.5,
+     "home": "13-5",
      "away": "7-7",
      "l10": "6-4",
-     "strk": "L2"
+     "strk": "L3"
+    },
+    {
+     "abbr": "DET",
+     "w": 19,
+     "l": 13,
+     "gb": 4.5,
+     "home": "8-7",
+     "away": "11-6",
+     "l10": "5-5",
+     "strk": "W2"
     },
     {
      "abbr": "ATL",
      "w": 18,
-     "l": 12,
-     "gb": 4.5,
-     "home": "8-7",
-     "away": "10-5",
-     "l10": "5-5",
-     "strk": "L1"
-    },
-    {
-     "abbr": "DET",
-     "w": 18,
      "l": 13,
      "gb": 5.0,
-     "home": "7-7",
-     "away": "11-6",
-     "l10": "4-6",
-     "strk": "W1"
+     "home": "8-7",
+     "away": "10-6",
+     "l10": "5-5",
+     "strk": "L2"
     },
     {
      "abbr": "ORL",
      "w": 17,
      "l": 14,
-     "gb": 6.5,
+     "gb": 6.0,
      "home": "5-9",
      "away": "12-5",
      "l10": "6-4",
@@ -1506,33 +1510,33 @@
     },
     {
      "abbr": "NYK",
-     "w": 15,
+     "w": 16,
      "l": 16,
-     "gb": 8.0,
-     "home": "7-8",
+     "gb": 7.5,
+     "home": "8-8",
      "away": "8-8",
-     "l10": "3-7",
-     "strk": "L4"
+     "l10": "4-6",
+     "strk": "W1"
     },
     {
      "abbr": "CLE",
-     "w": 14,
+     "w": 15,
      "l": 17,
-     "gb": 9.0,
-     "home": "9-8",
+     "gb": 8.5,
+     "home": "10-8",
      "away": "5-9",
      "l10": "5-5",
-     "strk": "W3"
+     "strk": "W4"
     },
     {
      "abbr": "IND",
      "w": 14,
-     "l": 17,
-     "gb": 9.0,
+     "l": 18,
+     "gb": 9.5,
      "home": "6-7",
-     "away": "8-9",
-     "l10": "7-3",
-     "strk": "W2"
+     "away": "8-10",
+     "l10": "6-4",
+     "strk": "L1"
     },
     {
      "abbr": "CHI",
@@ -1546,13 +1550,13 @@
     },
     {
      "abbr": "CHA",
-     "w": 12,
+     "w": 13,
      "l": 18,
-     "gb": 10.5,
+     "gb": 10.0,
      "home": "8-9",
-     "away": "4-9",
-     "l10": "7-3",
-     "strk": "W3"
+     "away": "5-9",
+     "l10": "8-2",
+     "strk": "W4"
     },
     {
      "abbr": "TOR",
@@ -1567,32 +1571,32 @@
     {
      "abbr": "BKN",
      "w": 12,
-     "l": 19,
-     "gb": 11.0,
+     "l": 20,
+     "gb": 11.5,
      "home": "5-11",
-     "away": "7-8",
-     "l10": "6-4",
-     "strk": "W1"
+     "away": "7-9",
+     "l10": "5-5",
+     "strk": "L1"
     },
     {
      "abbr": "WAS",
      "w": 12,
-     "l": 20,
-     "gb": 11.5,
+     "l": 21,
+     "gb": 12.0,
      "home": "7-9",
-     "away": "5-11",
-     "l10": "5-5",
-     "strk": "W1"
+     "away": "5-12",
+     "l10": "4-6",
+     "strk": "L1"
     },
     {
      "abbr": "MIL",
      "w": 5,
      "l": 28,
-     "gb": 18.5,
+     "gb": 19.0,
      "home": "4-13",
-     "away": "1-14",
-     "l10": "1-9",
-     "strk": "L9"
+     "away": "1-15",
+     "l10": "0-10",
+     "strk": "L10"
     }
    ]
   },
@@ -1693,7 +1697,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-27T11:16:20Z"
+  "updatedAt": "2026-12-28T11:18:08Z"
  },
  "roster": {
   "players": [
@@ -1723,7 +1727,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Sunday vs Milwaukee. Took part in some of Saturday's shootaround before missing his 28th straight game; Sean Sweeney said he is still ramping up: \"It's good to see him moving around a little bit more\" (Orlando Sentinel). Told the Sentinel Dec 22 he is \"starting to bump, starting to sprint\" and said he \"definitely will be back the next couple weeks.\" Still no official timeline. Has not played since Oct 23."
+    "statusNote": "Listed out for Tuesday at Charlotte (AP) after missing his 29th straight game Sunday vs Milwaukee. Took part in some of Saturday's shootaround; Sean Sweeney said he is still ramping up: \"It's good to see him moving around a little bit more\" (Orlando Sentinel). Told the Sentinel Dec 22 he is \"starting to bump, starting to sprint\" and said he \"definitely will be back the next couple weeks.\" Still no official timeline. Has not played since Oct 23."
    },
    {
     "age": 25,
@@ -1751,17 +1755,17 @@
     "num": "22",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Sunday vs Milwaukee; missed his seventh straight game Saturday since last playing Dec 12 at Philadelphia. The team said Dec 23 he is \"progressing well\" and expected to return to the practice court this coming week; his return to games depends on how he responds to treatment (Orlando Sentinel)."
+    "statusNote": "Listed out for Tuesday at Charlotte (AP) after missing his eighth straight game Sunday; has not played since Dec 12 at Philadelphia. The team said Dec 23 he is \"progressing well\" and expected to return to the practice court this week; his return to games depends on how he responds to treatment (Orlando Sentinel)."
    },
    {
     "age": 28,
     "contract": "$39.4M. Signed through 2028-29",
     "cur": {
-     "gp": 28,
-     "pts": 19.5,
-     "reb": 3.5,
-     "ast": 3.1,
-     "fg": 0.444
+     "gp": 30,
+     "pts": 19.8,
+     "reb": 3.4,
+     "ast": 3.2,
+     "fg": 0.451
     },
     "exp": "6",
     "ht": "6-6",
@@ -1785,11 +1789,11 @@
     "age": 25,
     "contract": "$32.4M. Signed through 2029-30",
     "cur": {
-     "gp": 21,
-     "pts": 13.5,
-     "reb": 5.6,
-     "ast": 5.3,
-     "fg": 0.411
+     "gp": 23,
+     "pts": 13.0,
+     "reb": 5.5,
+     "ast": 5.0,
+     "fg": 0.396
     },
     "exp": "5",
     "ht": "6-5",
@@ -1813,11 +1817,11 @@
     "age": 22,
     "contract": "$10.1M. Final rookie-scale year. No extension; restricted free agent in 2027",
     "cur": {
-     "gp": 25,
-     "pts": 13.2,
-     "reb": 4.9,
+     "gp": 27,
+     "pts": 13.7,
+     "reb": 5.1,
      "ast": 5.0,
-     "fg": 0.426
+     "fg": 0.423
     },
     "exp": "3",
     "ht": "6-7",
@@ -1841,11 +1845,11 @@
     "age": 27,
     "contract": "$18.1M. Through 2028-29 (team option in 2028-29)",
     "cur": {
-     "gp": 28,
-     "pts": 11.9,
-     "reb": 8.5,
-     "ast": 1.4,
-     "fg": 0.545
+     "gp": 30,
+     "pts": 11.8,
+     "reb": 8.6,
+     "ast": 1.7,
+     "fg": 0.537
     },
     "exp": "8",
     "ht": "6-10",
@@ -1869,11 +1873,11 @@
     "age": 35,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 26,
+     "gp": 28,
      "pts": 5.2,
-     "reb": 4.4,
-     "ast": 1.4,
-     "fg": 0.408
+     "reb": 4.8,
+     "ast": 1.6,
+     "fg": 0.396
     },
     "exp": "15",
     "ht": "6-9",
@@ -1897,11 +1901,11 @@
     "age": 25,
     "contract": "$4.0M. 2027-28 team option ($6.1M) exercised Oct 21; signed through 2027-28",
     "cur": {
-     "gp": 27,
-     "pts": 13.9,
-     "reb": 3.8,
+     "gp": 29,
+     "pts": 14.1,
+     "reb": 3.7,
      "ast": 1.6,
-     "fg": 0.462
+     "fg": 0.465
     },
     "exp": "2",
     "ht": "6-8",
@@ -1969,17 +1973,17 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Sunday vs Milwaukee (left knee injury management); no timetable. Sean Sweeney said Dec 21 he is \"progressing\" and \"doing more on the court, doing more in terms of basketball movements and things to get himself ready to play\" (Orlando Sentinel via Hoops Rumors). Told the Sentinel Dec 1 a nerve problem in his left knee kept setting him back. Has not played since March 3."
+    "statusNote": "Listed out for Tuesday at Charlotte (AP); left knee injury management; no timetable. Sean Sweeney said Dec 21 he is \"progressing\" and \"doing more on the court, doing more in terms of basketball movements and things to get himself ready to play\" (Orlando Sentinel via Hoops Rumors). Told the Sentinel Dec 1 a nerve problem in his left knee kept setting him back. Has not played since March 3."
    },
    {
     "age": 31,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 23,
-     "pts": 4.3,
+     "gp": 25,
+     "pts": 3.9,
      "reb": 1.1,
      "ast": 1.5,
-     "fg": 0.384
+     "fg": 0.363
     },
     "exp": "8",
     "ht": "6-0",
@@ -2010,7 +2014,7 @@
     "contract": "Two-year minimum: about $2.4M prorated in 2026-27, $3.45M in 2027-28 (second year is a team option, per the Orlando Sentinel); $350K guaranteed this season, the rest guaranteed if not waived by Jan 7 (Hoops Rumors)",
     "status": "Healthy",
     "injury": "",
-    "statusNote": "Played Sunday after hip soreness; 27 pts, 8 reb vs Bucks.",
+    "statusNote": "",
     "last": {
      "gp": 38,
      "pts": 17.4,
@@ -2019,23 +2023,23 @@
      "fg": 0.465
     },
     "cur": {
-     "gp": 10,
-     "pts": 10.7,
-     "reb": 3.4,
+     "gp": 12,
+     "pts": 11.4,
+     "reb": 3.7,
      "ast": 2.3,
-     "fg": 0.418
+     "fg": 0.463
     },
-    "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily). Grew up in Seattle with Banchero, who said Nov 29 that teammates have embraced him and \"he loves to play defense\" (Orlando Sentinel). Debuted Dec 2 at Dallas: 0 points on 0-of-5, 5 rebounds, 3 assists in 13 minutes off the bench."
+    "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily). Grew up in Seattle with Banchero, who said Nov 29 that teammates have embraced him and \"he loves to play defense\" (Orlando Sentinel). Debuted Dec 2 at Dallas: 0 points on 0-of-5, 5 rebounds, 3 assists in 13 minutes off the bench. Season-best 27 points (10-of-15, 4-of-5 from three) in 23 minutes off the bench Dec 27 vs Milwaukee, his former team, after leaving the previous night with right hip soreness."
    },
    {
     "age": 27,
     "contract": "$2.6M. Not fully guaranteed until Jan 10",
     "cur": {
-     "gp": 22,
+     "gp": 24,
      "pts": 3.8,
-     "reb": 2.2,
-     "ast": 0.2,
-     "fg": 0.4
+     "reb": 2.3,
+     "ast": 0.3,
+     "fg": 0.413
     },
     "exp": "4",
     "ht": "6-7",
@@ -2081,7 +2085,7 @@
     "num": "11",
     "pos": "G",
     "status": "Day-to-day",
-    "statusNote": "Downgraded from questionable to out after shootaround Saturday vs Toronto, his second straight missed game; still in the concussion protocol and rode a stationary bike (Orlando Sentinel). Listed day-to-day for Sunday vs Milwaukee. Entered the protocol Dec 23 after being hit in the head during a workout Dec 22. Must be cleared by a physician and the NBA concussion program to play."
+    "statusNote": "Missed his third straight game Sunday vs Milwaukee and is still in the concussion protocol. Listed day-to-day for Tuesday at Charlotte (AP); CBS Sports expects him out until at least Dec 29. Entered the protocol Dec 23 after being hit in the head during a workout Dec 22. Must be cleared by a physician and the NBA concussion program to play."
    },
    {
     "age": 21,
@@ -2103,16 +2107,16 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Out Sunday vs Milwaukee; has missed all 30 games so far. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
+    "statusNote": "Listed out for Tuesday at Charlotte (AP); has missed all 31 games so far. Played in a full-court scrimmage with Jase Richardson, Jevon Carter and Alex Morales on Dec 4 (Orlando Sentinel). Said Dec 2 he is sprinting and his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
    },
    {
     "age": 26,
     "contract": "Two-way (final year of eligibility)",
     "cur": {
-     "gp": 8,
-     "pts": 2.5,
-     "reb": 1.9,
-     "ast": 0.5,
+     "gp": 9,
+     "pts": 2.2,
+     "reb": 1.7,
+     "ast": 0.4,
      "fg": 0.667
     },
     "exp": "3",
@@ -2137,11 +2141,11 @@
     "age": 28,
     "contract": "Two-way, year 2",
     "cur": {
-     "gp": 15,
-     "pts": 1.5,
+     "gp": 16,
+     "pts": 1.6,
      "reb": 1.4,
      "ast": 0.6,
-     "fg": 0.429
+     "fg": 0.455
     },
     "exp": "1",
     "ht": "6-6",
@@ -2181,11 +2185,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Out Sunday vs Milwaukee. Said Dec 25 that his recent second left ankle procedure was his own decision, not forced by a setback: \"It's not my timing. It's God's timing.\" He was on crutches and in a boot the week before; no return timeline (Orlando Sentinel). Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
+    "statusNote": "Listed out for Tuesday at Charlotte (AP). Said Dec 25 that his recent second left ankle procedure was his own decision, not forced by a setback: \"It's not my timing. It's God's timing.\" He was on crutches and in a boot the week before; no return timeline (Orlando Sentinel). Fractured the ankle at Summer League in July and had surgery then; has not made his NBA debut."
    }
   ],
-  "statsLabel": "2026-27 per game (through Dec 23)",
-  "updatedAt": "2026-12-27T11:16:20Z"
+  "statsLabel": "2026-27 per game (through Dec 27)",
+  "updatedAt": "2026-12-28T11:18:08Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
@@ -2321,33 +2325,33 @@
    }
   ],
   "futures": {
-   "asOf": "2026-12-21",
-   "book": "bet365 (via Covers)",
+   "asOf": "2026-12-28",
+   "book": "DraftKings (via ESPN); playoff and division prices are bet365 (via Covers) from Dec 21",
    "rows": [
     {
      "market": "Win total",
      "price": "Not listed",
-     "detail": "bet365 has no Magic win total posted. FanDuel had 43.5 (Over +100, Under -130) on Dec 7."
+     "detail": "No current Magic win total found at DraftKings or bet365. FanDuel had 43.5 (Over +100, Under -130) on Dec 7."
     },
     {
      "market": "Make playoffs",
      "price": "-250",
-     "detail": "Play-In market -140. FanDuel had make playoffs -185 on Dec 7."
+     "detail": "bet365, Dec 21 (no newer price found). Play-In market -140. FanDuel had -185 on Dec 7."
     },
     {
      "market": "Southeast Division",
      "price": "+625",
-     "detail": "Orlando is 3rd, 4.5 games behind Miami (19-9). FanDuel had +410 on Dec 7."
+     "detail": "bet365, Dec 21 (no newer price found). Orlando is 3rd, 2.5 games behind Miami (20-12) and one behind Atlanta (18-13)."
     },
     {
      "market": "Eastern Conference",
-     "price": "+2200",
-     "detail": "FanDuel had +2500 on Dec 7."
+     "price": "+2000",
+     "detail": "DraftKings. Eighth-shortest in the East (Boston +260). bet365 had +2200 on Dec 21."
     },
     {
      "market": "NBA title",
      "price": "+6500",
-     "detail": "FanDuel had +7500 on Dec 7."
+     "detail": "DraftKings. bet365 also had +6500 on Dec 21; FanDuel had +7500 on Dec 7."
     }
    ],
    "extra": [
@@ -2443,6 +2447,21 @@
    "total": "$220.3M"
   },
   "predictions": [
+   {
+    "outlet": "Bleacher Report (Andy Bailey)",
+    "d": "2026-12-25",
+    "text": "16th, unchanged (15-14, +1.0 net rating). Holiday wish: health. Says Orlando has never had enough time with Banchero, Wagner and Suggs healthy together, and that a few months with that trio could make it look like a team capable of a deep East run."
+   },
+   {
+    "outlet": "ESPN (Bobby Marks)",
+    "d": "2026-12-23",
+    "text": "16th, unchanged (15-13). Holiday wish: for Banchero and Wagner to share the court. \"This season, they have been on the court for 83 of the Magic's 2,520 possessions.\""
+   },
+   {
+    "outlet": "NBC Sports (Kurt Helin)",
+    "d": "2026-12-21",
+    "text": "10th, up from 12th (14-13). \"Orlando has a +7.3 net rating and the second-best defense in the league in the last 10 games.\""
+   },
    {
     "outlet": "Sports Illustrated (Liam McKeone)",
     "d": "2026-12-21",
@@ -2698,7 +2717,7 @@
     "text": "Fired head coach Jamahl Mosley."
    }
   ],
-  "updatedAt": "2026-12-13T11:15:32Z",
+  "updatedAt": "2026-12-28T11:18:08Z",
   "watch": [
    {
     "k": "Local TV",
