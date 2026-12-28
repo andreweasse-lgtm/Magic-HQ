@@ -2,7 +2,7 @@
  "meta": {
   "away": "12-5",
   "coach": "Sean Sweeney",
-  "home": "4-9",
+  "home": "5-9",
   "keyDates": [
    {
     "d": "2027-01-07",
@@ -32,13 +32,13 @@
   ],
   "l10": "6-4",
   "lastGame": {
-   "d": "2026-12-26",
-   "opp": "TOR",
+   "d": "2026-12-27",
+   "opp": "MIL",
    "ha": "H",
-   "us": 94,
-   "them": 84,
+   "us": 113,
+   "them": 92,
    "wl": "W",
-   "label": "vs Raptors"
+   "label": "vs Bucks"
   },
   "lastSeason": {
    "l": 37,
@@ -46,9 +46,9 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 16-14, sixth in the East. Tonight vs Milwaukee (6:00 PM, TV27). Porter Jr. (right hip) questionable, Richardson (concussion) day-to-day. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
+  "phaseDetail": "Magic 17-14. Next: at Charlotte Tuesday (7:00 PM, TV27). Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season. Richardson (concussion) out Sunday.",
   "record": {
-   "w": 16,
+   "w": 17,
    "l": 14
   },
   "season": "2026-27",
@@ -56,51 +56,39 @@
    "conf": 6,
    "div": 3
   },
-  "streak": "W1",
-  "updatedAt": "2026-12-27T17:25:29Z"
+  "streak": "W2",
+  "updatedAt": "2026-12-28T02:13:16Z"
  },
  "brief": {
   "d": "2026-12-27",
-  "createdAt": "2026-12-27T11:16:20Z",
-  "headline": "Bucks visit tonight; Magic favored by 7.5, Porter Jr. questionable",
-  "summary": "Orlando (16-14, sixth in the East) hosts Milwaukee (5-27, nine straight losses) at 6:00 PM on TV27, the second night of a home back-to-back after Saturday's 94-84 comeback win over Toronto. Kevin Porter Jr. left Saturday's game in the first quarter with right hip soreness and is questionable; Jase Richardson (concussion) is day-to-day after missing Saturday. Paolo Banchero joined part of Saturday's shootaround but remains out with Franz Wagner.",
+  "createdAt": "2026-12-28T02:13:16Z",
+  "headline": "Magic beat Bucks 113-92; Porter Jr. scores 27",
+  "summary": "Orlando (17-14) beat Milwaukee 113-92 on Sunday, leading by 22 after three quarters. Kevin Porter Jr. played despite hip soreness and led with 27 points. Banchero and Wagner remain out, and Richardson missed the game in the concussion protocol. Next is Tuesday at Charlotte.",
   "bullets": [
    {
     "tag": "Game",
-    "text": "Magic 94, Raptors 84. Bane 29 pts (8-of-8 FT) and 6 ast; Black 18 pts, 7 reb, 6 ast; da Silva 17; Carter Jr. and Vucevic 12 reb each. Orlando trailed by 13 in the second quarter and 53-43 at the half, then won the second half 51-31 as Toronto made 4 of 31 threes."
+    "text": "Magic 113, Bucks 92. Porter Jr. 27 pts, 8 reb; Black 20 pts, 7 reb, 5 ast; Bane 19; da Silva 16; Carter Jr. 13 pts, 8 reb, 6 ast. Orlando shot 49%."
    },
    {
     "tag": "Health",
-    "text": "Porter Jr. left Saturday in the first quarter after five minutes with right hip soreness and did not return; he is questionable for tonight against his former team (RotoWire). Richardson was downgraded to out Saturday and remains in the concussion protocol; listed day-to-day."
-   },
-   {
-    "tag": "Health",
-    "text": "Banchero took part in some of Saturday's shootaround before missing his 28th straight game. Sean Sweeney: \"It's good to see him moving around a little bit more\" (Orlando Sentinel). Wagner (ankle), Isaac, Penda and Nelson remain out; Bitadze is out for the season."
-   },
-   {
-    "tag": "Next game",
-    "text": "Milwaukee last played Dec 23 and comes in rested. Bucks out: Jaime Jaquez Jr. (ankle), Kyle Kuzma (abdominal), Myles Turner (MCL sprain), Ousmane Dieng (finger); Kel'el Ware (hamstring) questionable, Caris LeVert probable. Orlando won the first meeting 107-99 on Nov 13."
-   },
-   {
-    "tag": "Odds",
-    "text": "DraftKings: ORL -7.5, total 220.5, moneyline ORL -298 / MIL +242 (via OddsCrowd)."
+    "text": "Porter Jr. was questionable but played. Banchero, Wagner and Richardson (concussion) were out."
    },
    {
     "tag": "Standings",
-    "text": "Sixth in the East, 1.5 games behind Detroit (18-13) and 1.5 ahead of New York (15-16). Boston (23-8) has won 11 straight."
+    "text": "Orlando improves to 17-14 and has won two straight. Milwaukee falls to 5-28."
+   },
+   {
+    "tag": "Next game",
+    "text": "At Charlotte Tuesday, 7:00 PM ET, TV27. Lines not yet posted."
    }
   ],
   "recap": {
-   "title": "Magic 94, Raptors 84",
-   "text": "Orlando trailed by 13 in the second quarter and 53-43 at halftime, then outscored Toronto 28-13 in the third and 51-31 after the break. The Raptors shot 38.9% and made 4 of 31 threes. Orlando overcame 23 turnovers and won the boards 61-54. Porter Jr. left in the first quarter with right hip soreness.",
-   "leaders": "Bane 29 pts, 6 ast; Black 18 pts, 7 reb, 6 ast; da Silva 17 pts; Carter Jr. 12 reb; Vucevic 12 reb"
+   "title": "Magic 113, Bucks 92",
+   "text": "Orlando led 31-24 after one quarter, 54-47 at the half and 88-66 after three, then held off a short Milwaukee run in the fourth. Orlando shot 49% to Milwaukee 39%.",
+   "leaders": "Porter Jr. 27 pts, 8 reb; Black 20 pts, 7 reb, 5 ast; Bane 19 pts"
   },
-  "preview": {
-   "title": "Tonight vs Bucks, 6:00 PM, TV27",
-   "text": "Milwaukee (5-27, 1-14 on the road) has lost nine straight and is rested; Orlando is on the second night of a back-to-back. Bucks out: Jaquez Jr., Kuzma, Turner, Dieng; Ware questionable, LeVert probable. Orlando: Porter Jr. questionable, Richardson day-to-day.",
-   "line": "ORL -7.5, total 220.5, ML ORL -298 (DraftKings)"
-  },
-  "watch": "Tonight vs Milwaukee at 6:00 PM, then at Charlotte on Tuesday at 7:00 PM."
+  "preview": null,
+  "watch": "Tuesday at Charlotte, 7:00 PM, TV27."
  },
  "schedule": {
   "cup": {
@@ -732,7 +720,13 @@
     "id": "r20261227",
     "note": "Second night of a home back-to-back. Milwaukee (5-27, 1-14 on the road) has lost nine straight and last played Dec 23. Bucks out: Jaime Jaquez Jr. (left ankle), Kyle Kuzma (abdominal), Myles Turner (right MCL sprain), Ousmane Dieng (left finger fracture); Kel'el Ware (left hamstring) questionable, Caris LeVert probable; Tyler Herro off the injury report. Orlando won the first meeting 107-99 Nov 13 (NBA Cup). Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season); Porter Jr. (right hip) questionable, Richardson (concussion) day-to-day. DraftKings: ORL -7.5, total 220.5, ML ORL -298 / MIL +242.",
     "opp": "MIL",
-    "res": null,
+    "res": {
+     "us": 113,
+     "them": 92,
+     "wl": "W",
+     "ot": "",
+     "note": "Porter Jr. 27 pts, 8 reb; Black 20 pts; Bane 19 pts. Orlando led 88-66 after three quarters."
+    },
     "t": "6:00 PM",
     "tag": "",
     "tv": "TV27, DAZN",
@@ -1502,13 +1496,13 @@
     },
     {
      "abbr": "ORL",
-     "w": 16,
+     "w": 17,
      "l": 14,
      "gb": 6.5,
-     "home": "4-9",
+     "home": "5-9",
      "away": "12-5",
      "l10": "6-4",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "abbr": "NYK",
@@ -1593,7 +1587,7 @@
     {
      "abbr": "MIL",
      "w": 5,
-     "l": 27,
+     "l": 28,
      "gb": 18.5,
      "home": "4-13",
      "away": "1-14",
@@ -2014,9 +2008,9 @@
     "exp": "6",
     "kind": "Standard",
     "contract": "Two-year minimum: about $2.4M prorated in 2026-27, $3.45M in 2027-28 (second year is a team option, per the Orlando Sentinel); $350K guaranteed this season, the rest guaranteed if not waived by Jan 7 (Hoops Rumors)",
-    "status": "Questionable",
-    "injury": "Right hip soreness",
-    "statusNote": "Left Saturday's win over Toronto in the first quarter after five minutes and did not return. Questionable for Sunday vs Milwaukee, his former team (RotoWire).",
+    "status": "Healthy",
+    "injury": "",
+    "statusNote": "Played Sunday after hip soreness; 27 pts, 8 reb vs Bucks.",
     "last": {
      "gp": 38,
      "pts": 17.4,
