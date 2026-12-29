@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 17-14, 6th in the East. Next: at Charlotte Tuesday (7:00 PM, TV27). Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season. Richardson (concussion) day-to-day.",
+  "phaseDetail": "Magic 17-14, 6th in the East. Tonight: at Charlotte (7:00 PM, TV27). Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season. Richardson (concussion) questionable.",
   "record": {
    "w": 17,
    "l": 14
@@ -57,42 +57,38 @@
    "div": 3
   },
   "streak": "W2",
-  "updatedAt": "2026-12-29T04:14:42Z"
+  "updatedAt": "2026-12-29T11:13:36Z"
  },
  "brief": {
-  "d": "2026-12-28",
-  "createdAt": "2026-12-28T11:18:08Z",
-  "headline": "Quiet Monday; Magic open road trip Tuesday at surging Charlotte",
-  "summary": "No new injury or roster news overnight after Sunday's 113-92 win over Milwaukee. Orlando (17-14) is sixth in the East and 15-7 since Nov. 10. A three-game road trip starts Tuesday at Charlotte, which has won four straight and beat the Magic on Dec 23. Banchero and Wagner remain out with no return dates, and Richardson is still in the concussion protocol.",
+  "d": "2026-12-29",
+  "createdAt": "2026-12-29T11:13:36Z",
+  "headline": "Game day: Magic at Charlotte tonight as 1.5-point underdogs",
+  "summary": "Orlando (17-14) opens a three-game road trip tonight at Charlotte, which has won four straight and beat the Magic 129-114 in Orlando last week. Jase Richardson was upgraded to questionable after missing three games in the concussion protocol. Banchero, Wagner, Isaac, Penda and Nelson remain out. Charlotte is listed without Coby White.",
   "bullets": [
    {
     "tag": "Next game",
-    "text": "At Charlotte Tuesday, 7:00 PM, TV27. The Hornets (13-18) rallied from 22 down to win 129-123 at Miami on Sunday (Miller 33, Allen 24) and are 8-1 in their last nine. They beat Orlando 129-114 in Orlando on Dec 23."
+    "text": "At Charlotte tonight, 7:00 PM, TV27 and DAZN. The Hornets (13-18, 8-9 at home) are 8-1 in their last nine and came back from 22 down to win 129-123 at Miami on Sunday without White, Reid and Diabate."
    },
    {
     "tag": "Health",
-    "text": "Banchero (29 straight games missed), Wagner (eight straight), Isaac, Penda and Nelson are listed out for Tuesday; Richardson (concussion) is day-to-day (AP). Porter Jr. played through right hip soreness Sunday."
-   },
-   {
-    "tag": "Standings",
-    "text": "Sixth in the East, one game behind Atlanta (18-13) and 1.5 behind Detroit (19-13), 1.5 games ahead of seventh-place New York (16-16). Third in the Southeast."
-   },
-   {
-    "tag": "Game",
-    "text": "Orlando is 15-7 since Nov. 10, the third-best record in the East in that span, and 6-1 when holding opponents under 100 (NBA.com). Porter Jr. has reached double figures in eight of 12 games since signing."
+    "text": "Richardson (concussion) upgraded to questionable (Orlando Sentinel). Banchero, Wagner, Isaac, Penda and Nelson are out; Bitadze is out for the season. Porter Jr. is not on the report after playing through hip soreness Sunday."
    },
    {
     "tag": "Odds",
-    "text": "DraftKings has Orlando +2000 to win the East and +6500 for the title. Tuesday's lines are not posted yet."
+    "text": "BetMGM: CHA -1.5, total 205.5, moneyline ORL -102 / CHA -118. Orlando is 12-5 on the road and 5-9 at home."
+   },
+   {
+    "tag": "Standings",
+    "text": "Sixth in the East, one game behind Atlanta and 1.5 behind Detroit, 1.5 ahead of New York. The Athletic moved Orlando from 17th to 14th in its last power rankings of 2026, citing a top-10 defense."
    }
   ],
   "recap": null,
   "preview": {
    "title": "Tuesday at Hornets, 7:00 PM, TV27",
-   "text": "Charlotte (13-18, 8-9 at home) has won four straight and eight of nine, including a 129-114 win in Orlando on Dec 23 when Brandon Miller scored 35. Coby White (groin), Moussa Diabate (concussion) and Naz Reid (knee) are day-to-day and Kon Knueppel (hamstring) is out (AP). Orlando is 12-5 on the road. First of three straight road games.",
-   "line": "Not posted yet"
+   "text": "Charlotte (13-18, 8-9 at home) has won four straight and eight of nine, including 129-114 in Orlando on Dec 23 (Miller 35) and a 129-123 comeback win at Miami on Sunday (Miller 33). Coby White (groin) and Kon Knueppel (hamstring) are listed out; Naz Reid (knee) and Moussa Diabate (concussion) are day-to-day. First of three road games in four days.",
+   "line": "CHA -1.5, total 205.5 (BetMGM)"
   },
-  "watch": "Tuesday at Charlotte, 7:00 PM, TV27. Then Thursday at Indiana (3:00 PM) and Friday at Detroit (7:30 PM)."
+  "watch": "Tonight at Charlotte, 7:00 PM, TV27. Then Thursday at Indiana (3:00 PM) and Friday at Detroit (7:30 PM)."
  },
  "schedule": {
   "cup": {
@@ -740,12 +736,12 @@
     "d": "2026-12-29",
     "ha": "A",
     "id": "r20261229",
-    "note": "First of three straight road games. Charlotte (13-18) has won four straight, including 129-114 in Orlando Dec 23 (Miller 35) and a 129-123 comeback from 22 down at Miami Dec 27 (Miller 33, Allen 24). Hornets: Knueppel (hamstring) out; White (groin), Diabate (concussion) and Reid (knee) day-to-day (AP). Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season); Richardson (concussion) day-to-day. Lines not posted yet.",
+    "note": "First of three straight road games. Charlotte (13-18, 8-9 at home) has won four straight and eight of nine, including 129-114 in Orlando Dec 23 (Miller 35) and a 129-123 comeback from 22 down at Miami Dec 27 (Miller 33). Hornets: Coby White (groin) and Kon Knueppel (hamstring) listed out; Naz Reid (knee) and Moussa Diabate (concussion) day-to-day. Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season); Richardson (concussion) questionable. BetMGM: CHA -1.5, total 205.5, ML ORL -102 / CHA -118.",
     "opp": "CHA",
     "res": null,
     "t": "7:00 PM",
     "tag": "",
-    "tv": "TV27",
+    "tv": "TV27, DAZN",
     "type": "reg"
    },
    {
@@ -1351,7 +1347,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-28T11:18:08Z"
+  "updatedAt": "2026-12-29T11:13:36Z"
  },
  "standings": {
   "division": {
@@ -1446,23 +1442,23 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "rows": [
     {
      "abbr": "BOS",
-     "w": 23,
+     "w": 24,
      "l": 8,
      "gb": 0.0,
-     "home": "13-2",
+     "home": "14-2",
      "away": "10-6",
      "l10": "10-0",
-     "strk": "W11"
+     "strk": "W12"
     },
     {
      "abbr": "PHI",
      "w": 21,
      "l": 11,
-     "gb": 2.5,
+     "gb": 3.0,
      "home": "11-6",
      "away": "10-5",
      "l10": "4-6",
@@ -1472,7 +1468,7 @@
      "abbr": "MIA",
      "w": 20,
      "l": 12,
-     "gb": 3.5,
+     "gb": 4.0,
      "home": "13-5",
      "away": "7-7",
      "l10": "6-4",
@@ -1482,7 +1478,7 @@
      "abbr": "DET",
      "w": 19,
      "l": 13,
-     "gb": 4.5,
+     "gb": 5.0,
      "home": "8-7",
      "away": "11-6",
      "l10": "5-5",
@@ -1492,7 +1488,7 @@
      "abbr": "ATL",
      "w": 18,
      "l": 13,
-     "gb": 5.0,
+     "gb": 5.5,
      "home": "8-7",
      "away": "10-6",
      "l10": "5-5",
@@ -1502,7 +1498,7 @@
      "abbr": "ORL",
      "w": 17,
      "l": 14,
-     "gb": 6.0,
+     "gb": 6.5,
      "home": "5-9",
      "away": "12-5",
      "l10": "6-4",
@@ -1512,7 +1508,7 @@
      "abbr": "NYK",
      "w": 16,
      "l": 16,
-     "gb": 7.5,
+     "gb": 8.0,
      "home": "8-8",
      "away": "8-8",
      "l10": "4-6",
@@ -1521,18 +1517,18 @@
     {
      "abbr": "CLE",
      "w": 15,
-     "l": 17,
-     "gb": 8.5,
+     "l": 18,
+     "gb": 9.5,
      "home": "10-8",
-     "away": "5-9",
+     "away": "5-10",
      "l10": "5-5",
-     "strk": "W4"
+     "strk": "L1"
     },
     {
      "abbr": "IND",
      "w": 14,
      "l": 18,
-     "gb": 9.5,
+     "gb": 10.0,
      "home": "6-7",
      "away": "8-10",
      "l10": "6-4",
@@ -1542,7 +1538,7 @@
      "abbr": "CHI",
      "w": 13,
      "l": 18,
-     "gb": 10.0,
+     "gb": 10.5,
      "home": "6-10",
      "away": "7-8",
      "l10": "5-5",
@@ -1552,7 +1548,7 @@
      "abbr": "CHA",
      "w": 13,
      "l": 18,
-     "gb": 10.0,
+     "gb": 10.5,
      "home": "8-9",
      "away": "5-9",
      "l10": "8-2",
@@ -1560,19 +1556,19 @@
     },
     {
      "abbr": "TOR",
-     "w": 12,
+     "w": 13,
      "l": 19,
      "gb": 11.0,
-     "home": "7-8",
+     "home": "8-8",
      "away": "5-11",
      "l10": "4-6",
-     "strk": "L3"
+     "strk": "W1"
     },
     {
      "abbr": "BKN",
      "w": 12,
      "l": 20,
-     "gb": 11.5,
+     "gb": 12.0,
      "home": "5-11",
      "away": "7-9",
      "l10": "5-5",
@@ -1582,7 +1578,7 @@
      "abbr": "WAS",
      "w": 12,
      "l": 21,
-     "gb": 12.0,
+     "gb": 12.5,
      "home": "7-9",
      "away": "5-12",
      "l10": "4-6",
@@ -1592,7 +1588,7 @@
      "abbr": "MIL",
      "w": 5,
      "l": 28,
-     "gb": 19.0,
+     "gb": 19.5,
      "home": "4-13",
      "away": "1-15",
      "l10": "0-10",
@@ -1697,7 +1693,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-28T11:18:08Z"
+  "updatedAt": "2026-12-29T11:13:36Z"
  },
  "roster": {
   "players": [
@@ -2084,8 +2080,8 @@
     "note": "Averaged 18.3 points in Summer League. Made his first NBA start Oct 25 at New York in place of Banchero.",
     "num": "11",
     "pos": "G",
-    "status": "Day-to-day",
-    "statusNote": "Missed his third straight game Sunday vs Milwaukee and is still in the concussion protocol. Listed day-to-day for Tuesday at Charlotte (AP); CBS Sports expects him out until at least Dec 29. Entered the protocol Dec 23 after being hit in the head during a workout Dec 22. Must be cleared by a physician and the NBA concussion program to play."
+    "status": "Questionable",
+    "statusNote": "Upgraded to questionable for Tuesday at Charlotte (Orlando Sentinel) after missing three straight games in the concussion protocol. Entered the protocol Dec 23 after being hit in the head during a workout Dec 22. Must be cleared by a physician and the NBA concussion program to play."
    },
    {
     "age": 21,
@@ -2189,7 +2185,7 @@
    }
   ],
   "statsLabel": "2026-27 per game (through Dec 27)",
-  "updatedAt": "2026-12-28T11:18:08Z"
+  "updatedAt": "2026-12-29T11:13:36Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",

@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-29-hornets-1-5-point-favorites-over-magic-t",
+   "d": "2026-12-29",
+   "cat": "Game",
+   "headline": "Hornets 1.5-point favorites over Magic tonight",
+   "summary": "BetMGM lists Charlotte -1.5 with a total of 205.5 and moneylines of ORL -102 / CHA -118 for tonight at Spectrum Center. Orlando is 17-14; Charlotte is 13-18 and has won four straight.",
+   "source": "World Today Journal (BetMGM odds)",
+   "url": "https://world-today-journal.com/orlando-magic-visit-charlotte-hornets-spectrum-center-tuesday-december/",
+   "flag": null,
+   "addedAt": "2026-12-29T11:13:36Z"
+  },
+  {
+   "id": "2026-12-29-hornets-list-coby-white-out-reid-and-dia",
+   "d": "2026-12-29",
+   "cat": "Injury",
+   "headline": "Hornets list Coby White out; Reid and Diabate day-to-day",
+   "summary": "Charlotte lists Coby White (groin) and Kon Knueppel (hamstring) as out for tonight, with Naz Reid (knee) and Moussa Diabate (concussion) day-to-day. White, Reid and Diabate all missed Sunday's win at Miami.",
+   "source": "iHeartSports",
+   "url": "https://www.newsbreak.com/iheartsports-399562707/5096114429831-magic-vs-hornets-injury-report-dec-29",
+   "flag": null,
+   "addedAt": "2026-12-29T11:13:36Z"
+  },
+  {
+   "id": "2026-12-28-richardson-upgraded-to-questionable-for",
+   "d": "2026-12-28",
+   "cat": "Injury",
+   "headline": "Richardson upgraded to questionable for Charlotte",
+   "summary": "Jase Richardson, who missed the last three games in the concussion protocol, was upgraded to questionable for Tuesday. Banchero, Wagner, Penda and Isaac are expected to miss the game. Vucevic said the defense has been \"pretty good\" outside of the Dec 23 loss to Charlotte.",
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/magic-recapture-defensive-identity-back-194300791.html",
+   "flag": null,
+   "addedAt": "2026-12-29T11:13:36Z"
+  },
+  {
+   "id": "2026-12-28-the-athletic-moves-magic-up-to-14th-in-p",
+   "d": "2026-12-28",
+   "cat": "Team/Business",
+   "headline": "The Athletic moves Magic up to 14th in power rankings",
+   "summary": "Law Murray's final power rankings of 2026 moved Orlando from 17th to 14th after three wins in four home games, noting a top-10 defensive rating (111.4) and a 19th-ranked offense (113.3).",
+   "source": "Roundtable Sports (via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/nba/articles/orlando-magic-move-end-power-202324830.html",
+   "flag": null,
+   "addedAt": "2026-12-29T11:13:36Z"
+  },
+  {
    "id": "2026-12-28-magic-open-three-game-trip-at-red-hot-ho",
    "d": "2026-12-28",
    "cat": "Game",
@@ -3211,17 +3255,6 @@
    "url": "https://clutchpoints.com/nba/orlando-magic/magic-news-orlando-hit-with-anthony-black-injury-setback-at-training-camp",
    "flag": null,
    "addedAt": "2026-09-30T21:27:27Z"
-  },
-  {
-   "id": "2026-09-29-magic-open-camp-with-intense-first-practice",
-   "d": "2026-09-29",
-   "cat": "Coaching",
-   "headline": "Magic open camp with intense first practice under Sweeney",
-   "summary": "The Magic ran a defense-focused morning session and a non-contact offensive evening session. Wagner called it very organized and very intense; Banchero said the new terminology is an adjustment.",
-   "source": "Orlando Magic Daily",
-   "url": "https://orlandomagicdaily.com/orlando-magic-hit-ground-running-open-training-camp",
-   "flag": null,
-   "addedAt": "2026-09-29T21:26:59Z"
   }
  ]
 }

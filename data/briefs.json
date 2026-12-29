@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "d": "2026-12-28",
+   "createdAt": "2026-12-28T11:18:08Z",
+   "headline": "Quiet Monday; Magic open road trip Tuesday at surging Charlotte",
+   "summary": "No new injury or roster news overnight after Sunday's 113-92 win over Milwaukee. Orlando (17-14) is sixth in the East and 15-7 since Nov. 10. A three-game road trip starts Tuesday at Charlotte, which has won four straight and beat the Magic on Dec 23. Banchero and Wagner remain out with no return dates, and Richardson is still in the concussion protocol.",
+   "bullets": [
+    {
+     "tag": "Next game",
+     "text": "At Charlotte Tuesday, 7:00 PM, TV27. The Hornets (13-18) rallied from 22 down to win 129-123 at Miami on Sunday (Miller 33, Allen 24) and are 8-1 in their last nine. They beat Orlando 129-114 in Orlando on Dec 23."
+    },
+    {
+     "tag": "Health",
+     "text": "Banchero (29 straight games missed), Wagner (eight straight), Isaac, Penda and Nelson are listed out for Tuesday; Richardson (concussion) is day-to-day (AP). Porter Jr. played through right hip soreness Sunday."
+    },
+    {
+     "tag": "Standings",
+     "text": "Sixth in the East, one game behind Atlanta (18-13) and 1.5 behind Detroit (19-13), 1.5 games ahead of seventh-place New York (16-16). Third in the Southeast."
+    },
+    {
+     "tag": "Game",
+     "text": "Orlando is 15-7 since Nov. 10, the third-best record in the East in that span, and 6-1 when holding opponents under 100 (NBA.com). Porter Jr. has reached double figures in eight of 12 games since signing."
+    },
+    {
+     "tag": "Odds",
+     "text": "DraftKings has Orlando +2000 to win the East and +6500 for the title. Tuesday's lines are not posted yet."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Tuesday at Hornets, 7:00 PM, TV27",
+    "text": "Charlotte (13-18, 8-9 at home) has won four straight and eight of nine, including a 129-114 win in Orlando on Dec 23 when Brandon Miller scored 35. Coby White (groin), Moussa Diabate (concussion) and Naz Reid (knee) are day-to-day and Kon Knueppel (hamstring) is out (AP). Orlando is 12-5 on the road. First of three straight road games.",
+    "line": "Not posted yet"
+   },
+   "watch": "Tuesday at Charlotte, 7:00 PM, TV27. Then Thursday at Indiana (3:00 PM) and Friday at Detroit (7:30 PM)."
+  },
+  {
    "d": "2026-12-27",
    "createdAt": "2026-12-28T02:13:16Z",
    "headline": "Magic beat Bucks 113-92; Porter Jr. scores 27",
@@ -2252,45 +2287,6 @@
     "line": "TOR -4.5, total 222.5; moneyline TOR -175, ORL +145 (DraftKings)"
    },
    "watch": "Tonight at Toronto, 7:30 PM, TV27 (NBA Cup). Then home against Boston Sunday at 3:30 PM and Washington Monday at 7:30 PM."
-  },
-  {
-   "d": "2026-10-29",
-   "createdAt": "2026-10-30T10:29:38Z",
-   "headline": "Magic fall 129-99 at Toronto; rematch Friday",
-   "summary": "Orlando (1-3, 11th in the East) lost 129-99 at Toronto on Wednesday without Paolo Banchero and Jalen Suggs, committing 20 turnovers. The Magic stay in Toronto for an NBA Cup group game Friday night. CBS Sports now lists Jonathan Isaac (knee) out until at least Nov. 10.",
-   "bullets": [
-    {
-     "tag": "Game",
-     "text": "Toronto led 32-25 after one quarter and outscored Orlando 97-74 the rest of the way. Orlando had 20 turnovers and made 10 of 35 threes; Toronto made 15 of 35."
-    },
-    {
-     "tag": "Lineup",
-     "text": "Jase Richardson made his second career start next to Bane, Black, Wagner and Carter. Tristan da Silva led the team with 20 points off the bench."
-    },
-    {
-     "tag": "Health",
-     "text": "Banchero (low-grade high ankle sprain) is out until at least Nov. 22, and Suggs (knee bone bruise) and Isaac (knee) until at least Nov. 10, per CBS Sports."
-    },
-    {
-     "tag": "Standings",
-     "text": "Orlando drops to 11th in the East at 1-3, 2.5 games behind Detroit and Philadelphia (both 4-1)."
-    },
-    {
-     "tag": "Next game",
-     "text": "Friday at Toronto, 7:30 PM, TV27, Orlando's NBA Cup group opener. Early line: Raptors -3.5, total 226.5 (AP preview via Fox Sports; major books had not posted yet). Kawhi Leonard (knee) is out for Toronto again."
-    }
-   ],
-   "recap": {
-    "title": "Raptors 129, Magic 99",
-    "text": "Toronto pulled away after the first quarter. Orlando shot 29 percent from three and turned the ball over 20 times.",
-    "leaders": "da Silva 20 pts; Wagner 15 pts, 5 ast, 4 reb; Bane 13 pts; Richardson 10 pts; Carter 10 reb"
-   },
-   "preview": {
-    "title": "Friday at Raptors, 7:30 PM, TV27",
-    "text": "Second straight game in Toronto and the first NBA Cup group game (East Group A). Banchero, Suggs, Penda and Nelson are out and Isaac is out. Toronto (3-1) is without Kawhi Leonard (knee); Nate Bittle (foot) is day-to-day.",
-    "line": "TOR -3.5, total 226.5 (early AP line via Fox Sports; book not named)"
-   },
-   "watch": "Friday at Toronto, 7:30 PM, TV27 (NBA Cup). Watch for a posted line from the major books. Then home against Boston Sunday at 3:30 PM."
   }
  ]
 }
