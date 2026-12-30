@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "d": "2026-12-29",
+   "createdAt": "2026-12-29T11:13:36Z",
+   "headline": "Game day: Magic at Charlotte tonight as 1.5-point underdogs",
+   "summary": "Orlando (17-14) opens a three-game road trip tonight at Charlotte, which has won four straight and beat the Magic 129-114 in Orlando last week. Jase Richardson was upgraded to questionable after missing three games in the concussion protocol. Banchero, Wagner, Isaac, Penda and Nelson remain out. Charlotte is listed without Coby White.",
+   "bullets": [
+    {
+     "tag": "Next game",
+     "text": "At Charlotte tonight, 7:00 PM, TV27 and DAZN. The Hornets (13-18, 8-9 at home) are 8-1 in their last nine and came back from 22 down to win 129-123 at Miami on Sunday without White, Reid and Diabate."
+    },
+    {
+     "tag": "Health",
+     "text": "Richardson (concussion) upgraded to questionable (Orlando Sentinel). Banchero, Wagner, Isaac, Penda and Nelson are out; Bitadze is out for the season. Porter Jr. is not on the report after playing through hip soreness Sunday."
+    },
+    {
+     "tag": "Odds",
+     "text": "BetMGM: CHA -1.5, total 205.5, moneyline ORL -102 / CHA -118. Orlando is 12-5 on the road and 5-9 at home."
+    },
+    {
+     "tag": "Standings",
+     "text": "Sixth in the East, one game behind Atlanta and 1.5 behind Detroit, 1.5 ahead of New York. The Athletic moved Orlando from 17th to 14th in its last power rankings of 2026, citing a top-10 defense."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Tuesday at Hornets, 7:00 PM, TV27",
+    "text": "Charlotte (13-18, 8-9 at home) has won four straight and eight of nine, including 129-114 in Orlando on Dec 23 (Miller 35) and a 129-123 comeback win at Miami on Sunday (Miller 33). Coby White (groin) and Kon Knueppel (hamstring) are listed out; Naz Reid (knee) and Moussa Diabate (concussion) are day-to-day. First of three road games in four days.",
+    "line": "CHA -1.5, total 205.5 (BetMGM)"
+   },
+   "watch": "Tonight at Charlotte, 7:00 PM, TV27. Then Thursday at Indiana (3:00 PM) and Friday at Detroit (7:30 PM)."
+  },
+  {
    "d": "2026-12-28",
    "createdAt": "2026-12-28T11:18:08Z",
    "headline": "Quiet Monday; Magic open road trip Tuesday at surging Charlotte",
@@ -2248,45 +2279,6 @@
     "line": "Not posted yet (Covers odds board, Saturday morning)"
    },
    "watch": "Sunday vs Boston, 3:30 PM (TV27); Monday vs Washington, 7:30 PM. Official injury report for Sunday due Saturday evening."
-  },
-  {
-   "d": "2026-10-30",
-   "createdAt": "2026-10-30T11:23:22Z",
-   "headline": "Short-handed Magic visit Raptors in NBA Cup opener tonight, 7:30 PM",
-   "summary": "Orlando (1-3, 11th in the East) plays at Toronto again tonight at 7:30 PM on TV27, two nights after a 129-99 loss there, in its first NBA Cup group game. Banchero, Suggs, Isaac, Penda and Nelson are all out. DraftKings has Toronto -4.5, up from -3.5 at the open, and Kawhi Leonard (knee) is out again for the Raptors.",
-   "bullets": [
-    {
-     "tag": "Next game",
-     "text": "Tonight at Toronto, 7:30 PM, TV27 and DAZN. It is Orlando's first East Group A game; Detroit plays at Brooklyn in the group's other game tonight. The Magic are 10-2 all-time in Cup group play."
-    },
-    {
-     "tag": "Odds",
-     "text": "DraftKings: Raptors -4.5 (-115), Magic +4.5 (-105); total 222.5; moneyline TOR -175, ORL +145. The line opened at Raptors -3.5 with a 226.5 total."
-    },
-    {
-     "tag": "Health",
-     "text": "Banchero (ankle), Suggs (knee), Isaac (knee), Penda (hamstring) and Nelson (ankle) are out tonight, per the Orlando Sentinel. CBS Sports lists Banchero out until at least Nov. 22 and Suggs until at least Nov. 10."
-    },
-    {
-     "tag": "Health",
-     "text": "Isaac told the Sentinel his knee recovery has been a slow process: he is up to 3-on-3, with 4-on-4 and 5-on-5 next. \"I know I'll play this season,\" he said. No return date."
-    },
-    {
-     "tag": "Game",
-     "text": "Ball security is the focus. Orlando has committed 16 or more turnovers in all four games, and Toronto has forced 20-plus in four straight. Bane: \"We'll be better on Friday.\""
-    },
-    {
-     "tag": "Standings",
-     "text": "Orlando is 11th in the East at 1-3, 2.5 games behind Detroit and Philadelphia (both 4-1). Atlanta beat Cleveland 114-111 on Thursday."
-    }
-   ],
-   "recap": null,
-   "preview": {
-    "title": "Friday at Raptors, 7:30 PM, TV27",
-    "text": "Rematch of Wednesday's 129-99 loss and Orlando's NBA Cup group opener (East Group A). Out for Orlando: Banchero, Suggs, Isaac, Penda and Nelson. Toronto (3-1) is without Kawhi Leonard (left knee swelling), and Nate Bittle (foot) missed Wednesday's game. Toronto turned 20 Orlando turnovers into 20 points Wednesday.",
-    "line": "TOR -4.5, total 222.5; moneyline TOR -175, ORL +145 (DraftKings)"
-   },
-   "watch": "Tonight at Toronto, 7:30 PM, TV27 (NBA Cup). Then home against Boston Sunday at 3:30 PM and Washington Monday at 7:30 PM."
   }
  ]
 }

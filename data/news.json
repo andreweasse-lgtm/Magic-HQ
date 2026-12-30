@@ -1,6 +1,83 @@
 {
  "items": [
   {
+   "id": "2026-12-29-hornets-rout-magic-102-79-as-orlando-goe",
+   "d": "2026-12-29",
+   "cat": "Game",
+   "headline": "Hornets rout Magic 102-79 as Orlando goes 4-of-32 from three",
+   "summary": "Orlando made 4 of 32 threes and was outscored by 19 in the second half at Charlotte. Kevin Porter Jr. led the Magic with 19 off the bench (\"Everything is slowing down for me\"); Naz Reid had 20 points, 10 rebounds and 5 assists for the Hornets.",
+   "source": "NBA.com (John Denton)",
+   "url": "https://www.nba.com/magic/news/orlando-magic-go-cold-from-3-in-loss-to-charlotte-hornets-20261229",
+   "flag": null,
+   "addedAt": "2026-12-30T11:16:05Z"
+  },
+  {
+   "id": "2026-12-29-magic-score-season-low-79-lose-fifth-str",
+   "d": "2026-12-29",
+   "cat": "Game",
+   "headline": "Magic score season-low 79, lose fifth straight to Charlotte",
+   "summary": "Orlando went 5-for-22 in the third quarter, missed its first 10 threes and shot 15-for-25 at the line. The Magic trailed by as many as 24 and have now lost five straight to the Hornets dating to last season.",
+   "source": "Orlando Sentinel (Jason Beede)",
+   "url": "https://sports.yahoo.com/nba/articles/beede-breakdown-magic-score-season-024600514.html",
+   "flag": null,
+   "addedAt": "2026-12-30T11:16:05Z"
+  },
+  {
+   "id": "2026-12-29-richardson-clears-concussion-protocol",
+   "d": "2026-12-29",
+   "cat": "Injury",
+   "headline": "Richardson clears concussion protocol",
+   "summary": "Jase Richardson cleared the concussion protocol and was available Tuesday at Charlotte after missing three games, per Jason Beede of the Orlando Sentinel.",
+   "source": "HoopsHype",
+   "url": "https://sports.yahoo.com/nba/articles/jase-richardson-cleared-concussion-protocol-192628428.html",
+   "flag": null,
+   "addedAt": "2026-12-30T11:16:05Z"
+  },
+  {
+   "id": "2026-12-29-nba-grants-magic-3-8m-disabled-player-ex",
+   "d": "2026-12-29",
+   "cat": "Front Office",
+   "headline": "NBA grants Magic $3.8M disabled player exception",
+   "summary": "The league granted Orlando a $3,804,348 disabled player exception for Goga Bitadze's season-ending pectoral injury. It can be used by March 10, but the Magic would first need to open a spot on their full 15-man roster.",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/magic-apply-for-disabled-player-exception-after-bitadzes-injury.html",
+   "flag": null,
+   "addedAt": "2026-12-30T11:16:05Z"
+  },
+  {
+   "id": "2026-12-29-amick-black-of-great-interest-to-rival-t",
+   "d": "2026-12-29",
+   "cat": "Trade/Rumor",
+   "headline": "Amick: Black of \"great interest\" to rival teams",
+   "summary": "The Athletic's Sam Amick reports Anthony Black remains of great interest around the league amid a sense that something has to give with Orlando's payroll, with the projected starting five set to earn $180M+ next season. League sources say Jalen Suggs has drawn some interest, though his contract and shooting may limit his value.",
+   "source": "Hoops Rumors (The Athletic)",
+   "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+   "flag": "rumor",
+   "addedAt": "2026-12-30T11:16:05Z"
+  },
+  {
+   "id": "2026-12-29-anthony-davis-headed-to-golden-state",
+   "d": "2026-12-29",
+   "cat": "Trade/Rumor",
+   "headline": "Anthony Davis headed to Golden State",
+   "summary": "Washington agreed to trade Anthony Davis to the Warriors in a package that includes Draymond Green and Moses Moody, per multiple reports; the deal is not yet official. Orlando had checked on Davis before the season (HoopsHype). As an apron team, the Magic could not sign Green if he were bought out.",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/more-on-ad-blockbuster-green-reactions-grades.html",
+   "flag": null,
+   "addedAt": "2026-12-30T11:16:05Z"
+  },
+  {
+   "id": "2026-12-29-next-opponent-indiana-rallies-from-23-do",
+   "d": "2026-12-29",
+   "cat": "Game",
+   "headline": "Next opponent Indiana rallies from 23 down to beat Clippers",
+   "summary": "Indiana closed on a 26-8 run and Kelly Oubre Jr. hit the go-ahead three in a 120-118 win over the Clippers; Pascal Siakam scored 26. The Pacers (15-18) host Orlando Thursday at 3 p.m.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/kelly-oubres-three-gives-pacers-031046190.html",
+   "flag": null,
+   "addedAt": "2026-12-30T11:16:05Z"
+  },
+  {
    "id": "2026-12-29-hornets-1-5-point-favorites-over-magic-t",
    "d": "2026-12-29",
    "cat": "Game",
@@ -21,6 +98,17 @@
    "url": "https://www.newsbreak.com/iheartsports-399562707/5096114429831-magic-vs-hornets-injury-report-dec-29",
    "flag": null,
    "addedAt": "2026-12-29T11:13:36Z"
+  },
+  {
+   "id": "2026-12-28-bane-among-east-player-of-the-week-nomin",
+   "d": "2026-12-28",
+   "cat": "Player",
+   "headline": "Bane among East Player of the Week nominees",
+   "summary": "Desmond Bane was one of six Eastern Conference nominees for Dec 21-27. Charlotte's Brandon Miller won the award.",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/cooper-flagg-brandon-miller-named-players-of-the-week.html",
+   "flag": null,
+   "addedAt": "2026-12-30T11:16:05Z"
   },
   {
    "id": "2026-12-28-richardson-upgraded-to-questionable-for",
@@ -3244,17 +3332,6 @@
    "url": "https://orlandomagicdaily.com/orlando-magic-readying-fight-after-first-week-training-camp",
    "flag": null,
    "addedAt": "2026-10-02T21:25:00Z"
-  },
-  {
-   "id": "2026-09-30-black-penda-day-to-day-at-camp",
-   "d": "2026-09-30",
-   "cat": "Injury",
-   "headline": "Black (ankle) and Penda (hamstring) day-to-day at camp",
-   "summary": "Anthony Black has a minor ankle sprain from voluntary workouts and Noah Penda tweaked a hamstring early in camp. The Magic are being cautious with two practices per day.",
-   "source": "ClutchPoints",
-   "url": "https://clutchpoints.com/nba/orlando-magic/magic-news-orlando-hit-with-anthony-black-injury-setback-at-training-camp",
-   "flag": null,
-   "addedAt": "2026-09-30T21:27:27Z"
   }
  ]
 }
