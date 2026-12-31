@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-30-banchero-wagner-among-six-magic-out-at-i",
+   "d": "2026-12-30",
+   "cat": "Injury",
+   "headline": "Banchero, Wagner among six Magic out at Indiana",
+   "summary": "The NBA injury report lists Paolo Banchero (right high ankle sprain), Franz Wagner (left ankle sprain), Jonathan Isaac (left knee), Noah Penda (right hamstring), Izaiyah Nelson (left ankle) and Goga Bitadze (season, left pectoral) out for Thursday. Indiana lists Tyrese Haliburton, Quenton Jackson and Ben Sheppard out and T.J. McConnell questionable.",
+   "source": "Dallas Sports Journal",
+   "url": "https://dallassportsjournal.com/orlando-magic-indiana-pacers-injury-report-new-years-eve/",
+   "flag": null,
+   "addedAt": "2026-12-31T11:14:01Z"
+  },
+  {
+   "id": "2026-12-30-magic-search-for-offense-heading-into-ba",
+   "d": "2026-12-30",
+   "cat": "Game",
+   "headline": "Magic search for offense heading into back-to-back",
+   "summary": "Kevin Porter Jr. said \"We scored 79 points so (we're) not going to win scoring 79 points\" and expects the Magic to be better once Wagner and Banchero return; he has played four games with Wagner and none with Banchero. Sean Sweeney: \"I think you've got to learn from every game.\"",
+   "source": "Orlando Sentinel (Jason Beede)",
+   "url": "https://sports.yahoo.com/nba/articles/back-back-games-next-magic-205900171.html",
+   "flag": null,
+   "addedAt": "2026-12-31T11:14:01Z"
+  },
+  {
+   "id": "2026-12-30-pacers-2-5-point-favorites-over-magic",
+   "d": "2026-12-30",
+   "cat": "Game",
+   "headline": "Pacers 2.5-point favorites over Magic",
+   "summary": "FanDuel lists Indiana -2.5 with a total of 217.5 and moneylines of Pacers -144, Magic +122 for Thursday's 3:00 PM tip in Indianapolis.",
+   "source": "FanDuel Research",
+   "url": "https://www.fanduel.com/research/nba-predictions-odds-12-31-2026",
+   "flag": null,
+   "addedAt": "2026-12-31T11:14:01Z"
+  },
+  {
+   "id": "2026-12-30-knicks-win-at-utah-move-within-a-half-ga",
+   "d": "2026-12-30",
+   "cat": "Game",
+   "headline": "Knicks win at Utah, move within a half game of Orlando",
+   "summary": "New York beat the Jazz 115-111 to improve to 17-16, a half game behind the Magic for sixth in the East. Detroit, Orlando's opponent Friday, beat New Orleans 115-97 for its third straight win, and Boston won its 13th straight, 115-100 at Chicago.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/knicks-survive-wild-night-ugly-052155170.html",
+   "flag": null,
+   "addedAt": "2026-12-31T11:14:01Z"
+  },
+  {
    "id": "2026-12-29-hornets-rout-magic-102-79-as-orlando-goe",
    "d": "2026-12-29",
    "cat": "Game",

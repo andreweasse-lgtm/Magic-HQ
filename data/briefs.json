@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "d": "2026-12-30",
+   "createdAt": "2026-12-30T11:16:05Z",
+   "headline": "Magic score season-low 79 in 102-79 loss at Charlotte",
+   "summary": "Orlando (17-15) shot 4-of-32 from three and scored a season-low 79 points in a 102-79 loss at Charlotte Tuesday, its fifth straight loss to the Hornets. Jase Richardson cleared the concussion protocol before the game. The NBA granted the Magic a $3.8 million disabled player exception for Goga Bitadze. Next: Thursday at Indiana, 3:00 PM.",
+   "bullets": [
+    {
+     "tag": "Game",
+     "text": "Charlotte led 50-46 at halftime, opened the third on a 16-1 run and won the quarter 29-16. Orlando shot 36.6%, missed its first 10 threes on the way to 4-of-32, and went 15-of-25 at the line. Bane scored 3 on 1-of-10 shooting (Orlando Sentinel, AP)."
+    },
+    {
+     "tag": "Health",
+     "text": "Richardson cleared the concussion protocol and was available Tuesday (Orlando Sentinel via HoopsHype). Banchero (30 straight games missed), Wagner (nine straight), Isaac, Penda and Nelson remain out; Bitadze is out for the season."
+    },
+    {
+     "tag": "Front office",
+     "text": "The NBA granted Orlando a $3,804,348 disabled player exception for Bitadze. It must be used by March 10, and the 15-man roster is full, so a spot would have to open first (Hoops Rumors)."
+    },
+    {
+     "tag": "Rumor",
+     "text": "The Athletic's Sam Amick reports Anthony Black remains of \"great interest\" to rival teams amid a league-wide sense that something has to give with Orlando's payroll. Jalen Suggs has drawn some interest too (via Hoops Rumors)."
+    },
+    {
+     "tag": "Standings",
+     "text": "Still sixth in the East, two games behind Atlanta and Detroit (both 19-13) and one ahead of New York (16-16). Orlando is 12-6 on the road and 5-9 at home."
+    }
+   ],
+   "recap": {
+    "title": "Hornets 102, Magic 79",
+    "text": "Charlotte led 50-46 at the half, then opened the third quarter on a 16-1 run, outscored Orlando 29-16 in the period and led by as many as 24. The Magic shot 36.6%, made 4 of 32 threes and 15 of 25 free throws. Bane went 1-of-10 (0-of-6 from three) and Black 1-of-7. Naz Reid had 20 points, 10 rebounds, 5 assists and 3 blocks; Brandon Miller and Christian Anderson added 18 each. Charlotte has won five straight overall and five straight against Orlando.",
+    "leaders": "Porter Jr. 19 pts off the bench; Vucevic 11 pts, 7 reb; Suggs 10; da Silva 10"
+   },
+   "preview": {
+    "title": "Thursday at Pacers, 3:00 PM, TV27",
+    "text": "Indiana (15-18, 7-7 at home) erased a 23-point deficit and closed on a 26-8 run to beat the Clippers 120-118 Tuesday; Pascal Siakam scored 26 and Kelly Oubre Jr. hit the go-ahead three. Tyrese Haliburton (left hamstring, to be evaluated the second week of January), Quenton Jackson (foot) and Ben Sheppard (knee) were out for that game. First meeting of the season, and the first half of a back-to-back: Friday at Detroit, 7:30 PM.",
+    "line": "Not posted yet as of Wednesday morning"
+   },
+   "watch": "Thursday at Indiana, 3:00 PM, TV27, then Friday at Detroit, 7:30 PM. The injury report for Indiana comes out Wednesday afternoon."
+  },
+  {
    "d": "2026-12-29",
    "createdAt": "2026-12-29T11:13:36Z",
    "headline": "Game day: Magic at Charlotte tonight as 1.5-point underdogs",
@@ -2240,45 +2279,6 @@
    },
    "preview": null,
    "watch": "Monday vs Washington, 7:30 PM."
-  },
-  {
-   "d": "2026-10-31",
-   "createdAt": "2026-10-31T11:20:55Z",
-   "headline": "Bane scores 28 as Magic top Raptors; Celtics visit Sunday",
-   "summary": "Orlando beat Toronto 121-114 on Friday in its NBA Cup group opener to improve to 2-3, ninth in the East. Desmond Bane scored a season-high 28, Franz Wagner had 26 points and 11 assists, and the Magic made 18 of 34 threes. Boston (4-1, winners of four straight) visits Sunday at 3:30 PM, and Orlando is still missing five players.",
-   "bullets": [
-    {
-     "tag": "Game",
-     "text": "Magic 121, Raptors 114. Bane 28 pts (season high); Wagner 26 pts, 11 ast (both season highs); Carter Jr. 20 pts, 7 reb; Black 17 pts, 10 ast, 6 reb; Cain 13 pts on 5-of-5 off the bench. Scottie Barnes scored a career-high 41 for Toronto and fouled out."
-    },
-    {
-     "tag": "Game",
-     "text": "Toronto went ahead 102-100 with 8:38 left. Black's three at 6:56 put Orlando back in front and started a 13-4 run. The Magic went 25 of 29 at the line to Toronto's 11 of 15."
-    },
-    {
-     "tag": "Standings",
-     "text": "Orlando is 2-3 (0-2 home, 2-1 away), ninth in the East, 2.5 games behind Detroit and Philadelphia. 1-0 in NBA Cup East Group A."
-    },
-    {
-     "tag": "Health",
-     "text": "The AP preview lists Banchero (ankle), Suggs (knee), Isaac (knee), Penda (hamstring) and Nelson (ankle) out for Sunday. CBS Sports projects Suggs and Isaac out until at least Nov. 10 and Banchero until at least Nov. 22. Official injury report not yet released."
-    },
-    {
-     "tag": "Next game",
-     "text": "Sunday vs Boston, 3:30 PM, TV27. The Celtics are 4-1 (4-0 home, 0-1 road) and list Devin Carter out with an illness. No line posted yet at major books."
-    }
-   ],
-   "recap": {
-    "title": "Magic 121, Raptors 114",
-    "text": "Orlando won its NBA Cup group opener in Toronto two nights after a 129-99 loss in the same building. The Magic made 18 of 34 threes after going 10 of 35 on Wednesday, and Black's three with 6:56 left started the 13-4 run that decided it.",
-    "leaders": "Bane 28 pts, 6 ast; Wagner 26 pts, 11 ast; Carter Jr. 20 pts, 7 reb; Black 17 pts, 10 ast"
-   },
-   "preview": {
-    "title": "Sunday vs Celtics, 3:30 PM, TV27",
-    "text": "Boston has won four straight but is 0-1 on the road. Orlando is 0-2 at home and expects to be without Banchero, Suggs, Isaac, Penda and Nelson.",
-    "line": "Not posted yet (Covers odds board, Saturday morning)"
-   },
-   "watch": "Sunday vs Boston, 3:30 PM (TV27); Monday vs Washington, 7:30 PM. Official injury report for Sunday due Saturday evening."
   }
  ]
 }
