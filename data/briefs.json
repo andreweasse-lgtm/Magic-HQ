@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "d": "2026-12-31",
+   "createdAt": "2027-01-01T02:50:26Z",
+   "headline": "Magic rout Pacers 135-110 without Banchero and Wagner",
+   "summary": "Orlando (18-15) bounced back from the 79-point night at Charlotte with a 135-110 win at Indiana. Seven players scored in double figures, led by Desmond Bane with 22, and Jalen Suggs had a career-high 13 assists. The Magic play the second night of the back-to-back Friday at Detroit at 7:30 PM.",
+   "bullets": [
+    {
+     "tag": "Game",
+     "text": "Magic 135, Pacers 110. Bane 22, Black 17, Carter Jr. 16, Cain 16, Porter Jr. 15, Vucevic 13, da Silva 11. Orlando hit 20 of 42 threes with nine different players making one (Orlando Sentinel)."
+    },
+    {
+     "tag": "Lineup",
+     "text": "Suggs had 8 points and a career-high 13 assists. Black had 15 first-half points, helped by steals that led to dunks."
+    },
+    {
+     "tag": "Roster",
+     "text": "Bane made three threes to reach 57 in December, a Magic single-month record."
+    },
+    {
+     "tag": "Health",
+     "text": "Banchero (right high ankle sprain), Wagner (left ankle sprain), Penda (right partially torn hamstring) and Isaac (left knee management) were out. Indiana was without Tyrese Haliburton (left hamstring), his eighth straight missed game."
+    },
+    {
+     "tag": "Next game",
+     "text": "Friday at Detroit, 7:30 PM, TV27 and DAZN. Detroit is 20-13. I could not confirm a posted line."
+    }
+   ],
+   "recap": {
+    "title": "Magic 135, Pacers 110",
+    "text": "Orlando scored 97 through three quarters on ball movement and shooting. Indiana started 1-of-12 from three and finished 7-of-25. The Magic bench outscored Indiana's 65-53. Porter Jr. scored nine points in the first four minutes of the fourth quarter. Sweeney: \"The way the ball moved really helped us.\"",
+    "leaders": "Bane 22 pts; Black 17 pts; Carter Jr. 16 pts; Suggs 13 ast"
+   },
+   "preview": null,
+   "watch": "Friday at Detroit, 7:30 PM on TV27, on the second night of the back-to-back."
+  },
+  {
    "d": "2026-12-30",
    "createdAt": "2026-12-30T11:16:05Z",
    "headline": "Magic score season-low 79 in 102-79 loss at Charlotte",
@@ -2248,37 +2283,6 @@
     "line": "ORL -1.5, total 224.5, ORL -132 / WAS +112 (FanDuel)"
    },
    "watch": "Tonight vs Washington, 7:30 PM, TV27. Then a four-game West trip starts Thursday at Phoenix."
-  },
-  {
-   "d": "2026-11-01",
-   "createdAt": "2026-11-02T01:40:00Z",
-   "headline": "Magic fall to Celtics 108-97, drop to 0-3 at home",
-   "summary": "Orlando (2-4) lost 108-97 to Boston on Sunday and is still without a home win. Banchero missed a fourth straight game with a high-ankle sprain. The Magic play Washington Monday night.",
-   "bullets": [
-    {
-     "tag": "Game",
-     "text": "Celtics 108, Magic 97. Tatum scored 32 and Paul George 17 for Boston (5-1)."
-    },
-    {
-     "tag": "Lineup",
-     "text": "Anthony Black and Tristan da Silva each scored 23. Wagner had 14 points and a career-high 12 assists."
-    },
-    {
-     "tag": "Health",
-     "text": "Banchero (high-ankle sprain) missed his fourth straight game. No other status updates confirmed."
-    },
-    {
-     "tag": "Next game",
-     "text": "Monday vs Washington, 7:30 PM, on the second night of a back-to-back."
-    }
-   ],
-   "recap": {
-    "title": "Celtics 108, Magic 97",
-    "text": "Boston keyed on Wagner and pulled away late behind Tatum and George. Orlando is 0-3 at home.",
-    "leaders": "Black 23 pts; da Silva 23 pts; Wagner 14 pts, 12 ast"
-   },
-   "preview": null,
-   "watch": "Monday vs Washington, 7:30 PM."
   }
  ]
 }

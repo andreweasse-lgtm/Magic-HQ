@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "id": "2027-01-01-banchero-wagner-among-six-magic-out-at-d",
+   "d": "2027-01-01",
+   "cat": "Injury",
+   "headline": "Banchero, Wagner among six Magic out at Detroit; Cunningham out for Pistons",
+   "summary": "The injury report for Friday lists Banchero (ankle), Franz Wagner (ankle), Isaac (knee), Penda (hamstring), Nelson (ankle) and Bitadze (season) out for Orlando. Detroit lists Cade Cunningham (knee), John Collins (ankle) and Taurean Prince (knee) out.",
+   "source": "96.9 The Game (iHeart)",
+   "url": "https://969thegame.iheart.com/content/2027-01-01-magic-vs-pistons-injury-report-jan-1/",
+   "flag": null,
+   "addedAt": "2027-01-01T11:16:31Z"
+  },
+  {
+   "id": "2026-12-31-siegel-banchero-could-be-discussed-at-de",
+   "d": "2026-12-31",
+   "cat": "Trade/Rumor",
+   "headline": "Siegel: Banchero could be discussed at deadline; Wagner, Bane safe",
+   "summary": "ClutchPoints insider Brett Siegel said there is \"a conversation to be had for Paolo Banchero, depending on what the Magic could get at the trade deadline,\" and that he does not believe Orlando will trade Franz Wagner or Desmond Bane. The Feb. 11 deadline is six weeks away.",
+   "source": "Heavy (citing ClutchPoints)",
+   "url": "https://heavy.com/sports/nba/orlando-magic/players-safe-from-trades-but-none-is-paolo-banchero/",
+   "flag": "rumor",
+   "addedAt": "2027-01-01T11:16:31Z"
+  },
+  {
+   "id": "2026-12-31-bane-s-57-december-threes-set-magic-mont",
+   "d": "2026-12-31",
+   "cat": "Player",
+   "headline": "Bane's 57 December threes set Magic monthly record",
+   "summary": "Desmond Bane made 57 threes in December, the most in the NBA that month and a Magic record for a single month. Orlando had a season-high 40 assists in the 135-110 win at Indiana, and the Magic are 13-6 on the road, the only East team with more than 11 road wins.",
+   "source": "NBA.com (John Denton)",
+   "url": "https://www.nba.com/magic/news/orlando-magic-check-just-about-every-box-in-rout-of-indiana-pacers-to-close-out-2026-20261231",
+   "flag": null,
+   "addedAt": "2027-01-01T11:16:31Z"
+  },
+  {
    "id": "2026-12-31-magic-rout-pacers-135-110",
    "d": "2026-12-31",
    "cat": "Game",
@@ -3376,17 +3409,6 @@
    "url": "https://sports.yahoo.com/articles/black-penda-return-practice-magic-190000806.html",
    "flag": null,
    "addedAt": "2026-10-05T01:10:00Z"
-  },
-  {
-   "id": "2026-10-02-penda-close-to-return-camp-week-one",
-   "d": "2026-10-02",
-   "cat": "Injury",
-   "headline": "Sweeney: Penda pretty close to return; Black also improving",
-   "summary": "Penda and Black are doing non-contact drills and feeling better. The Magic finished a first camp week centered on new systems and a visit from boxer Chris Algieri.",
-   "source": "Orlando Magic Daily",
-   "url": "https://orlandomagicdaily.com/orlando-magic-readying-fight-after-first-week-training-camp",
-   "flag": null,
-   "addedAt": "2026-10-02T21:25:00Z"
   }
  ]
 }

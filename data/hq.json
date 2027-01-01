@@ -46,7 +46,7 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 18-15 after a 135-110 win at Indiana. Next: Friday at Detroit (7:30 PM, TV27), second night of a back-to-back. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
+  "phaseDetail": "Magic 18-15, sixth in the East. Tonight at Detroit (7:30 PM, TV27), second night of a back-to-back. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
   "record": {
    "w": 18,
    "l": 15
@@ -57,42 +57,46 @@
    "div": 3
   },
   "streak": "W1",
-  "updatedAt": "2027-01-01T02:50:26Z"
+  "updatedAt": "2027-01-01T11:16:31Z"
  },
  "brief": {
-  "d": "2026-12-31",
-  "createdAt": "2027-01-01T02:50:26Z",
-  "headline": "Magic rout Pacers 135-110 without Banchero and Wagner",
-  "summary": "Orlando (18-15) bounced back from the 79-point night at Charlotte with a 135-110 win at Indiana. Seven players scored in double figures, led by Desmond Bane with 22, and Jalen Suggs had a career-high 13 assists. The Magic play the second night of the back-to-back Friday at Detroit at 7:30 PM.",
+  "d": "2027-01-01",
+  "createdAt": "2027-01-01T11:16:31Z",
+  "headline": "Magic at Pistons tonight on a back-to-back; Cunningham out for Detroit",
+  "summary": "Orlando (18-15, sixth in the East) plays the second night of a back-to-back tonight at Detroit (20-13) at 7:30 PM on TV27. The Magic again list Banchero, Wagner, Isaac, Penda and Nelson out, and Detroit is without Cade Cunningham, John Collins and Taurean Prince. ClutchPoints insider Brett Siegel said Orlando could talk about Banchero before the Feb. 11 trade deadline, a single-source report.",
   "bullets": [
    {
-    "tag": "Game",
-    "text": "Magic 135, Pacers 110. Bane 22, Black 17, Carter Jr. 16, Cain 16, Porter Jr. 15, Vucevic 13, da Silva 11. Orlando hit 20 of 42 threes with nine different players making one (Orlando Sentinel)."
-   },
-   {
-    "tag": "Lineup",
-    "text": "Suggs had 8 points and a career-high 13 assists. Black had 15 first-half points, helped by steals that led to dunks."
-   },
-   {
-    "tag": "Roster",
-    "text": "Bane made three threes to reach 57 in December, a Magic single-month record."
-   },
-   {
     "tag": "Health",
-    "text": "Banchero (right high ankle sprain), Wagner (left ankle sprain), Penda (right partially torn hamstring) and Isaac (left knee management) were out. Indiana was without Tyrese Haliburton (left hamstring), his eighth straight missed game."
+    "text": "Injury report for tonight: Banchero (right ankle), Wagner (left ankle), Isaac (left knee), Penda (right hamstring) and Nelson (left ankle) are out, and Bitadze is out for the season. No new timeline for Banchero or Wagner."
    },
    {
     "tag": "Next game",
-    "text": "Friday at Detroit, 7:30 PM, TV27 and DAZN. Detroit is 20-13. I could not confirm a posted line."
+    "text": "Tonight at Detroit, 7:30 PM, TV27 and DAZN. The Pistons have won three straight and are rested after playing Wednesday. Cunningham (right knee tendinopathy) has been out since Nov. 22, Collins (left ankle) and Prince (right knee) are also out, and Jalen Duren is off the injury report."
+   },
+   {
+    "tag": "Odds",
+    "text": "Early lines have Detroit favored by 6.5 to 7.5 points with a total of 210.5 to 211. I could not confirm a line from a named sportsbook."
+   },
+   {
+    "tag": "Rumor",
+    "text": "Siegel (ClutchPoints) said there is \"a conversation to be had\" on Banchero depending on what Orlando could get at the deadline, and that he does not expect Wagner or Bane to be traded (via Heavy). Single source."
+   },
+   {
+    "tag": "Standings",
+    "text": "Orlando is sixth, 1.5 games behind fifth-place Miami (20-14, five straight losses) and 1.5 ahead of seventh-place New York (17-17). A win tonight would pull the Magic within a game of Detroit."
+   },
+   {
+    "tag": "Contract",
+    "text": "Kevin Porter Jr. has averaged 20.3 points over his last three games; the rest of his salary becomes guaranteed if he is not waived by Jan. 7. Jamal Cain (16 points Thursday) has a Jan. 10 guarantee date."
    }
   ],
-  "recap": {
-   "title": "Magic 135, Pacers 110",
-   "text": "Orlando scored 97 through three quarters on ball movement and shooting. Indiana started 1-of-12 from three and finished 7-of-25. The Magic bench outscored Indiana's 65-53. Porter Jr. scored nine points in the first four minutes of the fourth quarter. Sweeney: \"The way the ball moved really helped us.\"",
-   "leaders": "Bane 22 pts; Black 17 pts; Carter Jr. 16 pts; Suggs 13 ast"
+  "recap": null,
+  "preview": {
+   "title": "Friday at Pistons, 7:30 PM, TV27",
+   "text": "Final regular-season meeting; the teams split the first two, with the road team winning both (Detroit 104-86 in Orlando Nov. 24, Orlando 108-101 in Detroit Nov. 29). Both teams are top five in the league in points allowed. Orlando is 13-6 on the road and playing its second game in two days; Detroit is 20-13 and 9-7 at home.",
+   "line": "DET -6.5 to -7.5, total 210.5 to 211 (early lines, no sportsbook named)"
   },
-  "preview": null,
-  "watch": "Friday at Detroit, 7:30 PM on TV27, on the second night of the back-to-back."
+  "watch": "Tonight at Detroit, 7:30 PM on TV27 and DAZN. Then home vs Memphis Sunday at 6:00 PM."
  },
  "schedule": {
   "cup": {
@@ -776,12 +780,12 @@
     "d": "2027-01-01",
     "ha": "A",
     "id": "r20270101",
-    "note": "Second night of a back-to-back. Detroit (20-13, 9-7 at home) has won three straight, most recently 115-97 over New Orleans Dec 30 (Isaiah Joe 20; Jalen Duren 12 pts, 11 reb in his fourth game back from hamstring injuries).",
+    "note": "Second night of a back-to-back; final regular-season meeting (series 1-1). Detroit (20-13, 9-7 at home) has won three straight, most recently 115-97 over New Orleans Dec 30. Pistons out: Cade Cunningham (right knee tendinopathy, out since Nov. 22), John Collins (left ankle), Taurean Prince (right knee); Jalen Duren off the injury report. Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season). Early lines: DET -6.5 to -7.5, total 210.5 to 211 (no sportsbook named).",
     "opp": "DET",
     "res": null,
     "t": "7:30 PM",
     "tag": "",
-    "tv": "TV27",
+    "tv": "TV27, DAZN",
     "type": "reg"
    },
    {
@@ -1363,7 +1367,7 @@
   ],
   "localTV": "Every non-national game airs free on MagicTV 27 (WRDQ), select games on WFTV 9, and streams on DAZN.",
   "season": "2026-27",
-  "updatedAt": "2026-12-31T11:14:01Z"
+  "updatedAt": "2027-01-01T11:16:31Z"
  },
  "standings": {
   "division": {
@@ -1458,7 +1462,7 @@
    "season": "2025-26"
   },
   "live": {
-   "asOf": "2026-12-31",
+   "asOf": "2027-01-01",
    "rows": [
     {
      "abbr": "BOS",
@@ -1481,14 +1485,14 @@
      "strk": "L1"
     },
     {
-     "abbr": "MIA",
+     "abbr": "ATL",
      "w": 20,
      "l": 13,
      "gb": 5.0,
-     "home": "13-5",
-     "away": "7-8",
-     "l10": "5-5",
-     "strk": "L4"
+     "home": "10-7",
+     "away": "10-6",
+     "l10": "6-4",
+     "strk": "W2"
     },
     {
      "abbr": "DET",
@@ -1501,20 +1505,20 @@
      "strk": "W3"
     },
     {
-     "abbr": "ATL",
-     "w": 19,
-     "l": 13,
+     "abbr": "MIA",
+     "w": 20,
+     "l": 14,
      "gb": 5.5,
-     "home": "9-7",
-     "away": "10-6",
-     "l10": "5-5",
-     "strk": "W1"
+     "home": "13-5",
+     "away": "7-9",
+     "l10": "4-6",
+     "strk": "L5"
     },
     {
      "abbr": "ORL",
      "w": 18,
      "l": 15,
-     "gb": 7.5,
+     "gb": 7.0,
      "home": "5-9",
      "away": "13-6",
      "l10": "6-4",
@@ -1523,29 +1527,29 @@
     {
      "abbr": "NYK",
      "w": 17,
-     "l": 16,
-     "gb": 8.0,
+     "l": 17,
+     "gb": 8.5,
      "home": "8-8",
-     "away": "9-8",
-     "l10": "5-5",
-     "strk": "W2"
+     "away": "9-9",
+     "l10": "4-6",
+     "strk": "L1"
     },
     {
      "abbr": "CLE",
-     "w": 15,
+     "w": 16,
      "l": 18,
-     "gb": 10.0,
-     "home": "10-8",
+     "gb": 9.5,
+     "home": "11-8",
      "away": "5-10",
-     "l10": "5-5",
-     "strk": "L1"
+     "l10": "6-4",
+     "strk": "W1"
     },
     {
      "abbr": "IND",
      "w": 15,
      "l": 19,
-     "gb": 10.0,
-     "home": "7-7",
+     "gb": 10.5,
+     "home": "7-8",
      "away": "8-10",
      "l10": "6-4",
      "strk": "L1"
@@ -1553,12 +1557,12 @@
     {
      "abbr": "CHA",
      "w": 14,
-     "l": 18,
-     "gb": 10.5,
-     "home": "9-9",
+     "l": 19,
+     "gb": 11.0,
+     "home": "9-10",
      "away": "5-9",
-     "l10": "9-1",
-     "strk": "W5"
+     "l10": "8-2",
+     "strk": "L1"
     },
     {
      "abbr": "TOR",
@@ -1582,13 +1586,13 @@
     },
     {
      "abbr": "BKN",
-     "w": 12,
+     "w": 13,
      "l": 21,
-     "gb": 13.0,
+     "gb": 12.5,
      "home": "5-11",
-     "away": "7-10",
-     "l10": "4-6",
-     "strk": "L2"
+     "away": "8-10",
+     "l10": "5-5",
+     "strk": "W1"
     },
     {
      "abbr": "WAS",
@@ -1603,12 +1607,12 @@
     {
      "abbr": "MIL",
      "w": 5,
-     "l": 29,
-     "gb": 20.5,
+     "l": 30,
+     "gb": 21.0,
      "home": "4-13",
-     "away": "1-16",
+     "away": "1-17",
      "l10": "0-10",
-     "strk": "L11"
+     "strk": "L12"
     }
    ]
   },
@@ -1709,7 +1713,7 @@
    ],
    "source": "BetMGM season win totals"
   },
-  "updatedAt": "2026-12-31T11:14:01Z"
+  "updatedAt": "2027-01-01T11:16:31Z"
  },
  "roster": {
   "players": [
@@ -1739,7 +1743,7 @@
     "num": "5",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Listed out for Thursday at Indiana; has missed 30 straight games and has not played since Oct 23. Took part in some of the Dec 26 shootaround; Sean Sweeney said he is still ramping up (Orlando Sentinel). Told the Sentinel Dec 22 he is \"starting to bump, starting to sprint\" and \"definitely will be back the next couple weeks.\" No official timeline."
+    "statusNote": "Listed out for Friday at Detroit; has missed 31 straight games and has not played since Oct 23. Took part in some of the Dec 26 shootaround; Sean Sweeney said he is still ramping up (Orlando Sentinel). Told the Sentinel Dec 22 he is \"starting to bump, starting to sprint\" and \"definitely will be back the next couple weeks.\" No official timeline."
    },
    {
     "age": 25,
@@ -1767,17 +1771,17 @@
     "num": "22",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Listed out for Thursday at Indiana; has missed nine straight games since Dec 12 at Philadelphia. The team said Dec 23 he is \"progressing well\" and expected to return to the practice court; his return to games depends on how he responds to treatment (Orlando Sentinel)."
+    "statusNote": "Listed out for Friday at Detroit; has missed 10 straight games since spraining the ankle Dec 12 at Philadelphia. The team said Dec 23 he is \"progressing well\" and expected to return to the practice court; his return to games depends on how he responds to treatment (Orlando Sentinel)."
    },
    {
     "age": 28,
     "contract": "$39.4M. Signed through 2028-29",
     "cur": {
-     "gp": 31,
-     "pts": 19.3,
-     "reb": 3.4,
+     "gp": 32,
+     "pts": 19.4,
+     "reb": 3.3,
      "ast": 3.1,
-     "fg": 0.443
+     "fg": 0.447
     },
     "exp": "6",
     "ht": "6-6",
@@ -1791,7 +1795,7 @@
      "reb": 4.1
     },
     "name": "Desmond Bane",
-    "note": "Played all 82 games last season. Missed Nov 7 at Golden State with an illness, his first missed game with Orlando. Made 7 of 11 threes for 25 points Nov 11 at Utah. Set a team record Nov 18 vs Philadelphia with his ninth straight game of three or more threes, passing Rashard Lewis, and extended it to 10 games Nov 20 at Brooklyn with 7 of 13 threes and to 11 games Nov 22 at Washington. Shooting 42.1% from three through 20 games, second among qualified players behind Jamal Murray, and second in the league with 82 threes behind Luka Doncic; Sweeney called his last month \"All-Star caliber\" (Orlando Sentinel, Dec 9). Scored 30 with 7 of 9 threes Dec 21 vs Sacramento, his fifth Magic game with seven or more threes, tying Dennis Scott and Nick Anderson for the franchise record (Magic On SI).",
+    "note": "Played all 82 games last season. Missed Nov 7 at Golden State with an illness, his first missed game with Orlando. Made 7 of 11 threes for 25 points Nov 11 at Utah. Set a team record Nov 18 vs Philadelphia with his ninth straight game of three or more threes, passing Rashard Lewis, and extended it to 10 games Nov 20 at Brooklyn with 7 of 13 threes and to 11 games Nov 22 at Washington. Shooting 42.1% from three through 20 games, second among qualified players behind Jamal Murray, and second in the league with 82 threes behind Luka Doncic; Sweeney called his last month \"All-Star caliber\" (Orlando Sentinel, Dec 9). Scored 30 with 7 of 9 threes Dec 21 vs Sacramento, his fifth Magic game with seven or more threes, tying Dennis Scott and Nick Anderson for the franchise record (Magic On SI). Made 57 threes in December, the most in the NBA that month and a Magic single-month record (NBA.com).",
     "num": "3",
     "pos": "G",
     "status": "Healthy",
@@ -1801,11 +1805,11 @@
     "age": 25,
     "contract": "$32.4M. Signed through 2029-30",
     "cur": {
-     "gp": 24,
-     "pts": 12.9,
+     "gp": 25,
+     "pts": 12.7,
      "reb": 5.4,
-     "ast": 5.0,
-     "fg": 0.395
+     "ast": 5.3,
+     "fg": 0.392
     },
     "exp": "5",
     "ht": "6-5",
@@ -1819,7 +1823,7 @@
      "reb": 3.9
     },
     "name": "Jalen Suggs",
-    "note": "Led the team in assists and steals last season. Missed eight games with a right knee bone bruise (Oct 25), returned off the bench Nov 13 and was back in the starting lineup Nov 16 at Boston. Minutes are being managed. Season-high 11 assists, with 11 points and 8 rebounds, Nov 28 at Washington. Season-high 22 points with five threes Dec 12 at Philadelphia; Sweeney said he was \"great on both sides\" from the jump (Orlando Sentinel). Career-high 45 points (17-of-28), 7 reb, 7 ast Dec 18 at Brooklyn, including the go-ahead basket; first Magic 40-point game since Banchero's 43 on March 14, 2025 (Orlando Sentinel). Had 22 pts (10-of-10 FT) and 11 ast with one turnover Dec 21 vs Sacramento. East Player of the Week nominee for Dec 14-20 (Hoops Rumors).",
+    "note": "Led the team in assists and steals last season. Missed eight games with a right knee bone bruise (Oct 25), returned off the bench Nov 13 and was back in the starting lineup Nov 16 at Boston. Minutes are being managed. Season-high 11 assists, with 11 points and 8 rebounds, Nov 28 at Washington. Season-high 22 points with five threes Dec 12 at Philadelphia; Sweeney said he was \"great on both sides\" from the jump (Orlando Sentinel). Career-high 45 points (17-of-28), 7 reb, 7 ast Dec 18 at Brooklyn, including the go-ahead basket; first Magic 40-point game since Banchero's 43 on March 14, 2025 (Orlando Sentinel). Had 22 pts (10-of-10 FT) and 11 ast with one turnover Dec 21 vs Sacramento. East Player of the Week nominee for Dec 14-20 (Hoops Rumors). Career-high 13 assists Dec 31 at Indiana.",
     "num": "4",
     "pos": "G",
     "status": "Healthy",
@@ -1829,11 +1833,11 @@
     "age": 22,
     "contract": "$10.1M. Final rookie-scale year. No extension; restricted free agent in 2027",
     "cur": {
-     "gp": 28,
-     "pts": 13.4,
-     "reb": 5.1,
-     "ast": 5.1,
-     "fg": 0.416
+     "gp": 29,
+     "pts": 13.5,
+     "reb": 5.2,
+     "ast": 5.0,
+     "fg": 0.423
     },
     "exp": "3",
     "ht": "6-7",
@@ -1857,11 +1861,11 @@
     "age": 27,
     "contract": "$18.1M. Through 2028-29 (team option in 2028-29)",
     "cur": {
-     "gp": 31,
-     "pts": 11.6,
-     "reb": 8.5,
+     "gp": 32,
+     "pts": 11.8,
+     "reb": 8.4,
      "ast": 1.7,
-     "fg": 0.534
+     "fg": 0.542
     },
     "exp": "8",
     "ht": "6-10",
@@ -1885,11 +1889,11 @@
     "age": 35,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 29,
-     "pts": 5.4,
-     "reb": 4.9,
-     "ast": 1.6,
-     "fg": 0.401
+     "gp": 30,
+     "pts": 5.7,
+     "reb": 5.0,
+     "ast": 1.7,
+     "fg": 0.418
     },
     "exp": "15",
     "ht": "6-9",
@@ -1913,11 +1917,11 @@
     "age": 25,
     "contract": "$4.0M. 2027-28 team option ($6.1M) exercised Oct 21; signed through 2027-28",
     "cur": {
-     "gp": 30,
-     "pts": 14.0,
-     "reb": 3.8,
+     "gp": 31,
+     "pts": 13.9,
+     "reb": 3.7,
      "ast": 1.6,
-     "fg": 0.454
+     "fg": 0.455
     },
     "exp": "2",
     "ht": "6-8",
@@ -1985,17 +1989,17 @@
     "num": "1",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Listed out for Thursday at Indiana (left knee injury management); no timetable. Sean Sweeney said Dec 21 he is \"progressing\" and \"doing more on the court\" (Orlando Sentinel via Hoops Rumors). Has not played since March 3."
+    "statusNote": "Listed out for Friday at Detroit (left knee injury management); no timetable. Sean Sweeney said Dec 21 he is \"progressing\" and \"doing more on the court\" (Orlando Sentinel via Hoops Rumors). Has not played since March 3."
    },
    {
     "age": 31,
     "contract": "1-yr minimum. UFA 2027",
     "cur": {
-     "gp": 26,
+     "gp": 27,
      "pts": 3.8,
      "reb": 1.0,
      "ast": 1.4,
-     "fg": 0.37
+     "fg": 0.372
     },
     "exp": "8",
     "ht": "6-0",
@@ -2035,23 +2039,23 @@
      "fg": 0.465
     },
     "cur": {
-     "gp": 13,
-     "pts": 12.0,
+     "gp": 14,
+     "pts": 12.2,
      "reb": 3.6,
-     "ast": 2.4,
-     "fg": 0.472
+     "ast": 2.8,
+     "fg": 0.479
     },
-    "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily). Grew up in Seattle with Banchero, who said Nov 29 that teammates have embraced him and \"he loves to play defense\" (Orlando Sentinel). Debuted Dec 2 at Dallas: 0 points on 0-of-5, 5 rebounds, 3 assists in 13 minutes off the bench. Season-best 27 points (10-of-15, 4-of-5 from three) in 23 minutes off the bench Dec 27 vs Milwaukee, his former team, after leaving the previous night with right hip soreness. Led Orlando again with 19 points (7-of-13) off the bench Dec 29 at Charlotte: \"Everything is slowing down for me\" (NBA.com)."
+    "note": "Signed Nov 25 after visits with Orlando and Denver. Waived by Milwaukee before the season. Had knee surgeries in November 2025 and April 2026. 30th pick in 2019; has also played for Cleveland, Houston and the Clippers, plus a season in Greece. Orlando did \"extensive\" due diligence before signing him (ESPN); his stints in Cleveland and Houston ended over off-court issues (Hoops Rumors). Expected to compete with Jevon Carter for backup point guard minutes (RotoWire). Weltman said the team ran a \"very thorough process\" to understand \"where Kevin was in his life\" (Orlando Sentinel). Said his main contribution is \"energy... some energy, some swag and culture\" (Orlando Magic Daily). Grew up in Seattle with Banchero, who said Nov 29 that teammates have embraced him and \"he loves to play defense\" (Orlando Sentinel). Debuted Dec 2 at Dallas: 0 points on 0-of-5, 5 rebounds, 3 assists in 13 minutes off the bench. Season-best 27 points (10-of-15, 4-of-5 from three) in 23 minutes off the bench Dec 27 vs Milwaukee, his former team, after leaving the previous night with right hip soreness. Led Orlando again with 19 points (7-of-13) off the bench Dec 29 at Charlotte: \"Everything is slowing down for me\" (NBA.com). Had 15 points and 8 assists off the bench Dec 31 at Indiana."
    },
    {
     "age": 27,
     "contract": "$2.6M. Not fully guaranteed until Jan 10",
     "cur": {
-     "gp": 25,
-     "pts": 4.0,
-     "reb": 2.4,
-     "ast": 0.3,
-     "fg": 0.438
+     "gp": 26,
+     "pts": 4.5,
+     "reb": 2.5,
+     "ast": 0.4,
+     "fg": 0.436
     },
     "exp": "4",
     "ht": "6-7",
@@ -2065,7 +2069,7 @@
      "reb": 2
     },
     "name": "Jamal Cain",
-    "note": "Started Nov 10 at Sacramento (sixth starting lineup of the season). Contract guarantee date is Jan 10.",
+    "note": "Started Nov 10 at Sacramento (sixth starting lineup of the season). Contract guarantee date is Jan 10. Scored 16 (6-of-14) off the bench Dec 31 at Indiana.",
     "num": "8",
     "pos": "F",
     "status": "Healthy",
@@ -2075,11 +2079,11 @@
     "age": 20,
     "contract": "$3.1M rookie scale. 2027-28 team option ($3.3M) exercised Oct 21",
     "cur": {
-     "gp": 20,
-     "pts": 4.1,
+     "gp": 21,
+     "pts": 4.4,
      "reb": 1.2,
-     "ast": 1.7,
-     "fg": 0.355
+     "ast": 1.8,
+     "fg": 0.378
     },
     "exp": "1",
     "ht": "6-1",
@@ -2119,16 +2123,16 @@
     "num": "93",
     "pos": "G-F",
     "status": "Out",
-    "statusNote": "Listed out for Thursday at Indiana; has missed all 32 games so far. Played in a full-court scrimmage Dec 4 (Orlando Sentinel). Said Dec 2 his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
+    "statusNote": "Listed out for Friday at Detroit; has missed all 33 games so far. Played in a full-court scrimmage Dec 4 (Orlando Sentinel). Said Dec 2 his MRI \"came back good,\" but \"it's still a long process.\" No timetable."
    },
    {
     "age": 26,
     "contract": "Two-way (final year of eligibility)",
     "cur": {
-     "gp": 10,
-     "pts": 2.4,
+     "gp": 11,
+     "pts": 2.5,
      "reb": 1.5,
-     "ast": 0.4,
+     "ast": 0.5,
      "fg": 0.667
     },
     "exp": "3",
@@ -2153,9 +2157,9 @@
     "age": 28,
     "contract": "Two-way, year 2",
     "cur": {
-     "gp": 17,
-     "pts": 1.5,
-     "reb": 1.3,
+     "gp": 18,
+     "pts": 1.4,
+     "reb": 1.2,
      "ast": 0.5,
      "fg": 0.455
     },
@@ -2197,11 +2201,11 @@
     "num": "25",
     "pos": "F",
     "status": "Out",
-    "statusNote": "Listed out for Thursday at Indiana. Had a second left ankle procedure in December; said Dec 25 it was his own decision, not a setback (Orlando Sentinel). Fractured the ankle at Summer League in July; has not made his NBA debut. No timeline."
+    "statusNote": "Listed out for Friday at Detroit. Had a second left ankle procedure in December; said Dec 25 it was his own decision, not a setback (Orlando Sentinel). Fractured the ankle at Summer League in July; has not made his NBA debut. No timeline."
    }
   ],
-  "statsLabel": "2026-27 per game (through Dec 29)",
-  "updatedAt": "2026-12-31T11:14:01Z"
+  "statsLabel": "2026-27 per game (through Dec 31)",
+  "updatedAt": "2027-01-01T11:16:31Z"
  },
  "team": {
   "arena": "Kia Center, Orlando",
@@ -2733,7 +2737,7 @@
     "text": "Fired head coach Jamahl Mosley."
    }
   ],
-  "updatedAt": "2026-12-30T11:16:05Z",
+  "updatedAt": "2027-01-01T11:16:31Z",
   "watch": [
    {
     "k": "Local TV",
