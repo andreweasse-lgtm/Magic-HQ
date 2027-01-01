@@ -1,6 +1,6 @@
 {
  "meta": {
-  "away": "12-6",
+  "away": "13-6",
   "coach": "Sean Sweeney",
   "home": "5-9",
   "keyDates": [
@@ -32,13 +32,13 @@
   ],
   "l10": "6-4",
   "lastGame": {
-   "d": "2026-12-29",
-   "opp": "CHA",
+   "d": "2026-12-31",
+   "opp": "IND",
    "ha": "A",
-   "us": 79,
-   "them": 102,
-   "wl": "L",
-   "label": "at Hornets"
+   "us": 135,
+   "them": 110,
+   "wl": "W",
+   "label": "at Pacers"
   },
   "lastSeason": {
    "l": 37,
@@ -46,9 +46,9 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 17-15, 6th in the East, a half game ahead of New York. Today: at Indiana (3:00 PM, TV27), then Friday at Detroit. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
+  "phaseDetail": "Magic 18-15 after a 135-110 win at Indiana. Next: Friday at Detroit (7:30 PM, TV27), second night of a back-to-back. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
   "record": {
-   "w": 17,
+   "w": 18,
    "l": 15
   },
   "season": "2026-27",
@@ -56,43 +56,43 @@
    "conf": 6,
    "div": 3
   },
-  "streak": "L1",
-  "updatedAt": "2026-12-31T18:52:45Z"
+  "streak": "W1",
+  "updatedAt": "2027-01-01T02:50:26Z"
  },
  "brief": {
   "d": "2026-12-31",
-  "createdAt": "2026-12-31T11:14:01Z",
-  "headline": "Magic at Pacers at 3:00 PM with the same six players out",
-  "summary": "Orlando (17-15) plays at Indiana at 3:00 PM on TV27, the first game of a New Year's back-to-back that ends Friday at Detroit. Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze are all listed out again. Indiana is a 2.5-point favorite at FanDuel. New York won at Utah and is now a half game behind Orlando for sixth.",
+  "createdAt": "2027-01-01T02:50:26Z",
+  "headline": "Magic rout Pacers 135-110 without Banchero and Wagner",
+  "summary": "Orlando (18-15) bounced back from the 79-point night at Charlotte with a 135-110 win at Indiana. Seven players scored in double figures, led by Desmond Bane with 22, and Jalen Suggs had a career-high 13 assists. The Magic play the second night of the back-to-back Friday at Detroit at 7:30 PM.",
   "bullets": [
    {
-    "tag": "Next game",
-    "text": "FanDuel: IND -2.5, total 217.5, moneyline IND -144 / ORL +122. Indiana (15-18, 7-7 at home) is without Tyrese Haliburton (left hamstring), Quenton Jackson (left foot fracture) and Ben Sheppard (left knee surgery); T.J. McConnell is questionable (left hamstring management)."
+    "tag": "Game",
+    "text": "Magic 135, Pacers 110. Bane 22, Black 17, Carter Jr. 16, Cain 16, Porter Jr. 15, Vucevic 13, da Silva 11. Orlando hit 20 of 42 threes with nine different players making one (Orlando Sentinel)."
+   },
+   {
+    "tag": "Lineup",
+    "text": "Suggs had 8 points and a career-high 13 assists. Black had 15 first-half points, helped by steals that led to dunks."
+   },
+   {
+    "tag": "Roster",
+    "text": "Bane made three threes to reach 57 in December, a Magic single-month record."
    },
    {
     "tag": "Health",
-    "text": "The NBA injury report lists Banchero (right high ankle sprain), Wagner (left ankle sprain), Isaac (left knee), Penda (right hamstring), Nelson (left ankle) and Bitadze (season, left pectoral) out. No new return timeline for Banchero or Wagner."
+    "text": "Banchero (right high ankle sprain), Wagner (left ankle sprain), Penda (right partially torn hamstring) and Isaac (left knee management) were out. Indiana was without Tyrese Haliburton (left hamstring), his eighth straight missed game."
    },
    {
-    "tag": "Game",
-    "text": "Kevin Porter Jr. after the 79-point night at Charlotte: \"We scored 79 points so (we're) not going to win scoring 79 points.\" He has played four games with Wagner and none with Banchero (Orlando Sentinel)."
-   },
-   {
-    "tag": "Standings",
-    "text": "Still sixth at 17-15. The Knicks beat Utah 115-111 Wednesday and are a half game back (17-16). Detroit beat New Orleans 115-97 to go 20-13; Atlanta (19-13) is two games ahead of Orlando. Boston won its 13th straight."
-   },
-   {
-    "tag": "Contract",
-    "text": "Kevin Porter Jr.'s salary becomes fully guaranteed if he is not waived by Jan 7. He is averaging 12.0 points in 13 games."
+    "tag": "Next game",
+    "text": "Friday at Detroit, 7:30 PM, TV27 and DAZN. Detroit is 20-13. I could not confirm a posted line."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Thursday at Pacers, 3:00 PM, TV27",
-   "text": "Indiana has won three of its last five, including a 120-118 comeback from 23 down against the Clippers Tuesday (Pascal Siakam 26, Kelly Oubre Jr. go-ahead three). Haliburton, Quenton Jackson and Sheppard are out and McConnell is questionable. First meeting of the season; Orlando won last season's New Year's Eve game in Indianapolis 112-110. Orlando is 12-6 on the road. Friday: at Detroit, 7:30 PM.",
-   "line": "IND -2.5, total 217.5, ML IND -144 / ORL +122 (FanDuel)"
+  "recap": {
+   "title": "Magic 135, Pacers 110",
+   "text": "Orlando scored 97 through three quarters on ball movement and shooting. Indiana started 1-of-12 from three and finished 7-of-25. The Magic bench outscored Indiana's 65-53. Porter Jr. scored nine points in the first four minutes of the fourth quarter. Sweeney: \"The way the ball moved really helped us.\"",
+   "leaders": "Bane 22 pts; Black 17 pts; Carter Jr. 16 pts; Suggs 13 ast"
   },
-  "watch": "Tip at 3:00 PM on TV27, then Friday at Detroit (20-13, three straight wins), 7:30 PM, on the second night of the back-to-back."
+  "preview": null,
+  "watch": "Friday at Detroit, 7:30 PM on TV27, on the second night of the back-to-back."
  },
  "schedule": {
   "cup": {
@@ -760,7 +760,13 @@
     "id": "r20261231",
     "note": "First meeting of the season; first game of a back-to-back. Indiana (15-18, 7-7 at home) has won three of five, including 120-118 over the Clippers Dec 29 after trailing by 23 (Siakam 26, Oubre go-ahead three). Pacers: Tyrese Haliburton (left hamstring), Quenton Jackson (left foot fracture) and Ben Sheppard (left knee surgery) out; T.J. McConnell (left hamstring management) questionable. Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season). Orlando won last season's Dec 31 game in Indianapolis 112-110. FanDuel: IND -2.5, total 217.5, ML IND -144 / ORL +122.",
     "opp": "IND",
-    "res": null,
+    "res": {
+     "us": 135,
+     "them": 110,
+     "wl": "W",
+     "ot": "",
+     "note": "Bane 22 pts; Black 17 (15 in first half); Carter Jr. 16; Cain 16; Porter Jr. 15; Vucevic 13; da Silva 11; Suggs 8 pts, career-high 13 ast. Orlando shot 20-of-42 from three and had a season-high assists total; led 97 points through three quarters. Aaron Nesmith 20 for IND. Haliburton out (left hamstring)."
+    },
     "t": "3:00 PM",
     "tag": "",
     "tv": "TV27",
@@ -1506,13 +1512,13 @@
     },
     {
      "abbr": "ORL",
-     "w": 17,
+     "w": 18,
      "l": 15,
      "gb": 7.5,
      "home": "5-9",
-     "away": "12-6",
+     "away": "13-6",
      "l10": "6-4",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "abbr": "NYK",
@@ -1537,12 +1543,12 @@
     {
      "abbr": "IND",
      "w": 15,
-     "l": 18,
+     "l": 19,
      "gb": 10.0,
      "home": "7-7",
      "away": "8-10",
      "l10": "6-4",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "abbr": "CHA",
