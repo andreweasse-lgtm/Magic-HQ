@@ -12,6 +12,28 @@
    "addedAt": "2027-01-02T10:54:05Z"
   },
   {
+   "id": "2027-01-01-report-banchero-wagner-expected-back-duri",
+   "d": "2027-01-01",
+   "cat": "Injury",
+   "headline": "Report: Banchero, Wagner expected back during home stand",
+   "summary": "Pacers play-by-play voice Chris Denari said on the Dec 31 broadcast that Paolo Banchero and Franz Wagner are expected to return at some point during the Jan 3-7 home stand (Memphis, Clippers, Cleveland). No specific game was given and the Magic have not confirmed it.",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2027/01/magics-banchero-wagner-reportedly-expected-to-return-next-week.html",
+   "flag": "rumor",
+   "addedAt": "2027-01-02T11:14:09Z"
+  },
+  {
+   "id": "2027-01-01-bleacher-report-drops-magic-to-18th-in-p",
+   "d": "2027-01-01",
+   "cat": "Team/Business",
+   "headline": "Bleacher Report drops Magic to 18th in power rankings",
+   "summary": "Andy Bailey's New Year's Day rankings moved Orlando down two spots to 18th. His resolution for the Magic: keep Jalen Suggs involved in the offense.",
+   "source": "Roundtable Sports via Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/orlando-magic-snubbed-years-power-171516984.html",
+   "flag": null,
+   "addedAt": "2027-01-02T11:14:09Z"
+  },
+  {
    "id": "2027-01-01-banchero-wagner-among-six-magic-out-at-d",
    "d": "2027-01-01",
    "cat": "Injury",
