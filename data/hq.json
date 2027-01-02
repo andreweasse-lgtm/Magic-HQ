@@ -1,6 +1,6 @@
 {
  "meta": {
-  "away": "13-6",
+  "away": "13-7",
   "coach": "Sean Sweeney",
   "home": "5-9",
   "keyDates": [
@@ -32,13 +32,13 @@
   ],
   "l10": "6-4",
   "lastGame": {
-   "d": "2026-12-31",
-   "opp": "IND",
+   "d": "2027-01-01",
+   "opp": "DET",
    "ha": "A",
-   "us": 135,
-   "them": 110,
-   "wl": "W",
-   "label": "at Pacers"
+   "us": 104,
+   "them": 119,
+   "wl": "L",
+   "label": "at Pistons"
   },
   "lastSeason": {
    "l": 37,
@@ -46,57 +46,57 @@
    "w": 45
   },
   "phase": "Regular season",
-  "phaseDetail": "Magic 18-15, sixth in the East. Tonight at Detroit (7:30 PM, TV27), second night of a back-to-back. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
+  "phaseDetail": "Magic 18-16. Lost 119-104 at Detroit Friday. Sunday vs Memphis (6:00 PM, TV27) starts a three-game home stand. Out: Banchero, Wagner, Isaac, Penda, Nelson; Bitadze out for the season.",
   "record": {
    "w": 18,
-   "l": 15
+   "l": 16
   },
   "season": "2026-27",
   "standing": {
    "conf": 6,
    "div": 3
   },
-  "streak": "W1",
-  "updatedAt": "2027-01-02T02:44:15Z"
+  "streak": "L1",
+  "updatedAt": "2027-01-02T10:54:05Z"
  },
  "brief": {
-  "d": "2027-01-01",
-  "createdAt": "2027-01-01T11:16:31Z",
-  "headline": "Magic at Pistons tonight on a back-to-back; Cunningham out for Detroit",
-  "summary": "Orlando (18-15, sixth in the East) plays the second night of a back-to-back tonight at Detroit (20-13) at 7:30 PM on TV27. The Magic again list Banchero, Wagner, Isaac, Penda and Nelson out, and Detroit is without Cade Cunningham, John Collins and Taurean Prince. ClutchPoints insider Brett Siegel said Orlando could talk about Banchero before the Feb. 11 trade deadline, a single-source report.",
+  "d": "2027-01-02",
+  "createdAt": "2027-01-02T10:54:05Z",
+  "headline": "Magic fall 119-104 at Detroit; Memphis comes to Orlando Sunday",
+  "summary": "Orlando (18-16) ended its three-game road trip with a 119-104 loss at Detroit. Carter Jr., Bane and Porter Jr. scored 20 each, but the Magic trailed by as many as 21 and were outscored 54-36 in the paint. Banchero and Franz Wagner were out again. Next up is Memphis on Sunday at 6:00 PM on TV27.",
   "bullets": [
    {
+    "tag": "Game",
+    "text": "Pistons 119, Magic 104. Daniss Jenkins led Detroit with 25. Orlando cut a 21-point deficit to 7 late in the third, then Detroit pulled away. Detroit won the season series 2-1."
+   },
+   {
+    "tag": "Coaching",
+    "text": "Sean Sweeney said the Magic were too loose defensively, citing too many cutters when they went to bodies (NBA.com)."
+   },
+   {
     "tag": "Health",
-    "text": "Injury report for tonight: Banchero (right ankle), Wagner (left ankle), Isaac (left knee), Penda (right hamstring) and Nelson (left ankle) are out, and Bitadze is out for the season. No new timeline for Banchero or Wagner."
-   },
-   {
-    "tag": "Next game",
-    "text": "Tonight at Detroit, 7:30 PM, TV27 and DAZN. The Pistons have won three straight and are rested after playing Wednesday. Cunningham (right knee tendinopathy) has been out since Nov. 22, Collins (left ankle) and Prince (right knee) are also out, and Jalen Duren is off the injury report."
-   },
-   {
-    "tag": "Odds",
-    "text": "Early lines have Detroit favored by 6.5 to 7.5 points with a total of 210.5 to 211. I could not confirm a line from a named sportsbook."
-   },
-   {
-    "tag": "Rumor",
-    "text": "Siegel (ClutchPoints) said there is \"a conversation to be had\" on Banchero depending on what Orlando could get at the deadline, and that he does not expect Wagner or Bane to be traded (via Heavy). Single source."
+    "text": "Banchero (right high ankle sprain) and Wagner (left ankle sprain) are still out with no new timeline. Isaac, Penda and Nelson are out, and Bitadze is out for the season. No new Magic injury in the game."
    },
    {
     "tag": "Standings",
-    "text": "Orlando is sixth, 1.5 games behind fifth-place Miami (20-14, five straight losses) and 1.5 ahead of seventh-place New York (17-17). A win tonight would pull the Magic within a game of Detroit."
+    "text": "Orlando is 18-16 (13-7 away, 5-9 home) and the home stand starts Sunday."
    },
    {
-    "tag": "Contract",
-    "text": "Kevin Porter Jr. has averaged 20.3 points over his last three games; the rest of his salary becomes guaranteed if he is not waived by Jan. 7. Jamal Cain (16 points Thursday) has a Jan. 10 guarantee date."
+    "tag": "Next game",
+    "text": "Sunday vs Memphis, 6:00 PM, TV27, then the Clippers Tuesday and Cleveland Thursday. I could not find a posted line or Memphis injury report yet."
    }
   ],
-  "recap": null,
-  "preview": {
-   "title": "Friday at Pistons, 7:30 PM, TV27",
-   "text": "Final regular-season meeting; the teams split the first two, with the road team winning both (Detroit 104-86 in Orlando Nov. 24, Orlando 108-101 in Detroit Nov. 29). Both teams are top five in the league in points allowed. Orlando is 13-6 on the road and playing its second game in two days; Detroit is 20-13 and 9-7 at home.",
-   "line": "DET -6.5 to -7.5, total 210.5 to 211 (early lines, no sportsbook named)"
+  "recap": {
+   "title": "Pistons 119, Magic 104",
+   "text": "Detroit hit five threes in the first quarter, shot 43% from three and had just seven turnovers. Orlando shot 46% and got within 7 late in the third before Detroit answered.",
+   "leaders": "Carter Jr. 20 pts; Bane 20 pts; Porter Jr. 20 pts"
   },
-  "watch": "Tonight at Detroit, 7:30 PM on TV27 and DAZN. Then home vs Memphis Sunday at 6:00 PM."
+  "preview": {
+   "title": "Sunday vs Grizzlies, 6:00 PM, TV27",
+   "text": "First game of a three-game home stand. Banchero and Wagner remain out.",
+   "line": "Line not yet confirmed"
+  },
+  "watch": "Sunday injury report for Banchero and Wagner, and Porter Jr.'s Jan. 7 guarantee date."
  },
  "schedule": {
   "cup": {
@@ -782,7 +782,13 @@
     "id": "r20270101",
     "note": "Second night of a back-to-back; final regular-season meeting (series 1-1). Detroit (20-13, 9-7 at home) has won three straight, most recently 115-97 over New Orleans Dec 30. Pistons out: Cade Cunningham (right knee tendinopathy, out since Nov. 22), John Collins (left ankle), Taurean Prince (right knee); Jalen Duren off the injury report. Orlando without Banchero, Franz Wagner, Isaac, Penda, Nelson and Bitadze (season). Early lines: DET -6.5 to -7.5, total 210.5 to 211 (no sportsbook named).",
     "opp": "DET",
-    "res": null,
+    "res": {
+     "us": 104,
+     "them": 119,
+     "wl": "L",
+     "ot": "",
+     "note": "Carter Jr., Bane and Porter Jr. 20 pts each. Daniss Jenkins 25 for DET. Detroit shot 43% from three and won the paint 54-36. Orlando trailed by 21 and cut it to 7 late in the third quarter. Banchero and Franz Wagner out (ankles). Detroit won the season series 2-1."
+    },
     "t": "7:30 PM",
     "tag": "",
     "tv": "TV27, DAZN",
@@ -1496,13 +1502,13 @@
     },
     {
      "abbr": "DET",
-     "w": 20,
+     "w": 21,
      "l": 13,
      "gb": 5.0,
-     "home": "9-7",
+     "home": "10-7",
      "away": "11-6",
      "l10": "5-5",
-     "strk": "W3"
+     "strk": "W4"
     },
     {
      "abbr": "MIA",
@@ -1517,12 +1523,12 @@
     {
      "abbr": "ORL",
      "w": 18,
-     "l": 15,
+     "l": 16,
      "gb": 7.0,
      "home": "5-9",
-     "away": "13-6",
+     "away": "13-7",
      "l10": "6-4",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "abbr": "NYK",

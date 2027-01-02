@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "d": "2027-01-01",
+   "createdAt": "2027-01-01T11:16:31Z",
+   "headline": "Magic at Pistons tonight on a back-to-back; Cunningham out for Detroit",
+   "summary": "Orlando (18-15, sixth in the East) plays the second night of a back-to-back tonight at Detroit (20-13) at 7:30 PM on TV27. The Magic again list Banchero, Wagner, Isaac, Penda and Nelson out, and Detroit is without Cade Cunningham, John Collins and Taurean Prince. ClutchPoints insider Brett Siegel said Orlando could talk about Banchero before the Feb. 11 trade deadline, a single-source report.",
+   "bullets": [
+    {
+     "tag": "Health",
+     "text": "Injury report for tonight: Banchero (right ankle), Wagner (left ankle), Isaac (left knee), Penda (right hamstring) and Nelson (left ankle) are out, and Bitadze is out for the season. No new timeline for Banchero or Wagner."
+    },
+    {
+     "tag": "Next game",
+     "text": "Tonight at Detroit, 7:30 PM, TV27 and DAZN. The Pistons have won three straight and are rested after playing Wednesday. Cunningham (right knee tendinopathy) has been out since Nov. 22, Collins (left ankle) and Prince (right knee) are also out, and Jalen Duren is off the injury report."
+    },
+    {
+     "tag": "Odds",
+     "text": "Early lines have Detroit favored by 6.5 to 7.5 points with a total of 210.5 to 211. I could not confirm a line from a named sportsbook."
+    },
+    {
+     "tag": "Rumor",
+     "text": "Siegel (ClutchPoints) said there is \"a conversation to be had\" on Banchero depending on what Orlando could get at the deadline, and that he does not expect Wagner or Bane to be traded (via Heavy). Single source."
+    },
+    {
+     "tag": "Standings",
+     "text": "Orlando is sixth, 1.5 games behind fifth-place Miami (20-14, five straight losses) and 1.5 ahead of seventh-place New York (17-17). A win tonight would pull the Magic within a game of Detroit."
+    },
+    {
+     "tag": "Contract",
+     "text": "Kevin Porter Jr. has averaged 20.3 points over his last three games; the rest of his salary becomes guaranteed if he is not waived by Jan. 7. Jamal Cain (16 points Thursday) has a Jan. 10 guarantee date."
+    }
+   ],
+   "recap": null,
+   "preview": {
+    "title": "Friday at Pistons, 7:30 PM, TV27",
+    "text": "Final regular-season meeting; the teams split the first two, with the road team winning both (Detroit 104-86 in Orlando Nov. 24, Orlando 108-101 in Detroit Nov. 29). Both teams are top five in the league in points allowed. Orlando is 13-6 on the road and playing its second game in two days; Detroit is 20-13 and 9-7 at home.",
+    "line": "DET -6.5 to -7.5, total 210.5 to 211 (early lines, no sportsbook named)"
+   },
+   "watch": "Tonight at Detroit, 7:30 PM on TV27 and DAZN. Then home vs Memphis Sunday at 6:00 PM."
+  },
+  {
    "d": "2026-12-31",
    "createdAt": "2027-01-01T02:50:26Z",
    "headline": "Magic rout Pacers 135-110 without Banchero and Wagner",
@@ -2240,49 +2279,6 @@
     "line": "No sportsbook line posted yet as of Tuesday morning"
    },
    "watch": "Off today. Thursday at Phoenix, 9:00 PM, TV27, with Black's status the main thing to watch."
-  },
-  {
-   "d": "2026-11-02",
-   "createdAt": "2026-11-02T11:32:28Z",
-   "headline": "Magic chase first home win vs Wizards tonight on a back-to-back",
-   "summary": "Orlando (2-4) hosts Washington (3-3) at 7:30 PM, the second night of its first back-to-back, and is still looking for a home win after Sunday's 108-97 loss to Boston. Banchero and Suggs are among five players listed out. FanDuel has the Magic favored by 1.5. Franz Wagner had a career-high 12 assists Sunday but shot 5 of 20 and is down to 39.6% for the season.",
-   "bullets": [
-    {
-     "tag": "Game",
-     "text": "Celtics 108, Magic 97. Orlando trailed 77-74 after three and Boston won the fourth 31-23. The Magic had 18 turnovers that led to 21 Boston points, and Tatum went 15 of 17 at the line on his way to 32."
-    },
-    {
-     "tag": "Lineup",
-     "text": "Black 23 pts, 8 reb. Da Silva 23 pts, 10 reb, five threes off the bench. Wagner 14 pts on 5-of-20 shooting, 6 reb, 12 ast. He is shooting 19.4% from three this season."
-    },
-    {
-     "tag": "Health",
-     "text": "AP lists Banchero (ankle), Suggs (knee), Isaac (knee), Penda (hamstring) and Nelson (ankle) out tonight. No new injuries were reported from Sunday. The official NBA report was not out when this was written."
-    },
-    {
-     "tag": "Odds",
-     "text": "FanDuel: ORL -1.5, total 224.5, ORL -132, WAS +112. AP lists ORL -2.5. Orlando has lost both games it was favored in this season. Futures at FanDuel: win total 41.5, Southeast +270, East +2000, title +6500."
-    },
-    {
-     "tag": "Standings",
-     "text": "Orlando is ninth in the East, 3.5 games behind Philadelphia, and fourth in the Southeast."
-    },
-    {
-     "tag": "Next game",
-     "text": "After tonight the Magic start a four-game West trip Thursday at Phoenix, 9:00 PM."
-    }
-   ],
-   "recap": {
-    "title": "Celtics 108, Magic 97",
-    "text": "Orlando led by nine early, fell behind by 15 in the third, then cut it with a 12-0 run capped by back-to-back da Silva threes. Boston pulled away late and Paul George's third three made it 106-95 with 1:31 left. Sweeney said Boston sent multiple defenders at Wagner and that his team was \"right there\" before fading.",
-    "leaders": "Black 23 pts, 8 reb; da Silva 23 pts, 10 reb; Wagner 14 pts, 12 ast; Carter Jr. 10 reb"
-   },
-   "preview": {
-    "title": "Monday vs Wizards, 7:30 PM, TV27",
-    "text": "Washington is 3-3 and sixth in the East after a 95-79 win over Charlotte. Anthony Davis averages 22.3 points and 9.2 rebounds, Trae Young 20.7 points and 10.2 assists, and rookie AJ Dybantsa 18.0 points. Alex Sarr (knee) and Anthony Gill (back) are day-to-day; Tristan Vukcevic, Justin Champagnie and Jamir Watkins are out. Also on DAZN.",
-    "line": "ORL -1.5, total 224.5, ORL -132 / WAS +112 (FanDuel)"
-   },
-   "watch": "Tonight vs Washington, 7:30 PM, TV27. Then a four-game West trip starts Thursday at Phoenix."
   }
  ]
 }
